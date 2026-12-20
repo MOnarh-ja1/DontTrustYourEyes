@@ -1,0 +1,22 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/Glass_BC.png" id="1_muqtf"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Glass_ORM.png" id="2_xvbxd"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Glass_N.png" id="3_1nofq"]
+
+[resource]
+resource_name = "Glass_g"
+transparency = 4
+cull_mode = 2
+albedo_color = Color(0.5737982, 0.81256545, 0.8818096, 0.28)
+albedo_texture = ExtResource("1_muqtf")
+metallic = 0.94
+metallic_texture = ExtResource("2_xvbxd")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_xvbxd")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_1nofq")
+ao_enabled = true
+ao_texture = ExtResource("2_xvbxd")
+metadata/_gltf_primary_texture_coord = 0

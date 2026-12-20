@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/Rubber_BC.png" id="1_0a068"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Rubber_ORM.png" id="2_4diq8"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Rubber_N.png" id="3_htk4f"]
+
+[resource]
+resource_name = "Rubber_leather"
+albedo_color = Color(0.33453596, 0.22932148, 0.1775968, 1)
+albedo_texture = ExtResource("1_0a068")
+metallic = 0.94
+metallic_texture = ExtResource("2_4diq8")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_4diq8")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_htk4f")
+ao_enabled = true
+ao_texture = ExtResource("2_4diq8")
+metadata/_gltf_primary_texture_coord = 0

@@ -1,0 +1,15 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Industrial/ExtractionFan.glb" id="1"]
+[sub_resource type="BoxShape3D" id="box0"]
+size = Vector3(1.49, 1.49, 0.4055)
+[sub_resource type="BoxShape3D" id="box1"]
+size = Vector3(1.2836, 1.29379, 0.175)
+[node name="ExtractionFan" instance=ExtResource("1")]
+[node name="Solid0" type="StaticBody3D" parent="Body"]
+[node name="Box" type="CollisionShape3D" parent="Body/Solid0"]
+position = Vector3(0.0, 0.0, 0.09525)
+shape = SubResource("box0")
+[node name="Solid1" type="AnimatableBody3D" parent="Rotor"]
+[node name="Box" type="CollisionShape3D" parent="Rotor/Solid1"]
+position = Vector3(-0.02162, -0.010685, 0.0085)
+shape = SubResource("box1")

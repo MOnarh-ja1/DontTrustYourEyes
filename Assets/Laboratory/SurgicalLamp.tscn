@@ -1,0 +1,15 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Laboratory/SurgicalLamp.glb" id="1"]
+[sub_resource type="BoxShape3D" id="box0"]
+size = Vector3(0.98321, 0.87238, 0.43)
+[sub_resource type="BoxShape3D" id="box1"]
+size = Vector3(0.772, 0.41827, 0.69527)
+[node name="SurgicalLamp" instance=ExtResource("1")]
+[node name="Solid0" type="StaticBody3D" parent="Body"]
+[node name="Box" type="CollisionShape3D" parent="Body/Solid0"]
+position = Vector3(0.276605, -0.43619, 0.0)
+shape = SubResource("box0")
+[node name="Solid1" type="AnimatableBody3D" parent="Head"]
+[node name="Box" type="CollisionShape3D" parent="Head/Solid1"]
+position = Vector3(0.0, -0.079145, 0.038575)
+shape = SubResource("box1")

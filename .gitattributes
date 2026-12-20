@@ -1,0 +1,6 @@
+# Keep the release byte-identical across checkouts for SHA256SUMS.txt.
+* -text
+*.glb binary
+*.png binary
+*.jpg binary
+*.wav binary

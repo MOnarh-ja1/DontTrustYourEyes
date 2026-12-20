@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/Fracture_BC.png" id="1_ec5rt"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Fracture_ORM.png" id="2_foe2s"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Fracture_N.png" id="3_hkn1m"]
+
+[resource]
+resource_name = "Fracture_crack"
+albedo_color = Color(0.69209445, 0.6685804, 0.61343837, 1)
+albedo_texture = ExtResource("1_ec5rt")
+metallic = 0.94
+metallic_texture = ExtResource("2_foe2s")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_foe2s")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_hkn1m")
+ao_enabled = true
+ao_texture = ExtResource("2_foe2s")
+metadata/_gltf_primary_texture_coord = 0

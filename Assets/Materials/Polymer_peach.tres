@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/Polymer_BC.png" id="1_phyfy"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Polymer_ORM.png" id="2_1lyel"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Polymer_N.png" id="3_ax5if"]
+
+[resource]
+resource_name = "Polymer_peach"
+albedo_color = Color(0.76612425, 0.54591507, 0.44531772, 1)
+albedo_texture = ExtResource("1_phyfy")
+metallic = 0.94
+metallic_texture = ExtResource("2_1lyel")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_1lyel")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_ax5if")
+ao_enabled = true
+ao_texture = ExtResource("2_1lyel")
+metadata/_gltf_primary_texture_coord = 0

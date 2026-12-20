@@ -1,0 +1,10 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Characters/Guard.glb" id="1"]
+[sub_resource type="CapsuleShape3D" id="capsule"]
+radius = 0.26
+height = 1.85223
+[node name="Guard" instance=ExtResource("1")]
+[node name="Hitbox" type="Area3D" parent="."]
+[node name="Hull" type="CollisionShape3D" parent="Hitbox"]
+position = Vector3(0.0, 0.926115, 0.0)
+shape = SubResource("capsule")

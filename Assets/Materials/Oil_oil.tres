@@ -1,0 +1,22 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/Oil_BC.png" id="1_cei8i"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Oil_ORM.png" id="2_1o0ph"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Oil_N.png" id="3_xv5hy"]
+
+[resource]
+resource_name = "Oil_oil"
+transparency = 4
+cull_mode = 2
+albedo_color = Color(0.2078833, 0.19926403, 0.15134948, 1)
+albedo_texture = ExtResource("1_cei8i")
+metallic = 0.94
+metallic_texture = ExtResource("2_1o0ph")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_1o0ph")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_xv5hy")
+ao_enabled = true
+ao_texture = ExtResource("2_1o0ph")
+metadata/_gltf_primary_texture_coord = 0

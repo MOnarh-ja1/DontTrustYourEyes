@@ -1,0 +1,205 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/WardFloor.tscn" id="r0"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/CeilingCoffer.glb" id="r1"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/CastPanel.tscn" id="r2"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/InfirmaryPanel.tscn" id="r3"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/StripLight.glb" id="r4"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/AccessPortal.tscn" id="r5"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/WardBed.tscn" id="r6"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/Bedside.tscn" id="r7"]
+[ext_resource type="PackedScene" path="res://Assets/Laboratory/VitalSigns.tscn" id="r8"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/IVStand.tscn" id="r9"]
+[ext_resource type="PackedScene" path="res://Assets/Props/EyeExam.glb" id="r10"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/VisitorsChair.tscn" id="r11"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/Handbasin.tscn" id="r12"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/OneWayGlass.glb" id="r13"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/InstrumentCart.tscn" id="r14"]
+[ext_resource type="PackedScene" path="res://Assets/Interactive/Flashlight.glb" id="r15"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/FoldingScreen.tscn" id="r16"]
+[ext_resource type="PackedScene" path="res://Assets/Props/Dustbin.glb" id="r17"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/StaffLocker.tscn" id="r18"]
+[ext_resource type="PackedScene" path="res://Assets/Props/WallClock.glb" id="r19"]
+[ext_resource type="PackedScene" path="res://Assets/Interactive/GroupPrint.glb" id="r20"]
+[ext_resource type="PackedScene" path="res://Assets/Props/ShardScatter.glb" id="r21"]
+[ext_resource type="PackedScene" path="res://Assets/Anomalies/MannequinStill.tscn" id="r22"]
+[ext_resource type="PackedScene" path="res://Assets/Anomalies/MissingColleague.tscn" id="r23"]
+[node name="WakeReversed" type="Node3D"]
+[node name="WardFloor_1" parent="." instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_2" parent="." instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_3" parent="." instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_4" parent="." instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CastPanel_5" parent="." instance=ExtResource("r2")]
+position = Vector3(-5.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(2.666667, 1.0, 1.0)
+[node name="InfirmaryPanel_6" parent="." instance=ExtResource("r3")]
+position = Vector3(-2.5, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.0)
+[node name="CastPanel_7" parent="." instance=ExtResource("r2")]
+position = Vector3(-3.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="StripLight_8" parent="." instance=ExtResource("r4")]
+position = Vector3(-2.0, 2.86, -1.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light9" type="OmniLight3D" parent="."]
+position = Vector3(-2.0, 2.581, -1.0)
+light_color = Color(0.823529,0.933333,0.996078,1)
+light_energy = 3
+omni_range = 6
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="WardFloor_10" parent="." instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_11" parent="." instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_12" parent="." instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_13" parent="." instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CastPanel_14" parent="." instance=ExtResource("r2")]
+position = Vector3(5.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(2.666667, 1.0, 1.0)
+[node name="InfirmaryPanel_15" parent="." instance=ExtResource("r3")]
+position = Vector3(2.5, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.0)
+[node name="CastPanel_16" parent="." instance=ExtResource("r2")]
+position = Vector3(3.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="StripLight_17" parent="." instance=ExtResource("r4")]
+position = Vector3(2.0, 2.86, -1.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light18" type="OmniLight3D" parent="."]
+position = Vector3(2.0, 2.581, -1.0)
+light_color = Color(1.0,0.4,0.282353,1)
+light_energy = 3
+omni_range = 6
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="AccessPortal_19" parent="." instance=ExtResource("r5")]
+position = Vector3(0.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_20" parent="." instance=ExtResource("r2")]
+position = Vector3(0.0, 2.4, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 0.2, 1.0)
+[node name="InsideOut21" type="Node3D" parent="."]
+position = Vector3(0.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+[node name="WardBed_22" parent="InsideOut21" instance=ExtResource("r6")]
+position = Vector3(-2.81, 0.0, -2.16)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Bedside_23" parent="InsideOut21" instance=ExtResource("r7")]
+position = Vector3(-1.927, 0.0, -2.77)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="VitalSigns_24" parent="InsideOut21" instance=ExtResource("r8")]
+position = Vector3(-1.927, 0.64, -2.77)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="IVStand_25" parent="InsideOut21" instance=ExtResource("r9")]
+position = Vector3(-3.92, 0.0, -1.815)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="EyeExam_26" parent="InsideOut21" instance=ExtResource("r10")]
+position = Vector3(-2.81, 1.637, -3.86)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="VisitorsChair_27" parent="InsideOut21" instance=ExtResource("r11")]
+position = Vector3(2.52, 0.0, -2.443)
+rotation_degrees = Vector3(0.0, -26.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Handbasin_28" parent="InsideOut21" instance=ExtResource("r12")]
+position = Vector3(4.411, 0.0, -0.981)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="OneWayGlass_29" parent="InsideOut21" instance=ExtResource("r13")]
+position = Vector3(4.79, 1.748, -0.986)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InstrumentCart_30" parent="InsideOut21" instance=ExtResource("r14")]
+position = Vector3(1.731, 0.0, 0.34)
+rotation_degrees = Vector3(0.0, -24.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Flashlight_31" parent="InsideOut21" instance=ExtResource("r15")]
+position = Vector3(1.71, 0.949, 0.328)
+rotation_degrees = Vector3(0.0, -24.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="FoldingScreen_32" parent="InsideOut21" instance=ExtResource("r16")]
+position = Vector3(-2.539, 0.0, 0.589)
+rotation_degrees = Vector3(0.0, 14.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Dustbin_33" parent="InsideOut21" instance=ExtResource("r17")]
+position = Vector3(3.755, 0.0, 1.769)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StaffLocker_34" parent="InsideOut21" instance=ExtResource("r18")]
+position = Vector3(-4.427, 0.0, 2.178)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WallClock_35" parent="InsideOut21" instance=ExtResource("r19")]
+position = Vector3(1.398, 2.098, -3.81)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="GroupPrint_36" parent="InsideOut21" instance=ExtResource("r20")]
+position = Vector3(-1.237, 0.007, 0.307)
+rotation_degrees = Vector3(-90.0, 33.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ShardScatter_37" parent="InsideOut21" instance=ExtResource("r21")]
+position = Vector3(-1.498, 0.01, -0.171)
+rotation_degrees = Vector3(0.0, 14.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Inscription38" type="Label3D" parent="InsideOut21"]
+position = Vector3(3.331, 2.089, -3.872)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+text = "0 1"
+font_size = 56
+outline_size = 0
+pixel_size = 0.009
+modulate = Color(0.239216,0.266667,0.239216,1)
+shaded = true
+double_sided = false
+[node name="MannequinStill_39" parent="." instance=ExtResource("r22")]
+position = Vector3(-0.9, 0.0, -0.078)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="MissingColleague_40" parent="." instance=ExtResource("r23")]
+position = Vector3(0.0, 1.661, -3.84)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)

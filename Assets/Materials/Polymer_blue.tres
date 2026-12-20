@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/Polymer_BC.png" id="1_bg37d"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Polymer_ORM.png" id="2_dbe0h"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Polymer_N.png" id="3_g002y"]
+
+[resource]
+resource_name = "Polymer_blue"
+albedo_color = Color(0.28440616, 0.43719444, 0.5179138, 1)
+albedo_texture = ExtResource("1_bg37d")
+metallic = 0.94
+metallic_texture = ExtResource("2_dbe0h")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_dbe0h")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_g002y")
+ao_enabled = true
+ao_texture = ExtResource("2_dbe0h")
+metadata/_gltf_primary_texture_coord = 0

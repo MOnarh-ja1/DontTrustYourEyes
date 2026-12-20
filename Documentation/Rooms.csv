@@ -1,0 +1,37 @@
+﻿Этаж,Сцена,№,Название,Центр X,Уровень Y,Центр Z,Кадр,"Доступная площадь центральной зоны 8 × 6 м, м²"
+1,Infirmary,01,Пробуждение,-25,-0.0,-6,Previews/Rooms/R01.jpg,38.3
+1,Infirmary,02,Приёмный покой,-15,-0.0,-6,Previews/Rooms/R02.jpg,34.6
+1,Infirmary,03,Операционная,-5,-0.0,-6,Previews/Rooms/R03.jpg,34.0
+1,Infirmary,04,Палата 06,5,-0.0,-6,Previews/Rooms/R04.jpg,28.3
+1,Infirmary,05,Палата 07,15,-0.0,-6,Previews/Rooms/R05.jpg,31.2
+1,Infirmary,06,Душевые,25,-0.0,-6,Previews/Rooms/R06.jpg,36.2
+1,Infirmary,07,Охрана,-25,-0.0,6,Previews/Rooms/R07.jpg,36.2
+1,Infirmary,08,Регистратура,-15,-0.0,6,Previews/Rooms/R08.jpg,32.4
+1,Infirmary,09,Вестибюль,-5,-0.0,6,Previews/Rooms/R09.jpg,26.7
+1,Infirmary,10,Столовая,5,-0.0,6,Previews/Rooms/R10.jpg,18.9
+1,Infirmary,11,Жилой блок,15,-0.0,6,Previews/Rooms/R11.jpg,30.4
+1,Infirmary,12,Аварийный выход,25,-0.0,6,Previews/Rooms/R12.jpg,39.3
+2,Research,13,Биохимия,-25,-3.6,-6,Previews/Rooms/R13.jpg,31.6
+2,Research,14,Криолаборатория,-15,-3.6,-6,Previews/Rooms/R14.jpg,27.6
+2,Research,15,Опыт 09,-5,-3.6,-6,Previews/Rooms/R15.jpg,35.6
+2,Research,16,Наблюдение,5,-3.6,-6,Previews/Rooms/R16.jpg,31.1
+2,Research,17,Электростимуляция,15,-3.6,-6,Previews/Rooms/R17.jpg,32.7
+2,Research,18,Рентген,25,-3.6,-6,Previews/Rooms/R18.jpg,34.5
+2,Research,19,Пост дежурного,-25,-3.6,6,Previews/Rooms/R19.jpg,33.6
+2,Research,20,Видеоконтроль,-15,-3.6,6,Previews/Rooms/R20.jpg,31.6
+2,Research,21,Серверная,-5,-3.6,6,Previews/Rooms/R21.jpg,26.8
+2,Research,22,Спецархив,5,-3.6,6,Previews/Rooms/R22.jpg,29.4
+2,Research,23,Кабинет директора,15,-3.6,6,Previews/Rooms/R23.jpg,34.5
+2,Research,24,Хранилище,25,-3.6,6,Previews/Rooms/R24.jpg,36.2
+3,Containment,25,Генераторная,-25,-7.2,-6,Previews/Rooms/R25.jpg,29.0
+3,Containment,26,Подстанция,-15,-7.2,-6,Previews/Rooms/R26.jpg,30.8
+3,Containment,27,Насосная,-5,-7.2,-6,Previews/Rooms/R27.jpg,30.2
+3,Containment,28,Мастерская,5,-7.2,-6,Previews/Rooms/R28.jpg,36.8
+3,Containment,29,Сектор ноль,15,-7.2,-6,Previews/Rooms/R29.jpg,27.6
+3,Containment,30,Карантин,25,-7.2,-6,Previews/Rooms/R30.jpg,29.1
+3,Containment,31,Резервный склад,-25,-7.2,6,Previews/Rooms/R31.jpg,29.8
+3,Containment,32,Теплоузел,-15,-7.2,6,Previews/Rooms/R32.jpg,30.1
+3,Containment,33,Секретный блок,-5,-7.2,6,Previews/Rooms/R33.jpg,32.1
+3,Containment,34,Капсульная,5,-7.2,6,Previews/Rooms/R34.jpg,28.8
+3,Containment,35,Комната повтора,15,-7.2,6,Previews/Rooms/R35.jpg,31.6
+3,Containment,36,Последний сеанс,25,-7.2,6,Previews/Rooms/R36.jpg,30.1

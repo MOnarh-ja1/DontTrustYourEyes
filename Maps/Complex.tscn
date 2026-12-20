@@ -1,0 +1,21 @@
+[gd_scene format=3]
+[ext_resource type="Environment" path="res://Lighting/Atmosphere.tres" id="r0"]
+[ext_resource type="PackedScene" path="res://Maps/Infirmary.tscn" id="r1"]
+[ext_resource type="PackedScene" path="res://Maps/Research.tscn" id="r2"]
+[ext_resource type="PackedScene" path="res://Maps/Containment.tscn" id="r3"]
+[node name="KONTUR_09" type="Node3D"]
+[node name="World1" type="WorldEnvironment" parent="."]
+position = Vector3(0.0, 0.0, 0.0)
+environment = ExtResource("r0")
+[node name="Infirmary_2" parent="." instance=ExtResource("r1")]
+position = Vector3(0.0, -0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Research_3" parent="." instance=ExtResource("r2")]
+position = Vector3(0.0, -3.6, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Containment_4" parent="." instance=ExtResource("r3")]
+position = Vector3(0.0, -7.2, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)

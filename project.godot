@@ -1,0 +1,12 @@
+config_version=5
+[application]
+config/name="Don't Trust Your Eyes | Section 09"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/anisotropic_filtering_level=2
+environment/defaults/default_clear_color=Color(0.026,0.038,0.046,1)

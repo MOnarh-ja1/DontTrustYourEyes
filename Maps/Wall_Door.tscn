@@ -1,0 +1,22 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/SpalledPanel.tscn" id="r0"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/AccessPortal.tscn" id="r1"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/PressureDoor.tscn" id="r2"]
+[ext_resource type="PackedScene" path="res://Assets/Electronics/BadgeScanner.tscn" id="r3"]
+[node name="Displace" type="Node3D"]
+[node name="SpalledPanel_1" parent="." instance=ExtResource("r0")]
+position = Vector3(0.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="AccessPortal_2" parent="." instance=ExtResource("r1")]
+position = Vector3(0.0, 0.0, 0.26)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PressureDoor_3" parent="." instance=ExtResource("r2")]
+position = Vector3(0.0, 0.0, 0.27)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="BadgeScanner_4" parent="." instance=ExtResource("r3")]
+position = Vector3(1.242, 1.52, 0.184)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)

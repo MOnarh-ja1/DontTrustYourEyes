@@ -1,0 +1,23 @@
+[gd_scene format=3]
+[sub_resource type="StandardMaterial3D" id="mat"]
+shading_mode = 0
+transparency = 1
+billboard_mode = 1
+albedo_color = Color(0.88,0.944,0.813,0.28)
+[sub_resource type="QuadMesh" id="q"]
+size = Vector2(0.006,0.006)
+material = SubResource("mat")
+[node name="Dust" type="CPUParticles3D"]
+amount = 104
+lifetime = 9.0
+preprocess = 4.0
+mesh = SubResource("q")
+emission_shape = 3
+emission_box_extents = Vector3(1.76,1.05,1.86)
+direction = Vector3(0.8,0.3,0.3)
+spread = 78.0
+gravity = Vector3(0,-0.01,0)
+initial_velocity_min = 0.01
+initial_velocity_max = 0.097
+scale_amount_min = 0.26
+scale_amount_max = 1.0

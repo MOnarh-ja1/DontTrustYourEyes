@@ -1,0 +1,15 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Interactive/InterviewVHS.glb" id="1"]
+[sub_resource type="BoxShape3D" id="box0"]
+size = Vector3(0.187, 0.103, 0.029)
+[sub_resource type="BoxShape3D" id="box1"]
+size = Vector3(0.184, 0.014, 0.026)
+[node name="InterviewVHS" instance=ExtResource("1")]
+[node name="Solid0" type="Area3D" parent="Body"]
+[node name="Box" type="CollisionShape3D" parent="Body/Solid0"]
+position = Vector3(0.0, 0.0, 0.0025)
+shape = SubResource("box0")
+[node name="Solid1" type="Area3D" parent="DustFlap"]
+[node name="Box" type="CollisionShape3D" parent="DustFlap/Solid1"]
+position = Vector3(0.0, 0.001, 0.012)
+shape = SubResource("box1")

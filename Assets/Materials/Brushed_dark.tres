@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/Brushed_BC.png" id="1_na3kv"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Brushed_ORM.png" id="2_1rah8"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Brushed_N.png" id="3_u0x6t"]
+
+[resource]
+resource_name = "Brushed_dark"
+albedo_color = Color(0.18194441, 0.21218328, 0.22932148, 1)
+albedo_texture = ExtResource("1_na3kv")
+metallic = 0.94
+metallic_texture = ExtResource("2_1rah8")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_1rah8")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_u0x6t")
+ao_enabled = true
+ao_texture = ExtResource("2_1rah8")
+metadata/_gltf_primary_texture_coord = 0

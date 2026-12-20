@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/Polymer_BC.png" id="1_1qlai"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Polymer_ORM.png" id="2_xchmi"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Polymer_N.png" id="3_vpi2f"]
+
+[resource]
+resource_name = "Polymer_black"
+albedo_color = Color(0.033408865, 0.04729824, 0.06590686, 1)
+albedo_texture = ExtResource("1_1qlai")
+metallic = 0.94
+metallic_texture = ExtResource("2_xchmi")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_xchmi")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_vpi2f")
+ao_enabled = true
+ao_texture = ExtResource("2_xchmi")
+metadata/_gltf_primary_texture_coord = 0

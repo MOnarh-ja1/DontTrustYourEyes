@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/Enamel_BC.png" id="1_i8h6g"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Enamel_ORM.png" id="2_urvxb"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Enamel_N.png" id="3_kyxkc"]
+
+[resource]
+resource_name = "Enamel_b"
+albedo_color = Color(0.25485548, 0.36350438, 0.453429, 1)
+albedo_texture = ExtResource("1_i8h6g")
+metallic = 0.94
+metallic_texture = ExtResource("2_urvxb")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_urvxb")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_kyxkc")
+ao_enabled = true
+ao_texture = ExtResource("2_urvxb")
+metadata/_gltf_primary_texture_coord = 0

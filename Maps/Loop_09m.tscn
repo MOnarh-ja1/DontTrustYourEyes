@@ -1,0 +1,120 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/SpalledPanel.tscn" id="r0"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/TerrazzoSlab.tscn" id="r1"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/CeilingCoffer.glb" id="r2"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/SteamHeader.glb" id="r3"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/StripLight.glb" id="r4"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/CastPanel.tscn" id="r5"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/FireDoor.tscn" id="r6"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/AccessPortal.tscn" id="r7"]
+[ext_resource type="PackedScene" path="res://Assets/Props/EscapeSign.glb" id="r8"]
+[node name="Loop" type="Node3D"]
+[node name="Stretch1" type="Node3D" parent="."]
+position = Vector3(0.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+[node name="SpalledPanel_2" parent="Stretch1" instance=ExtResource("r0")]
+position = Vector3(-1.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SpalledPanel_3" parent="Stretch1" instance=ExtResource("r0")]
+position = Vector3(1.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TerrazzoSlab_4" parent="Stretch1" instance=ExtResource("r1")]
+position = Vector3(0.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CeilingCoffer_5" parent="Stretch1" instance=ExtResource("r2")]
+position = Vector3(0.0, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SteamHeader_6" parent="Stretch1" instance=ExtResource("r3")]
+position = Vector3(1.278, 2.38, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StripLight_7" parent="Stretch1" instance=ExtResource("r4")]
+position = Vector3(0.0, 2.858, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light8" type="OmniLight3D" parent="Stretch1"]
+position = Vector3(0.0, 2.575, 0.0)
+light_color = Color(0.788235,0.941176,1.0,1)
+light_energy = 2.4
+omni_range = 5.5
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="CastPanel_9" parent="Stretch1" instance=ExtResource("r5")]
+position = Vector3(-1.5, 0.0, -3.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_10" parent="Stretch1" instance=ExtResource("r5")]
+position = Vector3(1.5, 0.0, -3.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TerrazzoSlab_11" parent="Stretch1" instance=ExtResource("r1")]
+position = Vector3(0.0, 0.0, -3.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CeilingCoffer_12" parent="Stretch1" instance=ExtResource("r2")]
+position = Vector3(0.0, 3.27, -3.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SteamHeader_13" parent="Stretch1" instance=ExtResource("r3")]
+position = Vector3(1.278, 2.38, -3.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_14" parent="Stretch1" instance=ExtResource("r5")]
+position = Vector3(-1.5, 0.0, -6.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_15" parent="Stretch1" instance=ExtResource("r5")]
+position = Vector3(1.5, 0.0, -6.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TerrazzoSlab_16" parent="Stretch1" instance=ExtResource("r1")]
+position = Vector3(0.0, 0.0, -6.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CeilingCoffer_17" parent="Stretch1" instance=ExtResource("r2")]
+position = Vector3(0.0, 3.27, -6.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SteamHeader_18" parent="Stretch1" instance=ExtResource("r3")]
+position = Vector3(1.278, 2.38, -6.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StripLight_19" parent="Stretch1" instance=ExtResource("r4")]
+position = Vector3(0.0, 2.858, -6.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light20" type="OmniLight3D" parent="Stretch1"]
+position = Vector3(0.0, 2.575, -6.0)
+light_color = Color(1.0,0.388235,0.298039,1)
+light_energy = 2.4
+omni_range = 5.5
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="FireDoor_21" parent="Stretch1" instance=ExtResource("r6")]
+position = Vector3(0.0, 0.0, -7.189)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="AccessPortal_22" parent="Stretch1" instance=ExtResource("r7")]
+position = Vector3(0.0, 0.0, -7.218)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_23" parent="Stretch1" instance=ExtResource("r5")]
+position = Vector3(0.0, 0.0, -7.5)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="EscapeSign_24" parent="Stretch1" instance=ExtResource("r8")]
+position = Vector3(0.0, 2.628, -7.335)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)

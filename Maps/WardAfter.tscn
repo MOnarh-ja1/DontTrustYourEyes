@@ -1,0 +1,180 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/WardFloor.tscn" id="r0"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/CeilingCoffer.glb" id="r1"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/SpalledPanel.tscn" id="r2"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/CastPanel.tscn" id="r3"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/StripLight.glb" id="r4"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/AccessPortal.tscn" id="r5"]
+[ext_resource type="PackedScene" path="res://Assets/Anomalies/DelayedReflection.tscn" id="r6"]
+[ext_resource type="PackedScene" path="res://Assets/Anomalies/SpeakerLies.tscn" id="r7"]
+[ext_resource type="PackedScene" path="res://Assets/Anomalies/BurnedConsole.tscn" id="r8"]
+[ext_resource type="PackedScene" path="res://Assets/Anomalies/MannequinTilt.tscn" id="r9"]
+[ext_resource type="PackedScene" path="res://Assets/Props/PlasterRubble.glb" id="r10"]
+[ext_resource type="PackedScene" path="res://Assets/Props/ShardScatter.glb" id="r11"]
+[node name="WardAfter" type="Node3D"]
+[node name="WardFloor_1" parent="." instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_2" parent="." instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_3" parent="." instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_4" parent="." instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="SpalledPanel_5" parent="." instance=ExtResource("r2")]
+position = Vector3(-5.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(2.666667, 1.0, 1.0)
+[node name="SpalledPanel_6" parent="." instance=ExtResource("r2")]
+position = Vector3(-2.5, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.0)
+[node name="CastPanel_7" parent="." instance=ExtResource("r3")]
+position = Vector3(-3.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="StripLight_8" parent="." instance=ExtResource("r4")]
+position = Vector3(-2.0, 2.86, -1.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light9" type="OmniLight3D" parent="."]
+position = Vector3(-2.0, 2.581, -1.0)
+light_color = Color(0.823529,0.933333,0.996078,1)
+light_energy = 3
+omni_range = 6
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="WardFloor_10" parent="." instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_11" parent="." instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_12" parent="." instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_13" parent="." instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="SpalledPanel_14" parent="." instance=ExtResource("r2")]
+position = Vector3(5.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(2.666667, 1.0, 1.0)
+[node name="SpalledPanel_15" parent="." instance=ExtResource("r2")]
+position = Vector3(2.5, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.0)
+[node name="CastPanel_16" parent="." instance=ExtResource("r3")]
+position = Vector3(3.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="StripLight_17" parent="." instance=ExtResource("r4")]
+position = Vector3(2.0, 2.86, -1.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light18" type="OmniLight3D" parent="."]
+position = Vector3(2.0, 2.581, -1.0)
+light_color = Color(1.0,0.4,0.282353,1)
+light_energy = 3
+omni_range = 6
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="AccessPortal_19" parent="." instance=ExtResource("r5")]
+position = Vector3(0.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_20" parent="." instance=ExtResource("r3")]
+position = Vector3(0.0, 2.4, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 0.2, 1.0)
+[node name="DelayedReflection_21" parent="." instance=ExtResource("r6")]
+position = Vector3(0.0, 0.0, -3.718)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SpeakerLies_22" parent="." instance=ExtResource("r7")]
+position = Vector3(-2.813, 1.74, -3.84)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="BurnedConsole_23" parent="." instance=ExtResource("r8")]
+position = Vector3(-2.481, 0.0, -2.163)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="MannequinTilt_24" parent="." instance=ExtResource("r9")]
+position = Vector3(2.413, 0.0, -2.12)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PlasterRubble_25" parent="." instance=ExtResource("r10")]
+position = Vector3(-3.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ShardScatter_26" parent="." instance=ExtResource("r11")]
+position = Vector3(-3.0, 0.008, 1.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PlasterRubble_27" parent="." instance=ExtResource("r10")]
+position = Vector3(-2.0, 0.0, 0.14112)
+rotation_degrees = Vector3(0.0, 64.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ShardScatter_28" parent="." instance=ExtResource("r11")]
+position = Vector3(-2.0, 0.008, 0.540302)
+rotation_degrees = Vector3(0.0, 42.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PlasterRubble_29" parent="." instance=ExtResource("r10")]
+position = Vector3(-1.0, 0.0, -0.279415)
+rotation_degrees = Vector3(0.0, 128.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ShardScatter_30" parent="." instance=ExtResource("r11")]
+position = Vector3(-1.0, 0.008, -0.416147)
+rotation_degrees = Vector3(0.0, 84.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PlasterRubble_31" parent="." instance=ExtResource("r10")]
+position = Vector3(0.0, 0.0, 0.412118)
+rotation_degrees = Vector3(0.0, 192.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ShardScatter_32" parent="." instance=ExtResource("r11")]
+position = Vector3(0.0, 0.008, -0.989992)
+rotation_degrees = Vector3(0.0, 126.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PlasterRubble_33" parent="." instance=ExtResource("r10")]
+position = Vector3(1.0, 0.0, -0.536573)
+rotation_degrees = Vector3(0.0, 256.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ShardScatter_34" parent="." instance=ExtResource("r11")]
+position = Vector3(1.0, 0.008, -0.653644)
+rotation_degrees = Vector3(0.0, 168.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PlasterRubble_35" parent="." instance=ExtResource("r10")]
+position = Vector3(2.0, 0.0, 0.650288)
+rotation_degrees = Vector3(0.0, 320.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ShardScatter_36" parent="." instance=ExtResource("r11")]
+position = Vector3(2.0, 0.008, 0.283662)
+rotation_degrees = Vector3(0.0, 210.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PlasterRubble_37" parent="." instance=ExtResource("r10")]
+position = Vector3(3.0, 0.0, -0.750987)
+rotation_degrees = Vector3(0.0, 384.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ShardScatter_38" parent="." instance=ExtResource("r11")]
+position = Vector3(3.0, 0.008, 0.96017)
+rotation_degrees = Vector3(0.0, 252.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)

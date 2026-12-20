@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/Canvas_BC.png" id="1_7ysld"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Canvas_ORM.png" id="2_fu6ah"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Canvas_N.png" id="3_ff42h"]
+
+[resource]
+resource_name = "Canvas_f"
+albedo_color = Color(0.6960069, 0.76612425, 0.73503107, 1)
+albedo_texture = ExtResource("1_7ysld")
+metallic = 0.94
+metallic_texture = ExtResource("2_fu6ah")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_fu6ah")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_ff42h")
+ao_enabled = true
+ao_texture = ExtResource("2_fu6ah")
+metadata/_gltf_primary_texture_coord = 0

@@ -1,0 +1,9 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/WaitingCouch.glb" id="1"]
+[sub_resource type="BoxShape3D" id="box0"]
+size = Vector3(2.038, 0.9395, 0.72997)
+[node name="WaitingCouch" instance=ExtResource("1")]
+[node name="Solid0" type="StaticBody3D" parent="Body"]
+[node name="Box" type="CollisionShape3D" parent="Body/Solid0"]
+position = Vector3(0.0, 0.46975, -0.020485)
+shape = SubResource("box0")

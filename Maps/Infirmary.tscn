@@ -1,0 +1,4114 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/WardFloor.tscn" id="r0"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/CeilingCoffer.glb" id="r1"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/InfirmaryPanel.tscn" id="r2"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/AccessPortal.tscn" id="r3"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/SpalledPanel.tscn" id="r4"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/LoadBeam.glb" id="r5"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/ReturnGrate.glb" id="r6"]
+[ext_resource type="PackedScene" path="res://Assets/Electronics/CCTV.glb" id="r7"]
+[ext_resource type="PackedScene" path="res://Assets/Props/PipeStain.glb" id="r8"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/SteamHeader.glb" id="r9"]
+[ext_resource type="PackedScene" path="res://Assets/Electronics/BadgeScanner.glb" id="r10"]
+[ext_resource type="PackedScene" path="res://Assets/Props/Restricted.glb" id="r11"]
+[ext_resource type="PackedScene" path="res://Assets/Props/Extinguisher.tscn" id="r12"]
+[ext_resource type="PackedScene" path="res://Assets/Electronics/WallIntercom.glb" id="r13"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/WardBed.tscn" id="r14"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/Bedside.tscn" id="r15"]
+[ext_resource type="PackedScene" path="res://Assets/Laboratory/VitalSigns.tscn" id="r16"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/IVStand.tscn" id="r17"]
+[ext_resource type="PackedScene" path="res://Assets/Props/EyeExam.glb" id="r18"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/VisitorsChair.tscn" id="r19"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/Handbasin.tscn" id="r20"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/OneWayGlass.glb" id="r21"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/InstrumentCart.tscn" id="r22"]
+[ext_resource type="PackedScene" path="res://Assets/Interactive/Flashlight.glb" id="r23"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/FoldingScreen.tscn" id="r24"]
+[ext_resource type="PackedScene" path="res://Assets/Props/Dustbin.glb" id="r25"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/StaffLocker.tscn" id="r26"]
+[ext_resource type="PackedScene" path="res://Assets/Props/WallClock.glb" id="r27"]
+[ext_resource type="PackedScene" path="res://Assets/Interactive/GroupPrint.glb" id="r28"]
+[ext_resource type="PackedScene" path="res://Assets/Props/ShardScatter.glb" id="r29"]
+[ext_resource type="PackedScene" path="res://Assets/Electronics/PagingHorn.glb" id="r30"]
+[ext_resource type="PackedScene" path="res://Assets/Laboratory/XRayBoard.glb" id="r31"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/DrugSafe.tscn" id="r32"]
+[ext_resource type="PackedScene" path="res://Assets/Laboratory/OxygenTank.tscn" id="r33"]
+[ext_resource type="PackedScene" path="res://Assets/Props/Scalpel.glb" id="r34"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/Trolley.tscn" id="r35"]
+[ext_resource type="PackedScene" path="res://Assets/Laboratory/SurgicalLamp.glb" id="r36"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/WaitingCouch.tscn" id="r37"]
+[ext_resource type="PackedScene" path="res://Assets/Props/PlasterDust.glb" id="r38"]
+[ext_resource type="PackedScene" path="res://Assets/Laboratory/OperatingTable.tscn" id="r39"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/WetBench.tscn" id="r40"]
+[ext_resource type="PackedScene" path="res://Assets/Laboratory/BloodRack.tscn" id="r41"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/HallBench.tscn" id="r42"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/RestraintBed.tscn" id="r43"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/ShowerTree.tscn" id="r44"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/InspectionPartition.tscn" id="r45"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/WC.tscn" id="r46"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/ChangingBank.tscn" id="r47"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/TerrazzoSlab.tscn" id="r48"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/CastPanel.tscn" id="r49"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/ClerkDesk.tscn" id="r50"]
+[ext_resource type="PackedScene" path="res://Assets/Electronics/SurveillanceCRT.tscn" id="r51"]
+[ext_resource type="PackedScene" path="res://Assets/Electronics/Keyboard.tscn" id="r52"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/SwivelChair.tscn" id="r53"]
+[ext_resource type="PackedScene" path="res://Assets/Electronics/DeskPhone.tscn" id="r54"]
+[ext_resource type="PackedScene" path="res://Assets/Props/CoffeeMug.glb" id="r55"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/FileTower.tscn" id="r56"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/DossierCase.tscn" id="r57"]
+[ext_resource type="PackedScene" path="res://Assets/Props/StaffPortrait.glb" id="r58"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/RailSeats.tscn" id="r59"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/RecordsDesk.tscn" id="r60"]
+[ext_resource type="PackedScene" path="res://Assets/Props/IntakeForms.glb" id="r61"]
+[ext_resource type="PackedScene" path="res://Assets/Electronics/Hotline.tscn" id="r62"]
+[ext_resource type="PackedScene" path="res://Assets/Interactive/WalkieTalkie.glb" id="r63"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/ServicePier.tscn" id="r64"]
+[ext_resource type="PackedScene" path="res://Assets/Props/Extinguisher.glb" id="r65"]
+[ext_resource type="PackedScene" path="res://Assets/Interactive/InterviewVHS.glb" id="r66"]
+[ext_resource type="PackedScene" path="res://Assets/Electronics/TerminalCRT.tscn" id="r67"]
+[ext_resource type="PackedScene" path="res://Assets/Interactive/Clearance09.glb" id="r68"]
+[ext_resource type="PackedScene" path="res://Assets/Electronics/ControlDesk.tscn" id="r69"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/TaskStool.tscn" id="r70"]
+[ext_resource type="PackedScene" path="res://Assets/Props/SectorOne.glb" id="r71"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/GuardRail.tscn" id="r72"]
+[ext_resource type="PackedScene" path="res://Assets/Props/DailyPress.glb" id="r73"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/MessTable.tscn" id="r74"]
+[ext_resource type="PackedScene" path="res://Assets/Props/MealTray.glb" id="r75"]
+[ext_resource type="PackedScene" path="res://Assets/Props/TinCup.glb" id="r76"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/BunkBed.tscn" id="r77"]
+[ext_resource type="PackedScene" path="res://Assets/Furniture/CanteenChair.tscn" id="r78"]
+[ext_resource type="PackedScene" path="res://Assets/Props/Thermos.glb" id="r79"]
+[ext_resource type="PackedScene" path="res://Assets/Props/EscapeSign.glb" id="r80"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/FireDoor.tscn" id="r81"]
+[ext_resource type="PackedScene" path="res://Assets/Industrial/Switchboard.glb" id="r82"]
+[ext_resource type="PackedScene" path="res://Assets/Industrial/EmergencyStation.glb" id="r83"]
+[ext_resource type="PackedScene" path="res://Assets/Industrial/CableRun.glb" id="r84"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/DrainDeck.tscn" id="r85"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/FloodPanel.tscn" id="r86"]
+[ext_resource type="PackedScene" path="res://Assets/Industrial/MainValve.glb" id="r87"]
+[ext_resource type="PackedScene" path="res://Assets/Industrial/ExtractionFan.tscn" id="r88"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/LiftGuide.tscn" id="r89"]
+[ext_resource type="Texture2D" path="res://Lighting/Occlusion0.png" id="r90"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/StripLight.glb" id="r91"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/SodiumCage.glb" id="r92"]
+[ext_resource type="PackedScene" path="res://Lighting/Flicker.tscn" id="r93"]
+[ext_resource type="PackedScene" path="res://Lighting/Motes.tscn" id="r94"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/AlarmBeacon.glb" id="r95"]
+[sub_resource type="Shader" id="shade"]
+code = "shader_type spatial;
+render_mode unshaded, cull_back, depth_draw_never;
+uniform sampler2D baked;
+void fragment() {ALBEDO=vec3(0.008,0.012,0.014); ALPHA=texture(baked,UV).r;}"
+[sub_resource type="ShaderMaterial" id="ao"]
+shader = SubResource("shade")
+shader_parameter/baked = ExtResource("r90")
+[sub_resource type="PlaneMesh" id="deck"]
+size = Vector2(66,24)
+material = SubResource("ao")
+[node name="Level_01" type="Node3D"]
+[node name="R01_1" type="Node3D" parent="."]
+position = Vector3(-25.0, 0.0, -6.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+[node name="WardFloor_2" parent="R01_1" instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_3" parent="R01_1" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_4" parent="R01_1" instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_5" parent="R01_1" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_6" parent="R01_1" instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_7" parent="R01_1" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_8" parent="R01_1" instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_9" parent="R01_1" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="InfirmaryPanel_10" parent="R01_1" instance=ExtResource("r2")]
+position = Vector3(-2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_11" parent="R01_1" instance=ExtResource("r2")]
+position = Vector3(2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_12" parent="R01_1" instance=ExtResource("r2")]
+position = Vector3(0.0, 2.4, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_13" parent="R01_1" instance=ExtResource("r3")]
+position = Vector3(0.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InfirmaryPanel_14" parent="R01_1" instance=ExtResource("r2")]
+position = Vector3(-2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="SpalledPanel_15" parent="R01_1" instance=ExtResource("r4")]
+position = Vector3(2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="InfirmaryPanel_16" parent="R01_1" instance=ExtResource("r2")]
+position = Vector3(-5.0, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="InfirmaryPanel_17" parent="R01_1" instance=ExtResource("r2")]
+position = Vector3(-5.0, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="InfirmaryPanel_18" parent="R01_1" instance=ExtResource("r2")]
+position = Vector3(5.0, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="InfirmaryPanel_19" parent="R01_1" instance=ExtResource("r2")]
+position = Vector3(5.0, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="LoadBeam_20" parent="R01_1" instance=ExtResource("r5")]
+position = Vector3(0.0, 2.821, 1.097)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(3.27, 1.0, 1.0)
+[node name="ReturnGrate_21" parent="R01_1" instance=ExtResource("r6")]
+position = Vector3(-2.117, 2.442, 3.856)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CCTV_22" parent="R01_1" instance=ExtResource("r7")]
+position = Vector3(2.359, 2.412, 3.852)
+rotation_degrees = Vector3(0.0, 205.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PipeStain_23" parent="R01_1" instance=ExtResource("r8")]
+position = Vector3(-2.117, 1.991, 3.854)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SteamHeader_24" parent="R01_1" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, -1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="SteamHeader_25" parent="R01_1" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, 1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="Inscription26" type="Label3D" parent="R01_1"]
+position = Vector3(0.0, 2.603, 4.143)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+text = "01   /   ПРОБУЖДЕНИЕ"
+font_size = 56
+outline_size = 0
+pixel_size = 0.0036
+modulate = Color(0.901961,0.87451,0.764706,1)
+shaded = true
+double_sided = false
+[node name="BadgeScanner_27" parent="R01_1" instance=ExtResource("r10")]
+position = Vector3(1.22, 1.363, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Restricted_28" parent="R01_1" instance=ExtResource("r11")]
+position = Vector3(-1.534, 1.576, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.681, 0.681, 0.681)
+[node name="Extinguisher_29" parent="R01_1" instance=ExtResource("r12")]
+position = Vector3(-3.909, 0.0, 4.296)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WallIntercom_30" parent="R01_1" instance=ExtResource("r13")]
+position = Vector3(-3.912, 1.451, 4.168)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WardBed_31" parent="R01_1" instance=ExtResource("r14")]
+position = Vector3(-2.81, 0.0, -2.16)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Bedside_32" parent="R01_1" instance=ExtResource("r15")]
+position = Vector3(-1.927, 0.0, -2.77)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="VitalSigns_33" parent="R01_1" instance=ExtResource("r16")]
+position = Vector3(-1.927, 0.64, -2.77)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="IVStand_34" parent="R01_1" instance=ExtResource("r17")]
+position = Vector3(-3.92, 0.0, -1.815)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="EyeExam_35" parent="R01_1" instance=ExtResource("r18")]
+position = Vector3(-2.81, 1.637, -3.86)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="VisitorsChair_36" parent="R01_1" instance=ExtResource("r19")]
+position = Vector3(2.52, 0.0, -2.443)
+rotation_degrees = Vector3(0.0, -26.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Handbasin_37" parent="R01_1" instance=ExtResource("r20")]
+position = Vector3(4.411, 0.0, -0.981)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="OneWayGlass_38" parent="R01_1" instance=ExtResource("r21")]
+position = Vector3(4.79, 1.748, -0.986)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InstrumentCart_39" parent="R01_1" instance=ExtResource("r22")]
+position = Vector3(1.731, 0.0, 0.34)
+rotation_degrees = Vector3(0.0, -24.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Flashlight_40" parent="R01_1" instance=ExtResource("r23")]
+position = Vector3(1.71, 0.949, 0.328)
+rotation_degrees = Vector3(0.0, -24.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="FoldingScreen_41" parent="R01_1" instance=ExtResource("r24")]
+position = Vector3(-2.539, 0.0, 0.589)
+rotation_degrees = Vector3(0.0, 14.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Dustbin_42" parent="R01_1" instance=ExtResource("r25")]
+position = Vector3(3.755, 0.0, 1.769)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StaffLocker_43" parent="R01_1" instance=ExtResource("r26")]
+position = Vector3(-4.427, 0.0, 2.178)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WallClock_44" parent="R01_1" instance=ExtResource("r27")]
+position = Vector3(1.398, 2.098, -3.81)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="GroupPrint_45" parent="R01_1" instance=ExtResource("r28")]
+position = Vector3(-1.237, 0.007, 0.307)
+rotation_degrees = Vector3(-90.0, 33.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ShardScatter_46" parent="R01_1" instance=ExtResource("r29")]
+position = Vector3(-1.498, 0.01, -0.171)
+rotation_degrees = Vector3(0.0, 14.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Inscription47" type="Label3D" parent="R01_1"]
+position = Vector3(3.331, 2.089, -3.872)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+text = "0 1"
+font_size = 56
+outline_size = 0
+pixel_size = 0.009
+modulate = Color(0.239216,0.266667,0.239216,1)
+shaded = true
+double_sided = false
+[node name="R02_48" type="Node3D" parent="."]
+position = Vector3(-15.0, 0.0, -6.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+[node name="WardFloor_49" parent="R02_48" instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_50" parent="R02_48" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_51" parent="R02_48" instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_52" parent="R02_48" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_53" parent="R02_48" instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_54" parent="R02_48" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_55" parent="R02_48" instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_56" parent="R02_48" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="InfirmaryPanel_57" parent="R02_48" instance=ExtResource("r2")]
+position = Vector3(-2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_58" parent="R02_48" instance=ExtResource("r2")]
+position = Vector3(2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_59" parent="R02_48" instance=ExtResource("r2")]
+position = Vector3(0.0, 2.4, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_60" parent="R02_48" instance=ExtResource("r3")]
+position = Vector3(0.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InfirmaryPanel_61" parent="R02_48" instance=ExtResource("r2")]
+position = Vector3(-2.955, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_62" parent="R02_48" instance=ExtResource("r2")]
+position = Vector3(2.955, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_63" parent="R02_48" instance=ExtResource("r2")]
+position = Vector3(0.0, 2.4, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_64" parent="R02_48" instance=ExtResource("r3")]
+position = Vector3(0.0, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InfirmaryPanel_65" parent="R02_48" instance=ExtResource("r2")]
+position = Vector3(5.0, 0.0, -2.5)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InfirmaryPanel_66" parent="R02_48" instance=ExtResource("r2")]
+position = Vector3(5.0, 0.0, 2.5)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InfirmaryPanel_67" parent="R02_48" instance=ExtResource("r2")]
+position = Vector3(5.0, 2.4, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_68" parent="R02_48" instance=ExtResource("r3")]
+position = Vector3(5.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="LoadBeam_69" parent="R02_48" instance=ExtResource("r5")]
+position = Vector3(0.0, 2.821, 1.097)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(3.27, 1.0, 1.0)
+[node name="ReturnGrate_70" parent="R02_48" instance=ExtResource("r6")]
+position = Vector3(-2.117, 2.442, 3.856)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PagingHorn_71" parent="R02_48" instance=ExtResource("r30")]
+position = Vector3(2.359, 2.412, 3.852)
+rotation_degrees = Vector3(0.0, 205.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SteamHeader_72" parent="R02_48" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, -1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="SteamHeader_73" parent="R02_48" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, 1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="Inscription74" type="Label3D" parent="R02_48"]
+position = Vector3(0.0, 2.603, 4.143)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+text = "02   /   ПРИЁМНЫЙ ПОКОЙ"
+font_size = 56
+outline_size = 0
+pixel_size = 0.0036
+modulate = Color(0.901961,0.87451,0.764706,1)
+shaded = true
+double_sided = false
+[node name="BadgeScanner_75" parent="R02_48" instance=ExtResource("r10")]
+position = Vector3(1.22, 1.363, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Restricted_76" parent="R02_48" instance=ExtResource("r11")]
+position = Vector3(-1.534, 1.576, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.681, 0.681, 0.681)
+[node name="PagingHorn_77" parent="R02_48" instance=ExtResource("r30")]
+position = Vector3(2.31, 2.366, 4.166)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="XRayBoard_78" parent="R02_48" instance=ExtResource("r31")]
+position = Vector3(1.676, 1.72, -3.81)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="DrugSafe_79" parent="R02_48" instance=ExtResource("r32")]
+position = Vector3(-3.61, 0.0, -3.408)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="DrugSafe_80" parent="R02_48" instance=ExtResource("r32")]
+position = Vector3(-2.52, 0.0, -3.408)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Handbasin_81" parent="R02_48" instance=ExtResource("r20")]
+position = Vector3(3.855, 0.0, -3.283)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="OxygenTank_82" parent="R02_48" instance=ExtResource("r33")]
+position = Vector3(-1.475, 0.0, -3.308)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InstrumentCart_83" parent="R02_48" instance=ExtResource("r22")]
+position = Vector3(1.87, 0.0, -1.208)
+rotation_degrees = Vector3(0.0, 27.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Scalpel_84" parent="R02_48" instance=ExtResource("r34")]
+position = Vector3(1.79, 0.917, -1.208)
+rotation_degrees = Vector3(0.0, 32.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Trolley_85" parent="R02_48" instance=ExtResource("r35")]
+position = Vector3(-0.43, 0.0, -0.445)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SurgicalLamp_86" parent="R02_48" instance=ExtResource("r36")]
+position = Vector3(-0.623, 2.934, -0.577)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="IVStand_87" parent="R02_48" instance=ExtResource("r17")]
+position = Vector3(-2.148, 0.0, -0.708)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="FoldingScreen_88" parent="R02_48" instance=ExtResource("r24")]
+position = Vector3(-3.634, 0.0, -0.095)
+rotation_degrees = Vector3(0.0, 87.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Bedside_89" parent="R02_48" instance=ExtResource("r15")]
+position = Vector3(-2.481, 0.0, 1.523)
+rotation_degrees = Vector3(0.0, 25.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="VitalSigns_90" parent="R02_48" instance=ExtResource("r16")]
+position = Vector3(-2.481, 0.64, 1.523)
+rotation_degrees = Vector3(0.0, 25.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WaitingCouch_91" parent="R02_48" instance=ExtResource("r37")]
+position = Vector3(3.958, 0.0, 1.11)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Dustbin_92" parent="R02_48" instance=ExtResource("r25")]
+position = Vector3(3.784, 0.0, 2.761)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="R03_93" type="Node3D" parent="."]
+position = Vector3(-5.0, 0.0, -6.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+[node name="WardFloor_94" parent="R03_93" instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_95" parent="R03_93" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_96" parent="R03_93" instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_97" parent="R03_93" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_98" parent="R03_93" instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_99" parent="R03_93" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_100" parent="R03_93" instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_101" parent="R03_93" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="InfirmaryPanel_102" parent="R03_93" instance=ExtResource("r2")]
+position = Vector3(-2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_103" parent="R03_93" instance=ExtResource("r2")]
+position = Vector3(2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_104" parent="R03_93" instance=ExtResource("r2")]
+position = Vector3(0.0, 2.4, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_105" parent="R03_93" instance=ExtResource("r3")]
+position = Vector3(0.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InfirmaryPanel_106" parent="R03_93" instance=ExtResource("r2")]
+position = Vector3(-2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="InfirmaryPanel_107" parent="R03_93" instance=ExtResource("r2")]
+position = Vector3(2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="InfirmaryPanel_108" parent="R03_93" instance=ExtResource("r2")]
+position = Vector3(5.0, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="InfirmaryPanel_109" parent="R03_93" instance=ExtResource("r2")]
+position = Vector3(5.0, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="LoadBeam_110" parent="R03_93" instance=ExtResource("r5")]
+position = Vector3(0.0, 2.821, 1.097)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(3.27, 1.0, 1.0)
+[node name="ReturnGrate_111" parent="R03_93" instance=ExtResource("r6")]
+position = Vector3(-2.117, 2.442, 3.856)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CCTV_112" parent="R03_93" instance=ExtResource("r7")]
+position = Vector3(2.359, 2.412, 3.852)
+rotation_degrees = Vector3(0.0, 205.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PlasterDust_113" parent="R03_93" instance=ExtResource("r38")]
+position = Vector3(-2.0, 0.007, 2.661)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SteamHeader_114" parent="R03_93" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, -1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="SteamHeader_115" parent="R03_93" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, 1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="Inscription116" type="Label3D" parent="R03_93"]
+position = Vector3(0.0, 2.603, 4.143)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+text = "03   /   ОПЕРАЦИОННАЯ"
+font_size = 56
+outline_size = 0
+pixel_size = 0.0036
+modulate = Color(0.901961,0.87451,0.764706,1)
+shaded = true
+double_sided = false
+[node name="BadgeScanner_117" parent="R03_93" instance=ExtResource("r10")]
+position = Vector3(1.22, 1.363, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Restricted_118" parent="R03_93" instance=ExtResource("r11")]
+position = Vector3(-1.534, 1.576, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.681, 0.681, 0.681)
+[node name="Extinguisher_119" parent="R03_93" instance=ExtResource("r12")]
+position = Vector3(-3.909, 0.0, 4.296)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WallIntercom_120" parent="R03_93" instance=ExtResource("r13")]
+position = Vector3(-3.912, 1.451, 4.168)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="XRayBoard_121" parent="R03_93" instance=ExtResource("r31")]
+position = Vector3(1.676, 1.72, -3.81)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="DrugSafe_122" parent="R03_93" instance=ExtResource("r32")]
+position = Vector3(-3.61, 0.0, -3.408)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="DrugSafe_123" parent="R03_93" instance=ExtResource("r32")]
+position = Vector3(-2.52, 0.0, -3.408)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Handbasin_124" parent="R03_93" instance=ExtResource("r20")]
+position = Vector3(3.855, 0.0, -3.283)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="OxygenTank_125" parent="R03_93" instance=ExtResource("r33")]
+position = Vector3(-1.475, 0.0, -3.308)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InstrumentCart_126" parent="R03_93" instance=ExtResource("r22")]
+position = Vector3(1.87, 0.0, -1.208)
+rotation_degrees = Vector3(0.0, 27.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Scalpel_127" parent="R03_93" instance=ExtResource("r34")]
+position = Vector3(1.79, 0.917, -1.208)
+rotation_degrees = Vector3(0.0, 32.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="OperatingTable_128" parent="R03_93" instance=ExtResource("r39")]
+position = Vector3(-0.43, 0.0, -0.445)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SurgicalLamp_129" parent="R03_93" instance=ExtResource("r36")]
+position = Vector3(-0.623, 2.934, -0.577)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="IVStand_130" parent="R03_93" instance=ExtResource("r17")]
+position = Vector3(-2.148, 0.0, -0.708)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="FoldingScreen_131" parent="R03_93" instance=ExtResource("r24")]
+position = Vector3(-3.634, 0.0, -0.095)
+rotation_degrees = Vector3(0.0, 87.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Bedside_132" parent="R03_93" instance=ExtResource("r15")]
+position = Vector3(-2.481, 0.0, 1.523)
+rotation_degrees = Vector3(0.0, 25.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="VitalSigns_133" parent="R03_93" instance=ExtResource("r16")]
+position = Vector3(-2.481, 0.64, 1.523)
+rotation_degrees = Vector3(0.0, 25.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WetBench_134" parent="R03_93" instance=ExtResource("r40")]
+position = Vector3(4.169, 0.0, 0.651)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="BloodRack_135" parent="R03_93" instance=ExtResource("r41")]
+position = Vector3(4.17, 0.92, 0.69)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="XRayBoard_136" parent="R03_93" instance=ExtResource("r31")]
+position = Vector3(4.797, 1.748, 0.558)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="R04_137" type="Node3D" parent="."]
+position = Vector3(5.0, 0.0, -6.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+[node name="WardFloor_138" parent="R04_137" instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_139" parent="R04_137" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_140" parent="R04_137" instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_141" parent="R04_137" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_142" parent="R04_137" instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_143" parent="R04_137" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_144" parent="R04_137" instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_145" parent="R04_137" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="InfirmaryPanel_146" parent="R04_137" instance=ExtResource("r2")]
+position = Vector3(-2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_147" parent="R04_137" instance=ExtResource("r2")]
+position = Vector3(2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_148" parent="R04_137" instance=ExtResource("r2")]
+position = Vector3(0.0, 2.4, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_149" parent="R04_137" instance=ExtResource("r3")]
+position = Vector3(0.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InfirmaryPanel_150" parent="R04_137" instance=ExtResource("r2")]
+position = Vector3(-2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="InfirmaryPanel_151" parent="R04_137" instance=ExtResource("r2")]
+position = Vector3(2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="InfirmaryPanel_152" parent="R04_137" instance=ExtResource("r2")]
+position = Vector3(5.0, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="InfirmaryPanel_153" parent="R04_137" instance=ExtResource("r2")]
+position = Vector3(5.0, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="LoadBeam_154" parent="R04_137" instance=ExtResource("r5")]
+position = Vector3(0.0, 2.821, 1.097)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(3.27, 1.0, 1.0)
+[node name="ReturnGrate_155" parent="R04_137" instance=ExtResource("r6")]
+position = Vector3(-2.117, 2.442, 3.856)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PagingHorn_156" parent="R04_137" instance=ExtResource("r30")]
+position = Vector3(2.359, 2.412, 3.852)
+rotation_degrees = Vector3(0.0, 205.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PipeStain_157" parent="R04_137" instance=ExtResource("r8")]
+position = Vector3(-2.117, 1.991, 3.854)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SteamHeader_158" parent="R04_137" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, -1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="SteamHeader_159" parent="R04_137" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, 1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="Inscription160" type="Label3D" parent="R04_137"]
+position = Vector3(0.0, 2.603, 4.143)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+text = "04   /   ПАЛАТА 06"
+font_size = 56
+outline_size = 0
+pixel_size = 0.0036
+modulate = Color(0.901961,0.87451,0.764706,1)
+shaded = true
+double_sided = false
+[node name="BadgeScanner_161" parent="R04_137" instance=ExtResource("r10")]
+position = Vector3(1.22, 1.363, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Restricted_162" parent="R04_137" instance=ExtResource("r11")]
+position = Vector3(-1.534, 1.576, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.681, 0.681, 0.681)
+[node name="PagingHorn_163" parent="R04_137" instance=ExtResource("r30")]
+position = Vector3(2.31, 2.366, 4.166)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WardBed_164" parent="R04_137" instance=ExtResource("r14")]
+position = Vector3(-2.814, 0.0, -2.16)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Bedside_165" parent="R04_137" instance=ExtResource("r15")]
+position = Vector3(-1.931, 0.0, -2.77)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="VitalSigns_166" parent="R04_137" instance=ExtResource("r16")]
+position = Vector3(-1.931, 0.64, -2.77)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="IVStand_167" parent="R04_137" instance=ExtResource("r17")]
+position = Vector3(-3.924, 0.0, -1.815)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="EyeExam_168" parent="R04_137" instance=ExtResource("r18")]
+position = Vector3(-2.814, 1.637, -3.86)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WardBed_169" parent="R04_137" instance=ExtResource("r14")]
+position = Vector3(0.0, 0.0, -2.16)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Bedside_170" parent="R04_137" instance=ExtResource("r15")]
+position = Vector3(0.883, 0.0, -2.77)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="VitalSigns_171" parent="R04_137" instance=ExtResource("r16")]
+position = Vector3(0.883, 0.64, -2.77)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="IVStand_172" parent="R04_137" instance=ExtResource("r17")]
+position = Vector3(-1.11, 0.0, -1.815)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="EyeExam_173" parent="R04_137" instance=ExtResource("r18")]
+position = Vector3(0.0, 1.637, -3.86)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WardBed_174" parent="R04_137" instance=ExtResource("r14")]
+position = Vector3(2.781, 0.0, -2.16)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Bedside_175" parent="R04_137" instance=ExtResource("r15")]
+position = Vector3(3.664, 0.0, -2.77)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="VitalSigns_176" parent="R04_137" instance=ExtResource("r16")]
+position = Vector3(3.664, 0.64, -2.77)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="IVStand_177" parent="R04_137" instance=ExtResource("r17")]
+position = Vector3(1.671, 0.0, -1.815)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="EyeExam_178" parent="R04_137" instance=ExtResource("r18")]
+position = Vector3(2.781, 1.637, -3.86)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="HallBench_179" parent="R04_137" instance=ExtResource("r42")]
+position = Vector3(-2.8, 0.0, 1.816)
+rotation_degrees = Vector3(0.0, 76.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="FoldingScreen_180" parent="R04_137" instance=ExtResource("r24")]
+position = Vector3(2.749, 0.0, 0.362)
+rotation_degrees = Vector3(0.0, -29.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="DrugSafe_181" parent="R04_137" instance=ExtResource("r32")]
+position = Vector3(4.405, 0.0, 2.085)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WallClock_182" parent="R04_137" instance=ExtResource("r27")]
+position = Vector3(1.597, 2.144, -3.81)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="R05_183" type="Node3D" parent="."]
+position = Vector3(15.0, 0.0, -6.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+[node name="WardFloor_184" parent="R05_183" instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_185" parent="R05_183" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_186" parent="R05_183" instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_187" parent="R05_183" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_188" parent="R05_183" instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_189" parent="R05_183" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_190" parent="R05_183" instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_191" parent="R05_183" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="InfirmaryPanel_192" parent="R05_183" instance=ExtResource("r2")]
+position = Vector3(-2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_193" parent="R05_183" instance=ExtResource("r2")]
+position = Vector3(2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_194" parent="R05_183" instance=ExtResource("r2")]
+position = Vector3(0.0, 2.4, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_195" parent="R05_183" instance=ExtResource("r3")]
+position = Vector3(0.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InfirmaryPanel_196" parent="R05_183" instance=ExtResource("r2")]
+position = Vector3(-2.955, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_197" parent="R05_183" instance=ExtResource("r2")]
+position = Vector3(2.955, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_198" parent="R05_183" instance=ExtResource("r2")]
+position = Vector3(0.0, 2.4, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_199" parent="R05_183" instance=ExtResource("r3")]
+position = Vector3(0.0, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InfirmaryPanel_200" parent="R05_183" instance=ExtResource("r2")]
+position = Vector3(5.0, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="InfirmaryPanel_201" parent="R05_183" instance=ExtResource("r2")]
+position = Vector3(5.0, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="LoadBeam_202" parent="R05_183" instance=ExtResource("r5")]
+position = Vector3(0.0, 2.821, 1.097)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(3.27, 1.0, 1.0)
+[node name="ReturnGrate_203" parent="R05_183" instance=ExtResource("r6")]
+position = Vector3(-2.117, 2.442, 3.856)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CCTV_204" parent="R05_183" instance=ExtResource("r7")]
+position = Vector3(2.359, 2.412, 3.852)
+rotation_degrees = Vector3(0.0, 205.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SteamHeader_205" parent="R05_183" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, -1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="SteamHeader_206" parent="R05_183" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, 1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="Inscription207" type="Label3D" parent="R05_183"]
+position = Vector3(0.0, 2.603, 4.143)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+text = "05   /   ПАЛАТА 07"
+font_size = 56
+outline_size = 0
+pixel_size = 0.0036
+modulate = Color(0.901961,0.87451,0.764706,1)
+shaded = true
+double_sided = false
+[node name="BadgeScanner_208" parent="R05_183" instance=ExtResource("r10")]
+position = Vector3(1.22, 1.363, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Restricted_209" parent="R05_183" instance=ExtResource("r11")]
+position = Vector3(-1.534, 1.576, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.681, 0.681, 0.681)
+[node name="Extinguisher_210" parent="R05_183" instance=ExtResource("r12")]
+position = Vector3(-3.909, 0.0, 4.296)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WallIntercom_211" parent="R05_183" instance=ExtResource("r13")]
+position = Vector3(-3.912, 1.451, 4.168)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="RestraintBed_212" parent="R05_183" instance=ExtResource("r43")]
+position = Vector3(-2.269, 0.0, -2.16)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Bedside_213" parent="R05_183" instance=ExtResource("r15")]
+position = Vector3(-1.386, 0.0, -2.77)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="VitalSigns_214" parent="R05_183" instance=ExtResource("r16")]
+position = Vector3(-1.386, 0.64, -2.77)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="IVStand_215" parent="R05_183" instance=ExtResource("r17")]
+position = Vector3(-3.379, 0.0, -1.815)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="EyeExam_216" parent="R05_183" instance=ExtResource("r18")]
+position = Vector3(-2.269, 1.637, -3.86)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="RestraintBed_217" parent="R05_183" instance=ExtResource("r43")]
+position = Vector3(2.051, 0.0, -2.16)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Bedside_218" parent="R05_183" instance=ExtResource("r15")]
+position = Vector3(2.934, 0.0, -2.77)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="VitalSigns_219" parent="R05_183" instance=ExtResource("r16")]
+position = Vector3(2.934, 0.64, -2.77)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="IVStand_220" parent="R05_183" instance=ExtResource("r17")]
+position = Vector3(0.941, 0.0, -1.815)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="EyeExam_221" parent="R05_183" instance=ExtResource("r18")]
+position = Vector3(2.051, 1.637, -3.86)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Trolley_222" parent="R05_183" instance=ExtResource("r35")]
+position = Vector3(-2.8, 0.0, 1.816)
+rotation_degrees = Vector3(0.0, 76.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="FoldingScreen_223" parent="R05_183" instance=ExtResource("r24")]
+position = Vector3(2.749, 0.0, 0.362)
+rotation_degrees = Vector3(0.0, -29.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="DrugSafe_224" parent="R05_183" instance=ExtResource("r32")]
+position = Vector3(4.405, 0.0, 2.085)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WallClock_225" parent="R05_183" instance=ExtResource("r27")]
+position = Vector3(1.597, 2.144, -3.81)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="R06_226" type="Node3D" parent="."]
+position = Vector3(25.0, 0.0, -6.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+[node name="WardFloor_227" parent="R06_226" instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_228" parent="R06_226" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_229" parent="R06_226" instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_230" parent="R06_226" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_231" parent="R06_226" instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_232" parent="R06_226" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_233" parent="R06_226" instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_234" parent="R06_226" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="InfirmaryPanel_235" parent="R06_226" instance=ExtResource("r2")]
+position = Vector3(-2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_236" parent="R06_226" instance=ExtResource("r2")]
+position = Vector3(2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="InfirmaryPanel_237" parent="R06_226" instance=ExtResource("r2")]
+position = Vector3(0.0, 2.4, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_238" parent="R06_226" instance=ExtResource("r3")]
+position = Vector3(0.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InfirmaryPanel_239" parent="R06_226" instance=ExtResource("r2")]
+position = Vector3(-2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="InfirmaryPanel_240" parent="R06_226" instance=ExtResource("r2")]
+position = Vector3(2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="InfirmaryPanel_241" parent="R06_226" instance=ExtResource("r2")]
+position = Vector3(5.0, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="InfirmaryPanel_242" parent="R06_226" instance=ExtResource("r2")]
+position = Vector3(5.0, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="LoadBeam_243" parent="R06_226" instance=ExtResource("r5")]
+position = Vector3(0.0, 2.821, 1.097)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(3.27, 1.0, 1.0)
+[node name="ReturnGrate_244" parent="R06_226" instance=ExtResource("r6")]
+position = Vector3(-2.117, 2.442, 3.856)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PagingHorn_245" parent="R06_226" instance=ExtResource("r30")]
+position = Vector3(2.359, 2.412, 3.852)
+rotation_degrees = Vector3(0.0, 205.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PlasterDust_246" parent="R06_226" instance=ExtResource("r38")]
+position = Vector3(-2.0, 0.007, 2.661)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SteamHeader_247" parent="R06_226" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, -1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="SteamHeader_248" parent="R06_226" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, 1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="Inscription249" type="Label3D" parent="R06_226"]
+position = Vector3(0.0, 2.603, 4.143)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+text = "06   /   ДУШЕВЫЕ"
+font_size = 56
+outline_size = 0
+pixel_size = 0.0036
+modulate = Color(0.901961,0.87451,0.764706,1)
+shaded = true
+double_sided = false
+[node name="BadgeScanner_250" parent="R06_226" instance=ExtResource("r10")]
+position = Vector3(1.22, 1.363, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Restricted_251" parent="R06_226" instance=ExtResource("r11")]
+position = Vector3(-1.534, 1.576, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.681, 0.681, 0.681)
+[node name="PagingHorn_252" parent="R06_226" instance=ExtResource("r30")]
+position = Vector3(2.31, 2.366, 4.166)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ShowerTree_253" parent="R06_226" instance=ExtResource("r44")]
+position = Vector3(-3.818, 0.0, -3.735)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InspectionPartition_254" parent="R06_226" instance=ExtResource("r45")]
+position = Vector3(-3.021, 0.0, -2.394)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(0.797, 0.751, 1.0)
+[node name="ShowerTree_255" parent="R06_226" instance=ExtResource("r44")]
+position = Vector3(-2.115, 0.0, -3.735)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InspectionPartition_256" parent="R06_226" instance=ExtResource("r45")]
+position = Vector3(-1.318, 0.0, -2.394)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(0.797, 0.751, 1.0)
+[node name="ShowerTree_257" parent="R06_226" instance=ExtResource("r44")]
+position = Vector3(-0.41, 0.0, -3.735)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InspectionPartition_258" parent="R06_226" instance=ExtResource("r45")]
+position = Vector3(0.387, 0.0, -2.394)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(0.797, 0.751, 1.0)
+[node name="ShowerTree_259" parent="R06_226" instance=ExtResource("r44")]
+position = Vector3(1.289, 0.0, -3.735)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InspectionPartition_260" parent="R06_226" instance=ExtResource("r45")]
+position = Vector3(2.086, 0.0, -2.394)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(0.797, 0.751, 1.0)
+[node name="ShowerTree_261" parent="R06_226" instance=ExtResource("r44")]
+position = Vector3(2.988, 0.0, -3.735)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InspectionPartition_262" parent="R06_226" instance=ExtResource("r45")]
+position = Vector3(3.785, 0.0, -2.394)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(0.797, 0.751, 1.0)
+[node name="WC_263" parent="R06_226" instance=ExtResource("r46")]
+position = Vector3(-4.374, 0.0, 0.217)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Handbasin_264" parent="R06_226" instance=ExtResource("r20")]
+position = Vector3(4.342, 0.0, 0.217)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WC_265" parent="R06_226" instance=ExtResource("r46")]
+position = Vector3(-4.374, 0.0, 1.648)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Handbasin_266" parent="R06_226" instance=ExtResource("r20")]
+position = Vector3(4.342, 0.0, 1.648)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="OneWayGlass_267" parent="R06_226" instance=ExtResource("r21")]
+position = Vector3(4.797, 1.617, 0.911)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="HallBench_268" parent="R06_226" instance=ExtResource("r42")]
+position = Vector3(1.447, 0.0, 0.252)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ChangingBank_269" parent="R06_226" instance=ExtResource("r47")]
+position = Vector3(-2.664, 0.0, 3.376)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="R07_270" type="Node3D" parent="."]
+position = Vector3(-25.0, 0.0, 6.0)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+[node name="TerrazzoSlab_271" parent="R07_270" instance=ExtResource("r48")]
+position = Vector3(-2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_272" parent="R07_270" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_273" parent="R07_270" instance=ExtResource("r48")]
+position = Vector3(-2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_274" parent="R07_270" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_275" parent="R07_270" instance=ExtResource("r48")]
+position = Vector3(2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_276" parent="R07_270" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_277" parent="R07_270" instance=ExtResource("r48")]
+position = Vector3(2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_278" parent="R07_270" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CastPanel_279" parent="R07_270" instance=ExtResource("r49")]
+position = Vector3(-2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="CastPanel_280" parent="R07_270" instance=ExtResource("r49")]
+position = Vector3(2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="CastPanel_281" parent="R07_270" instance=ExtResource("r49")]
+position = Vector3(0.0, 2.4, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_282" parent="R07_270" instance=ExtResource("r3")]
+position = Vector3(0.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_283" parent="R07_270" instance=ExtResource("r49")]
+position = Vector3(-2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="CastPanel_284" parent="R07_270" instance=ExtResource("r49")]
+position = Vector3(2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="CastPanel_285" parent="R07_270" instance=ExtResource("r49")]
+position = Vector3(-5.0, 0.0, -2.5)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_286" parent="R07_270" instance=ExtResource("r49")]
+position = Vector3(-5.0, 0.0, 2.5)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_287" parent="R07_270" instance=ExtResource("r49")]
+position = Vector3(-5.0, 2.4, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_288" parent="R07_270" instance=ExtResource("r3")]
+position = Vector3(-5.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_289" parent="R07_270" instance=ExtResource("r49")]
+position = Vector3(5.0, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="CastPanel_290" parent="R07_270" instance=ExtResource("r49")]
+position = Vector3(5.0, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="LoadBeam_291" parent="R07_270" instance=ExtResource("r5")]
+position = Vector3(0.0, 2.821, 1.097)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(3.27, 1.0, 1.0)
+[node name="ReturnGrate_292" parent="R07_270" instance=ExtResource("r6")]
+position = Vector3(-2.117, 2.442, 3.856)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CCTV_293" parent="R07_270" instance=ExtResource("r7")]
+position = Vector3(2.359, 2.412, 3.852)
+rotation_degrees = Vector3(0.0, 205.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PipeStain_294" parent="R07_270" instance=ExtResource("r8")]
+position = Vector3(-2.117, 1.991, 3.854)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SteamHeader_295" parent="R07_270" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, -1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="SteamHeader_296" parent="R07_270" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, 1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="Inscription297" type="Label3D" parent="R07_270"]
+position = Vector3(0.0, 2.603, 4.143)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+text = "07   /   ОХРАНА"
+font_size = 56
+outline_size = 0
+pixel_size = 0.0036
+modulate = Color(0.901961,0.87451,0.764706,1)
+shaded = true
+double_sided = false
+[node name="BadgeScanner_298" parent="R07_270" instance=ExtResource("r10")]
+position = Vector3(1.22, 1.363, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Restricted_299" parent="R07_270" instance=ExtResource("r11")]
+position = Vector3(-1.534, 1.576, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.681, 0.681, 0.681)
+[node name="Extinguisher_300" parent="R07_270" instance=ExtResource("r12")]
+position = Vector3(-3.909, 0.0, 4.296)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WallIntercom_301" parent="R07_270" instance=ExtResource("r13")]
+position = Vector3(-3.912, 1.451, 4.168)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ClerkDesk_302" parent="R07_270" instance=ExtResource("r50")]
+position = Vector3(-2.436, 0.0, -2.812)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SurveillanceCRT_303" parent="R07_270" instance=ExtResource("r51")]
+position = Vector3(-2.66, 0.76, -2.946)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Keyboard_304" parent="R07_270" instance=ExtResource("r52")]
+position = Vector3(-2.586, 0.76, -2.545)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SwivelChair_305" parent="R07_270" instance=ExtResource("r53")]
+position = Vector3(-2.382, 0.0, -1.826)
+rotation_degrees = Vector3(0.0, 164.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="DeskPhone_306" parent="R07_270" instance=ExtResource("r54")]
+position = Vector3(-1.977, 0.76, -2.877)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CoffeeMug_307" parent="R07_270" instance=ExtResource("r55")]
+position = Vector3(-2.046, 0.76, -2.595)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="FileTower_308" parent="R07_270" instance=ExtResource("r56")]
+position = Vector3(-0.989, 0.0, -3.304)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="DossierCase_309" parent="R07_270" instance=ExtResource("r57")]
+position = Vector3(2.769, 0.0, -3.312)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StaffLocker_310" parent="R07_270" instance=ExtResource("r26")]
+position = Vector3(3.881, 0.0, -3.344)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StaffPortrait_311" parent="R07_270" instance=ExtResource("r58")]
+position = Vector3(0.676, 1.753, -3.81)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="RailSeats_312" parent="R07_270" instance=ExtResource("r59")]
+position = Vector3(3.932, 0.0, 0.349)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WallClock_313" parent="R07_270" instance=ExtResource("r27")]
+position = Vector3(-2.26, 2.01, -3.81)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="RecordsDesk_314" parent="R07_270" instance=ExtResource("r60")]
+position = Vector3(-2.464, 0.0, 1.668)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="VisitorsChair_315" parent="R07_270" instance=ExtResource("r19")]
+position = Vector3(-2.564, 0.0, 0.683)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="IntakeForms_316" parent="R07_270" instance=ExtResource("r61")]
+position = Vector3(-2.446, 0.76, 1.72)
+rotation_degrees = Vector3(0.0, -14.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Hotline_317" parent="R07_270" instance=ExtResource("r62")]
+position = Vector3(-2.829, 0.76, 1.691)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WalkieTalkie_318" parent="R07_270" instance=ExtResource("r63")]
+position = Vector3(-2.101, 0.791, 1.642)
+rotation_degrees = Vector3(-90.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InspectionPartition_319" parent="R07_270" instance=ExtResource("r45")]
+position = Vector3(-3.373, 0.0, 2.59)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.939, 0.93, 1.0)
+[node name="Dustbin_320" parent="R07_270" instance=ExtResource("r25")]
+position = Vector3(-3.799, 0.0, 1.391)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="FileTower_321" parent="R07_270" instance=ExtResource("r56")]
+position = Vector3(-0.241, 0.0, -3.259)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_322" parent="R07_270" instance=ExtResource("r64")]
+position = Vector3(-1.429, 0.0, 2.604)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Extinguisher_323" parent="R07_270" instance=ExtResource("r65")]
+position = Vector3(-0.911, 0.0, 2.571)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InterviewVHS_324" parent="R07_270" instance=ExtResource("r66")]
+position = Vector3(-3.106, 0.779, 1.555)
+rotation_degrees = Vector3(-90.0, 9.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="R08_325" type="Node3D" parent="."]
+position = Vector3(-15.0, 0.0, 6.0)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+[node name="TerrazzoSlab_326" parent="R08_325" instance=ExtResource("r48")]
+position = Vector3(-2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_327" parent="R08_325" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_328" parent="R08_325" instance=ExtResource("r48")]
+position = Vector3(-2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_329" parent="R08_325" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_330" parent="R08_325" instance=ExtResource("r48")]
+position = Vector3(2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_331" parent="R08_325" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_332" parent="R08_325" instance=ExtResource("r48")]
+position = Vector3(2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_333" parent="R08_325" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CastPanel_334" parent="R08_325" instance=ExtResource("r49")]
+position = Vector3(-2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="CastPanel_335" parent="R08_325" instance=ExtResource("r49")]
+position = Vector3(2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="CastPanel_336" parent="R08_325" instance=ExtResource("r49")]
+position = Vector3(0.0, 2.4, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_337" parent="R08_325" instance=ExtResource("r3")]
+position = Vector3(0.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_338" parent="R08_325" instance=ExtResource("r49")]
+position = Vector3(-2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="CastPanel_339" parent="R08_325" instance=ExtResource("r49")]
+position = Vector3(2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="CastPanel_340" parent="R08_325" instance=ExtResource("r49")]
+position = Vector3(-5.0, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="CastPanel_341" parent="R08_325" instance=ExtResource("r49")]
+position = Vector3(-5.0, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="LoadBeam_342" parent="R08_325" instance=ExtResource("r5")]
+position = Vector3(0.0, 2.821, 1.097)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(3.27, 1.0, 1.0)
+[node name="ReturnGrate_343" parent="R08_325" instance=ExtResource("r6")]
+position = Vector3(-2.117, 2.442, 3.856)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PagingHorn_344" parent="R08_325" instance=ExtResource("r30")]
+position = Vector3(2.359, 2.412, 3.852)
+rotation_degrees = Vector3(0.0, 205.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SteamHeader_345" parent="R08_325" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, -1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="SteamHeader_346" parent="R08_325" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, 1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="Inscription347" type="Label3D" parent="R08_325"]
+position = Vector3(0.0, 2.603, 4.143)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+text = "08   /   РЕГИСТРАТУРА"
+font_size = 56
+outline_size = 0
+pixel_size = 0.0036
+modulate = Color(0.901961,0.87451,0.764706,1)
+shaded = true
+double_sided = false
+[node name="BadgeScanner_348" parent="R08_325" instance=ExtResource("r10")]
+position = Vector3(1.22, 1.363, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Restricted_349" parent="R08_325" instance=ExtResource("r11")]
+position = Vector3(-1.534, 1.576, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.681, 0.681, 0.681)
+[node name="PagingHorn_350" parent="R08_325" instance=ExtResource("r30")]
+position = Vector3(2.31, 2.366, 4.166)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ClerkDesk_351" parent="R08_325" instance=ExtResource("r50")]
+position = Vector3(-2.436, 0.0, -2.812)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TerminalCRT_352" parent="R08_325" instance=ExtResource("r67")]
+position = Vector3(-2.66, 0.76, -2.946)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Keyboard_353" parent="R08_325" instance=ExtResource("r52")]
+position = Vector3(-2.586, 0.76, -2.545)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SwivelChair_354" parent="R08_325" instance=ExtResource("r53")]
+position = Vector3(-2.382, 0.0, -1.826)
+rotation_degrees = Vector3(0.0, 164.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="DeskPhone_355" parent="R08_325" instance=ExtResource("r54")]
+position = Vector3(-1.977, 0.76, -2.877)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CoffeeMug_356" parent="R08_325" instance=ExtResource("r55")]
+position = Vector3(-2.046, 0.76, -2.595)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="FileTower_357" parent="R08_325" instance=ExtResource("r56")]
+position = Vector3(-0.989, 0.0, -3.304)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="DossierCase_358" parent="R08_325" instance=ExtResource("r57")]
+position = Vector3(2.769, 0.0, -3.312)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StaffLocker_359" parent="R08_325" instance=ExtResource("r26")]
+position = Vector3(3.881, 0.0, -3.344)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StaffPortrait_360" parent="R08_325" instance=ExtResource("r58")]
+position = Vector3(0.676, 1.753, -3.81)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="RailSeats_361" parent="R08_325" instance=ExtResource("r59")]
+position = Vector3(3.932, 0.0, 0.349)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WallClock_362" parent="R08_325" instance=ExtResource("r27")]
+position = Vector3(-2.26, 2.01, -3.81)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="RecordsDesk_363" parent="R08_325" instance=ExtResource("r60")]
+position = Vector3(-2.464, 0.0, 1.668)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="VisitorsChair_364" parent="R08_325" instance=ExtResource("r19")]
+position = Vector3(-2.564, 0.0, 0.683)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="IntakeForms_365" parent="R08_325" instance=ExtResource("r61")]
+position = Vector3(-2.446, 0.76, 1.72)
+rotation_degrees = Vector3(0.0, -14.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Hotline_366" parent="R08_325" instance=ExtResource("r62")]
+position = Vector3(-2.829, 0.76, 1.691)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Clearance09_367" parent="R08_325" instance=ExtResource("r68")]
+position = Vector3(-2.101, 0.791, 1.642)
+rotation_degrees = Vector3(-90.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InspectionPartition_368" parent="R08_325" instance=ExtResource("r45")]
+position = Vector3(-3.373, 0.0, 2.59)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.939, 0.93, 1.0)
+[node name="Dustbin_369" parent="R08_325" instance=ExtResource("r25")]
+position = Vector3(-3.799, 0.0, 1.391)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_370" parent="R08_325" instance=ExtResource("r64")]
+position = Vector3(0.869, 0.0, 0.129)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="InspectionPartition_371" parent="R08_325" instance=ExtResource("r45")]
+position = Vector3(0.869, 0.0, -1.619)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(0.94, 0.828, 1.0)
+[node name="RailSeats_372" parent="R08_325" instance=ExtResource("r59")]
+position = Vector3(2.613, 0.0, 2.973)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="R09_373" type="Node3D" parent="."]
+position = Vector3(-5.0, 0.0, 6.0)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+[node name="TerrazzoSlab_374" parent="R09_373" instance=ExtResource("r48")]
+position = Vector3(-2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_375" parent="R09_373" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_376" parent="R09_373" instance=ExtResource("r48")]
+position = Vector3(-2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_377" parent="R09_373" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_378" parent="R09_373" instance=ExtResource("r48")]
+position = Vector3(2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_379" parent="R09_373" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_380" parent="R09_373" instance=ExtResource("r48")]
+position = Vector3(2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_381" parent="R09_373" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CastPanel_382" parent="R09_373" instance=ExtResource("r49")]
+position = Vector3(-2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="CastPanel_383" parent="R09_373" instance=ExtResource("r49")]
+position = Vector3(2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="CastPanel_384" parent="R09_373" instance=ExtResource("r49")]
+position = Vector3(0.0, 2.4, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_385" parent="R09_373" instance=ExtResource("r3")]
+position = Vector3(0.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_386" parent="R09_373" instance=ExtResource("r49")]
+position = Vector3(-2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="SpalledPanel_387" parent="R09_373" instance=ExtResource("r4")]
+position = Vector3(2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="CastPanel_388" parent="R09_373" instance=ExtResource("r49")]
+position = Vector3(-5.0, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="CastPanel_389" parent="R09_373" instance=ExtResource("r49")]
+position = Vector3(-5.0, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="LoadBeam_390" parent="R09_373" instance=ExtResource("r5")]
+position = Vector3(0.0, 2.821, 1.097)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(3.27, 1.0, 1.0)
+[node name="ReturnGrate_391" parent="R09_373" instance=ExtResource("r6")]
+position = Vector3(-2.117, 2.442, 3.856)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CCTV_392" parent="R09_373" instance=ExtResource("r7")]
+position = Vector3(2.359, 2.412, 3.852)
+rotation_degrees = Vector3(0.0, 205.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PlasterDust_393" parent="R09_373" instance=ExtResource("r38")]
+position = Vector3(-2.0, 0.007, 2.661)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SteamHeader_394" parent="R09_373" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, -1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="SteamHeader_395" parent="R09_373" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, 1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="Inscription396" type="Label3D" parent="R09_373"]
+position = Vector3(0.0, 2.603, 4.143)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+text = "09   /   ВЕСТИБЮЛЬ"
+font_size = 56
+outline_size = 0
+pixel_size = 0.0036
+modulate = Color(0.901961,0.87451,0.764706,1)
+shaded = true
+double_sided = false
+[node name="BadgeScanner_397" parent="R09_373" instance=ExtResource("r10")]
+position = Vector3(1.22, 1.363, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Restricted_398" parent="R09_373" instance=ExtResource("r11")]
+position = Vector3(-1.534, 1.576, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.681, 0.681, 0.681)
+[node name="Extinguisher_399" parent="R09_373" instance=ExtResource("r12")]
+position = Vector3(-3.909, 0.0, 4.296)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WallIntercom_400" parent="R09_373" instance=ExtResource("r13")]
+position = Vector3(-3.912, 1.451, 4.168)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_401" parent="R09_373" instance=ExtResource("r64")]
+position = Vector3(-2.942, 0.0, -1.436)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_402" parent="R09_373" instance=ExtResource("r64")]
+position = Vector3(-2.942, 0.0, 1.938)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WaitingCouch_403" parent="R09_373" instance=ExtResource("r37")]
+position = Vector3(-4.144, 0.0, 0.093)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="RailSeats_404" parent="R09_373" instance=ExtResource("r59")]
+position = Vector3(-2.773, 0.0, 3.265)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_405" parent="R09_373" instance=ExtResource("r64")]
+position = Vector3(2.942, 0.0, -1.436)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_406" parent="R09_373" instance=ExtResource("r64")]
+position = Vector3(2.942, 0.0, 1.938)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WaitingCouch_407" parent="R09_373" instance=ExtResource("r37")]
+position = Vector3(4.144, 0.0, 0.093)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="RailSeats_408" parent="R09_373" instance=ExtResource("r59")]
+position = Vector3(2.773, 0.0, 3.265)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ControlDesk_409" parent="R09_373" instance=ExtResource("r69")]
+position = Vector3(-0.078, 0.0, -1.893)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TaskStool_410" parent="R09_373" instance=ExtResource("r70")]
+position = Vector3(-0.119, 0.0, -2.966)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SectorOne_411" parent="R09_373" instance=ExtResource("r71")]
+position = Vector3(0.0, 1.81, -3.81)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WallClock_412" parent="R09_373" instance=ExtResource("r27")]
+position = Vector3(-1.469, 2.033, -3.81)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Inscription413" type="Label3D" parent="R09_373"]
+position = Vector3(0.0, 2.431, -3.865)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+text = "К О Н Т У Р"
+font_size = 56
+outline_size = 0
+pixel_size = 0.0093
+modulate = Color(0.160784,0.172549,0.14902,1)
+shaded = true
+double_sided = false
+[node name="GuardRail_414" parent="R09_373" instance=ExtResource("r72")]
+position = Vector3(-1.439, 0.0, 0.416)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(0.78, 1.0, 1.0)
+[node name="InspectionPartition_415" parent="R09_373" instance=ExtResource("r45")]
+position = Vector3(-3.427, 0.0, -2.262)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.866, 0.967, 1.0)
+[node name="GuardRail_416" parent="R09_373" instance=ExtResource("r72")]
+position = Vector3(1.439, 0.0, 0.416)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(0.78, 1.0, 1.0)
+[node name="InspectionPartition_417" parent="R09_373" instance=ExtResource("r45")]
+position = Vector3(3.427, 0.0, -2.262)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.866, 0.967, 1.0)
+[node name="Dustbin_418" parent="R09_373" instance=ExtResource("r25")]
+position = Vector3(1.955, 0.0, -2.944)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="DailyPress_419" parent="R09_373" instance=ExtResource("r73")]
+position = Vector3(-0.411, 0.012, 0.261)
+rotation_degrees = Vector3(0.0, 13.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="R10_420" type="Node3D" parent="."]
+position = Vector3(5.0, 0.0, 6.0)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+[node name="TerrazzoSlab_421" parent="R10_420" instance=ExtResource("r48")]
+position = Vector3(-2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_422" parent="R10_420" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_423" parent="R10_420" instance=ExtResource("r48")]
+position = Vector3(-2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_424" parent="R10_420" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_425" parent="R10_420" instance=ExtResource("r48")]
+position = Vector3(2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_426" parent="R10_420" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_427" parent="R10_420" instance=ExtResource("r48")]
+position = Vector3(2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_428" parent="R10_420" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CastPanel_429" parent="R10_420" instance=ExtResource("r49")]
+position = Vector3(-2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="CastPanel_430" parent="R10_420" instance=ExtResource("r49")]
+position = Vector3(2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="CastPanel_431" parent="R10_420" instance=ExtResource("r49")]
+position = Vector3(0.0, 2.4, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_432" parent="R10_420" instance=ExtResource("r3")]
+position = Vector3(0.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_433" parent="R10_420" instance=ExtResource("r49")]
+position = Vector3(-2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="CastPanel_434" parent="R10_420" instance=ExtResource("r49")]
+position = Vector3(2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="CastPanel_435" parent="R10_420" instance=ExtResource("r49")]
+position = Vector3(-5.0, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="CastPanel_436" parent="R10_420" instance=ExtResource("r49")]
+position = Vector3(-5.0, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="LoadBeam_437" parent="R10_420" instance=ExtResource("r5")]
+position = Vector3(0.0, 2.821, 1.097)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(3.27, 1.0, 1.0)
+[node name="ReturnGrate_438" parent="R10_420" instance=ExtResource("r6")]
+position = Vector3(-2.117, 2.442, 3.856)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PagingHorn_439" parent="R10_420" instance=ExtResource("r30")]
+position = Vector3(2.359, 2.412, 3.852)
+rotation_degrees = Vector3(0.0, 205.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PipeStain_440" parent="R10_420" instance=ExtResource("r8")]
+position = Vector3(-2.117, 1.991, 3.854)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SteamHeader_441" parent="R10_420" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, -1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="SteamHeader_442" parent="R10_420" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, 1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="Inscription443" type="Label3D" parent="R10_420"]
+position = Vector3(0.0, 2.603, 4.143)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+text = "10   /   СТОЛОВАЯ"
+font_size = 56
+outline_size = 0
+pixel_size = 0.0036
+modulate = Color(0.901961,0.87451,0.764706,1)
+shaded = true
+double_sided = false
+[node name="BadgeScanner_444" parent="R10_420" instance=ExtResource("r10")]
+position = Vector3(1.22, 1.363, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Restricted_445" parent="R10_420" instance=ExtResource("r11")]
+position = Vector3(-1.534, 1.576, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.681, 0.681, 0.681)
+[node name="PagingHorn_446" parent="R10_420" instance=ExtResource("r30")]
+position = Vector3(2.31, 2.366, 4.166)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="MessTable_447" parent="R10_420" instance=ExtResource("r74")]
+position = Vector3(-2.752, 0.0, -1.52)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="HallBench_448" parent="R10_420" instance=ExtResource("r42")]
+position = Vector3(-2.752, 0.0, -2.437)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="MealTray_449" parent="R10_420" instance=ExtResource("r75")]
+position = Vector3(-3.204, 0.75, -1.723)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TinCup_450" parent="R10_420" instance=ExtResource("r76")]
+position = Vector3(-3.545, 0.752, -1.714)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="HallBench_451" parent="R10_420" instance=ExtResource("r42")]
+position = Vector3(-2.752, 0.0, -0.603)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="MealTray_452" parent="R10_420" instance=ExtResource("r75")]
+position = Vector3(-2.3, 0.75, -1.317)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TinCup_453" parent="R10_420" instance=ExtResource("r76")]
+position = Vector3(-1.959, 0.752, -1.326)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="MessTable_454" parent="R10_420" instance=ExtResource("r74")]
+position = Vector3(-2.752, 0.0, 1.711)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="HallBench_455" parent="R10_420" instance=ExtResource("r42")]
+position = Vector3(-2.752, 0.0, 0.794)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="MealTray_456" parent="R10_420" instance=ExtResource("r75")]
+position = Vector3(-3.204, 0.75, 1.508)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TinCup_457" parent="R10_420" instance=ExtResource("r76")]
+position = Vector3(-3.545, 0.752, 1.517)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="HallBench_458" parent="R10_420" instance=ExtResource("r42")]
+position = Vector3(-2.752, 0.0, 2.628)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="MealTray_459" parent="R10_420" instance=ExtResource("r75")]
+position = Vector3(-2.3, 0.75, 1.914)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TinCup_460" parent="R10_420" instance=ExtResource("r76")]
+position = Vector3(-1.959, 0.752, 1.905)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="MessTable_461" parent="R10_420" instance=ExtResource("r74")]
+position = Vector3(2.752, 0.0, -1.52)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="HallBench_462" parent="R10_420" instance=ExtResource("r42")]
+position = Vector3(2.752, 0.0, -2.437)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="MealTray_463" parent="R10_420" instance=ExtResource("r75")]
+position = Vector3(2.3, 0.75, -1.723)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TinCup_464" parent="R10_420" instance=ExtResource("r76")]
+position = Vector3(1.959, 0.752, -1.714)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="HallBench_465" parent="R10_420" instance=ExtResource("r42")]
+position = Vector3(2.752, 0.0, -0.603)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="MealTray_466" parent="R10_420" instance=ExtResource("r75")]
+position = Vector3(3.204, 0.75, -1.317)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TinCup_467" parent="R10_420" instance=ExtResource("r76")]
+position = Vector3(3.545, 0.752, -1.326)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="MessTable_468" parent="R10_420" instance=ExtResource("r74")]
+position = Vector3(2.752, 0.0, 1.711)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="HallBench_469" parent="R10_420" instance=ExtResource("r42")]
+position = Vector3(2.752, 0.0, 0.794)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="MealTray_470" parent="R10_420" instance=ExtResource("r75")]
+position = Vector3(2.3, 0.75, 1.508)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TinCup_471" parent="R10_420" instance=ExtResource("r76")]
+position = Vector3(1.959, 0.752, 1.517)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="HallBench_472" parent="R10_420" instance=ExtResource("r42")]
+position = Vector3(2.752, 0.0, 2.628)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="MealTray_473" parent="R10_420" instance=ExtResource("r75")]
+position = Vector3(3.204, 0.75, 1.914)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TinCup_474" parent="R10_420" instance=ExtResource("r76")]
+position = Vector3(3.545, 0.752, 1.905)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Handbasin_475" parent="R10_420" instance=ExtResource("r20")]
+position = Vector3(0.0, 0.0, -3.308)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WallClock_476" parent="R10_420" instance=ExtResource("r27")]
+position = Vector3(0.0, 1.918, -3.81)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="R11_477" type="Node3D" parent="."]
+position = Vector3(15.0, 0.0, 6.0)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+[node name="TerrazzoSlab_478" parent="R11_477" instance=ExtResource("r48")]
+position = Vector3(-2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_479" parent="R11_477" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_480" parent="R11_477" instance=ExtResource("r48")]
+position = Vector3(-2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_481" parent="R11_477" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_482" parent="R11_477" instance=ExtResource("r48")]
+position = Vector3(2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_483" parent="R11_477" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_484" parent="R11_477" instance=ExtResource("r48")]
+position = Vector3(2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_485" parent="R11_477" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CastPanel_486" parent="R11_477" instance=ExtResource("r49")]
+position = Vector3(-2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="CastPanel_487" parent="R11_477" instance=ExtResource("r49")]
+position = Vector3(2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="CastPanel_488" parent="R11_477" instance=ExtResource("r49")]
+position = Vector3(0.0, 2.4, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_489" parent="R11_477" instance=ExtResource("r3")]
+position = Vector3(0.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_490" parent="R11_477" instance=ExtResource("r49")]
+position = Vector3(-2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="CastPanel_491" parent="R11_477" instance=ExtResource("r49")]
+position = Vector3(2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="CastPanel_492" parent="R11_477" instance=ExtResource("r49")]
+position = Vector3(-5.0, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="CastPanel_493" parent="R11_477" instance=ExtResource("r49")]
+position = Vector3(-5.0, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="LoadBeam_494" parent="R11_477" instance=ExtResource("r5")]
+position = Vector3(0.0, 2.821, 1.097)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(3.27, 1.0, 1.0)
+[node name="ReturnGrate_495" parent="R11_477" instance=ExtResource("r6")]
+position = Vector3(-2.117, 2.442, 3.856)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CCTV_496" parent="R11_477" instance=ExtResource("r7")]
+position = Vector3(2.359, 2.412, 3.852)
+rotation_degrees = Vector3(0.0, 205.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SteamHeader_497" parent="R11_477" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, -1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="SteamHeader_498" parent="R11_477" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, 1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="Inscription499" type="Label3D" parent="R11_477"]
+position = Vector3(0.0, 2.603, 4.143)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+text = "11   /   ЖИЛОЙ БЛОК"
+font_size = 56
+outline_size = 0
+pixel_size = 0.0036
+modulate = Color(0.901961,0.87451,0.764706,1)
+shaded = true
+double_sided = false
+[node name="BadgeScanner_500" parent="R11_477" instance=ExtResource("r10")]
+position = Vector3(1.22, 1.363, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Restricted_501" parent="R11_477" instance=ExtResource("r11")]
+position = Vector3(-1.534, 1.576, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.681, 0.681, 0.681)
+[node name="Extinguisher_502" parent="R11_477" instance=ExtResource("r12")]
+position = Vector3(-3.909, 0.0, 4.296)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WallIntercom_503" parent="R11_477" instance=ExtResource("r13")]
+position = Vector3(-3.912, 1.451, 4.168)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="BunkBed_504" parent="R11_477" instance=ExtResource("r77")]
+position = Vector3(-3.926, 0.0, -2.279)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StaffLocker_505" parent="R11_477" instance=ExtResource("r26")]
+position = Vector3(-3.926, 0.0, 3.231)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="BunkBed_506" parent="R11_477" instance=ExtResource("r77")]
+position = Vector3(-1.907, 0.0, -2.279)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StaffLocker_507" parent="R11_477" instance=ExtResource("r26")]
+position = Vector3(-1.907, 0.0, 3.231)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="BunkBed_508" parent="R11_477" instance=ExtResource("r77")]
+position = Vector3(1.907, 0.0, -2.279)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StaffLocker_509" parent="R11_477" instance=ExtResource("r26")]
+position = Vector3(1.907, 0.0, 3.231)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="BunkBed_510" parent="R11_477" instance=ExtResource("r77")]
+position = Vector3(3.926, 0.0, -2.279)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StaffLocker_511" parent="R11_477" instance=ExtResource("r26")]
+position = Vector3(3.926, 0.0, 3.231)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="MessTable_512" parent="R11_477" instance=ExtResource("r74")]
+position = Vector3(-2.68, 0.0, 0.874)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CanteenChair_513" parent="R11_477" instance=ExtResource("r78")]
+position = Vector3(-2.24, 0.0, 1.721)
+rotation_degrees = Vector3(0.0, 162.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="DailyPress_514" parent="R11_477" instance=ExtResource("r73")]
+position = Vector3(-2.694, 0.75, 0.883)
+rotation_degrees = Vector3(0.0, 8.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Thermos_515" parent="R11_477" instance=ExtResource("r79")]
+position = Vector3(-3.247, 0.751, 1.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="WaitingCouch_516" parent="R11_477" instance=ExtResource("r37")]
+position = Vector3(3.911, 0.0, 0.757)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="R12_517" type="Node3D" parent="."]
+position = Vector3(25.0, 0.0, 6.0)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+[node name="TerrazzoSlab_518" parent="R12_517" instance=ExtResource("r48")]
+position = Vector3(-2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_519" parent="R12_517" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_520" parent="R12_517" instance=ExtResource("r48")]
+position = Vector3(-2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_521" parent="R12_517" instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_522" parent="R12_517" instance=ExtResource("r48")]
+position = Vector3(2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_523" parent="R12_517" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="TerrazzoSlab_524" parent="R12_517" instance=ExtResource("r48")]
+position = Vector3(2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_525" parent="R12_517" instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CastPanel_526" parent="R12_517" instance=ExtResource("r49")]
+position = Vector3(-2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="CastPanel_527" parent="R12_517" instance=ExtResource("r49")]
+position = Vector3(2.955, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.303333, 1.0, 1.0)
+[node name="CastPanel_528" parent="R12_517" instance=ExtResource("r49")]
+position = Vector3(0.0, 2.4, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.2, 1.0)
+[node name="AccessPortal_529" parent="R12_517" instance=ExtResource("r3")]
+position = Vector3(0.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_530" parent="R12_517" instance=ExtResource("r49")]
+position = Vector3(-2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="CastPanel_531" parent="R12_517" instance=ExtResource("r49")]
+position = Vector3(2.455, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.636667, 1.0, 1.0)
+[node name="CastPanel_532" parent="R12_517" instance=ExtResource("r49")]
+position = Vector3(-5.0, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="CastPanel_533" parent="R12_517" instance=ExtResource("r49")]
+position = Vector3(-5.0, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="LoadBeam_534" parent="R12_517" instance=ExtResource("r5")]
+position = Vector3(0.0, 2.821, 1.097)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(3.27, 1.0, 1.0)
+[node name="ReturnGrate_535" parent="R12_517" instance=ExtResource("r6")]
+position = Vector3(-2.117, 2.442, 3.856)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PagingHorn_536" parent="R12_517" instance=ExtResource("r30")]
+position = Vector3(2.359, 2.412, 3.852)
+rotation_degrees = Vector3(0.0, 205.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PlasterDust_537" parent="R12_517" instance=ExtResource("r38")]
+position = Vector3(-2.0, 0.007, 2.661)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SteamHeader_538" parent="R12_517" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, -1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="SteamHeader_539" parent="R12_517" instance=ExtResource("r9")]
+position = Vector3(-4.665, 2.497, 1.52)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 0.66, 0.66)
+[node name="Inscription540" type="Label3D" parent="R12_517"]
+position = Vector3(0.0, 2.603, 4.143)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+text = "12   /   АВАРИЙНЫЙ ВЫХОД"
+font_size = 56
+outline_size = 0
+pixel_size = 0.0036
+modulate = Color(0.901961,0.87451,0.764706,1)
+shaded = true
+double_sided = false
+[node name="BadgeScanner_541" parent="R12_517" instance=ExtResource("r10")]
+position = Vector3(1.22, 1.363, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Restricted_542" parent="R12_517" instance=ExtResource("r11")]
+position = Vector3(-1.534, 1.576, 4.158)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.681, 0.681, 0.681)
+[node name="PagingHorn_543" parent="R12_517" instance=ExtResource("r30")]
+position = Vector3(2.31, 2.366, 4.166)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="EscapeSign_544" parent="R12_517" instance=ExtResource("r80")]
+position = Vector3(0.0, 2.579, -3.81)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="FireDoor_545" parent="R12_517" instance=ExtResource("r81")]
+position = Vector3(0.0, 0.0, -3.79)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="AccessPortal_546" parent="R12_517" instance=ExtResource("r3")]
+position = Vector3(0.0, 0.0, -3.723)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="GuardRail_547" parent="R12_517" instance=ExtResource("r72")]
+position = Vector3(-1.603, 0.0, -1.611)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="GuardRail_548" parent="R12_517" instance=ExtResource("r72")]
+position = Vector3(1.603, 0.0, -1.611)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_549" parent="R12_517" instance=ExtResource("r64")]
+position = Vector3(-2.762, 0.0, -2.583)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ChangingBank_550" parent="R12_517" instance=ExtResource("r47")]
+position = Vector3(-3.554, 0.0, 2.899)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_551" parent="R12_517" instance=ExtResource("r64")]
+position = Vector3(2.762, 0.0, -2.583)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ChangingBank_552" parent="R12_517" instance=ExtResource("r47")]
+position = Vector3(3.554, 0.0, 2.899)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Switchboard_553" parent="R12_517" instance=ExtResource("r82")]
+position = Vector3(4.747, 1.6, 0.03)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="EmergencyStation_554" parent="R12_517" instance=ExtResource("r83")]
+position = Vector3(4.797, 1.6, 1.252)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Extinguisher_555" parent="R12_517" instance=ExtResource("r65")]
+position = Vector3(-3.439, 0.0, 0.396)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Transit556" type="Node3D" parent="."]
+position = Vector3(0.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+[node name="TerrazzoSlab_557" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(-28.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_558" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(-28.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_559" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(-28.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_560" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(-28.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="LoadBeam_561" parent="Transit556" instance=ExtResource("r5")]
+position = Vector3(-28.5, 2.826, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.25, 1.0, 1.0)
+[node name="TerrazzoSlab_562" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(-25.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_563" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(-25.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_564" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(-25.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_565" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(-25.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PlasterDust_566" parent="Transit556" instance=ExtResource("r38")]
+position = Vector3(-25.5, 0.006, -0.936)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.93, 0.93, 0.93)
+[node name="CCTV_567" parent="Transit556" instance=ExtResource("r7")]
+position = Vector3(-25.5, 2.138, 1.787)
+rotation_degrees = Vector3(0.0, -120.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TerrazzoSlab_568" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(-22.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_569" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(-22.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_570" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(-22.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_571" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(-22.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="LoadBeam_572" parent="Transit556" instance=ExtResource("r5")]
+position = Vector3(-22.5, 2.826, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.25, 1.0, 1.0)
+[node name="TerrazzoSlab_573" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(-19.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_574" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(-19.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_575" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(-19.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_576" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(-19.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TerrazzoSlab_577" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(-16.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_578" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(-16.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_579" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(-16.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_580" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(-16.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="LoadBeam_581" parent="Transit556" instance=ExtResource("r5")]
+position = Vector3(-16.5, 2.826, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.25, 1.0, 1.0)
+[node name="PlasterDust_582" parent="Transit556" instance=ExtResource("r38")]
+position = Vector3(-16.5, 0.006, -0.936)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.93, 0.93, 0.93)
+[node name="TerrazzoSlab_583" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(-13.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_584" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(-13.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_585" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(-13.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_586" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(-13.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TerrazzoSlab_587" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(-10.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_588" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(-10.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_589" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(-10.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_590" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(-10.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="LoadBeam_591" parent="Transit556" instance=ExtResource("r5")]
+position = Vector3(-10.5, 2.826, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.25, 1.0, 1.0)
+[node name="CCTV_592" parent="Transit556" instance=ExtResource("r7")]
+position = Vector3(-10.5, 2.138, 1.787)
+rotation_degrees = Vector3(0.0, -120.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TerrazzoSlab_593" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(-7.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_594" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(-7.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_595" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(-7.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_596" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(-7.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PlasterDust_597" parent="Transit556" instance=ExtResource("r38")]
+position = Vector3(-7.5, 0.006, -0.936)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.93, 0.93, 0.93)
+[node name="TerrazzoSlab_598" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(-4.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_599" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(-4.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_600" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(-4.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_601" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(-4.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="LoadBeam_602" parent="Transit556" instance=ExtResource("r5")]
+position = Vector3(-4.5, 2.826, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.25, 1.0, 1.0)
+[node name="TerrazzoSlab_603" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(-1.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_604" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(-1.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_605" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(-1.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_606" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(-1.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TerrazzoSlab_607" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(1.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_608" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(1.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_609" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(1.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_610" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(1.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="LoadBeam_611" parent="Transit556" instance=ExtResource("r5")]
+position = Vector3(1.5, 2.826, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.25, 1.0, 1.0)
+[node name="PlasterDust_612" parent="Transit556" instance=ExtResource("r38")]
+position = Vector3(1.5, 0.006, -0.936)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.93, 0.93, 0.93)
+[node name="TerrazzoSlab_613" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(4.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_614" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(4.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_615" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(4.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_616" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(4.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CCTV_617" parent="Transit556" instance=ExtResource("r7")]
+position = Vector3(4.5, 2.138, 1.787)
+rotation_degrees = Vector3(0.0, -120.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TerrazzoSlab_618" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(7.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_619" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(7.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_620" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(7.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_621" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(7.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="LoadBeam_622" parent="Transit556" instance=ExtResource("r5")]
+position = Vector3(7.5, 2.826, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.25, 1.0, 1.0)
+[node name="TerrazzoSlab_623" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(10.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_624" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(10.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_625" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(10.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_626" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(10.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PlasterDust_627" parent="Transit556" instance=ExtResource("r38")]
+position = Vector3(10.5, 0.006, -0.936)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.93, 0.93, 0.93)
+[node name="TerrazzoSlab_628" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(13.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_629" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(13.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_630" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(13.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_631" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(13.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="LoadBeam_632" parent="Transit556" instance=ExtResource("r5")]
+position = Vector3(13.5, 2.826, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.25, 1.0, 1.0)
+[node name="TerrazzoSlab_633" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(16.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_634" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(16.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_635" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(16.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_636" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(16.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TerrazzoSlab_637" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(19.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_638" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(19.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_639" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(19.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_640" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(19.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="LoadBeam_641" parent="Transit556" instance=ExtResource("r5")]
+position = Vector3(19.5, 2.826, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.25, 1.0, 1.0)
+[node name="PlasterDust_642" parent="Transit556" instance=ExtResource("r38")]
+position = Vector3(19.5, 0.006, -0.936)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.93, 0.93, 0.93)
+[node name="CCTV_643" parent="Transit556" instance=ExtResource("r7")]
+position = Vector3(19.5, 2.138, 1.787)
+rotation_degrees = Vector3(0.0, -120.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TerrazzoSlab_644" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(22.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_645" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(22.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_646" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(22.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_647" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(22.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="TerrazzoSlab_648" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(25.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_649" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(25.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_650" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(25.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_651" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(25.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="LoadBeam_652" parent="Transit556" instance=ExtResource("r5")]
+position = Vector3(25.5, 2.826, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.25, 1.0, 1.0)
+[node name="TerrazzoSlab_653" parent="Transit556" instance=ExtResource("r48")]
+position = Vector3(28.5, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="CeilingCoffer_654" parent="Transit556" instance=ExtResource("r1")]
+position = Vector3(28.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="SteamHeader_655" parent="Transit556" instance=ExtResource("r9")]
+position = Vector3(28.5, 2.457, -1.709)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 0.72, 0.72)
+[node name="CableRun_656" parent="Transit556" instance=ExtResource("r84")]
+position = Vector3(28.5, 2.9, 1.139)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="PlasterDust_657" parent="Transit556" instance=ExtResource("r38")]
+position = Vector3(28.5, 0.006, -0.936)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.93, 0.93, 0.93)
+[node name="ServicePier_658" parent="Transit556" instance=ExtResource("r64")]
+position = Vector3(-20.0, 0.0, -1.538)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_659" parent="Transit556" instance=ExtResource("r64")]
+position = Vector3(-20.0, 0.0, 1.538)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SectorOne_660" parent="Transit556" instance=ExtResource("r71")]
+position = Vector3(-20.0, 2.433, 1.213)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_661" parent="Transit556" instance=ExtResource("r64")]
+position = Vector3(-10.0, 0.0, -1.538)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_662" parent="Transit556" instance=ExtResource("r64")]
+position = Vector3(-10.0, 0.0, 1.538)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SectorOne_663" parent="Transit556" instance=ExtResource("r71")]
+position = Vector3(-10.0, 2.433, 1.213)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_664" parent="Transit556" instance=ExtResource("r64")]
+position = Vector3(0.0, 0.0, -1.538)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_665" parent="Transit556" instance=ExtResource("r64")]
+position = Vector3(0.0, 0.0, 1.538)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SectorOne_666" parent="Transit556" instance=ExtResource("r71")]
+position = Vector3(0.0, 2.433, 1.213)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_667" parent="Transit556" instance=ExtResource("r64")]
+position = Vector3(10.0, 0.0, -1.538)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_668" parent="Transit556" instance=ExtResource("r64")]
+position = Vector3(10.0, 0.0, 1.538)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SectorOne_669" parent="Transit556" instance=ExtResource("r71")]
+position = Vector3(10.0, 2.433, 1.213)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_670" parent="Transit556" instance=ExtResource("r64")]
+position = Vector3(20.0, 0.0, -1.538)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="ServicePier_671" parent="Transit556" instance=ExtResource("r64")]
+position = Vector3(20.0, 0.0, 1.538)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SectorOne_672" parent="Transit556" instance=ExtResource("r71")]
+position = Vector3(20.0, 2.433, 1.213)
+rotation_degrees = Vector3(0.0, 180.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Plenum673" type="Node3D" parent="."]
+position = Vector3(0.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+[node name="DrainDeck_674" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(-16.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_675" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(-16.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_676" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(-16.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_677" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(-16.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="MainValve_678" parent="Plenum673" instance=ExtResource("r87")]
+position = Vector3(-16.0, 0.767, -12.19)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.76, 0.76, 0.76)
+[node name="DrainDeck_679" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(-14.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_680" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(-14.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_681" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(-14.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_682" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(-14.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="DrainDeck_683" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(-12.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_684" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(-12.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_685" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(-12.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_686" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(-12.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="DrainDeck_687" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(-10.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_688" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(-10.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_689" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(-10.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_690" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(-10.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="MainValve_691" parent="Plenum673" instance=ExtResource("r87")]
+position = Vector3(-10.0, 0.767, -12.19)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.76, 0.76, 0.76)
+[node name="DrainDeck_692" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(-8.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_693" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(-8.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_694" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(-8.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_695" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(-8.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="DrainDeck_696" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(-6.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_697" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(-6.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_698" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(-6.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_699" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(-6.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="DrainDeck_700" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(-4.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_701" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(-4.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_702" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(-4.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_703" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(-4.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="MainValve_704" parent="Plenum673" instance=ExtResource("r87")]
+position = Vector3(-4.0, 0.767, -12.19)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.76, 0.76, 0.76)
+[node name="DrainDeck_705" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(-2.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_706" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(-2.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_707" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(-2.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_708" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(-2.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="DrainDeck_709" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(0.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_710" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(0.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_711" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(0.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_712" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(0.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="DrainDeck_713" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(2.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_714" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(2.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_715" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(2.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_716" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(2.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="MainValve_717" parent="Plenum673" instance=ExtResource("r87")]
+position = Vector3(2.0, 0.767, -12.19)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.76, 0.76, 0.76)
+[node name="DrainDeck_718" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(4.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_719" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(4.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_720" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(4.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_721" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(4.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="DrainDeck_722" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(6.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_723" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(6.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_724" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(6.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_725" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(6.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="DrainDeck_726" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(8.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_727" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(8.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_728" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(8.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_729" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(8.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="MainValve_730" parent="Plenum673" instance=ExtResource("r87")]
+position = Vector3(8.0, 0.767, -12.19)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.76, 0.76, 0.76)
+[node name="DrainDeck_731" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(10.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_732" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(10.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_733" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(10.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_734" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(10.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="DrainDeck_735" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(12.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_736" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(12.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_737" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(12.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_738" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(12.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="DrainDeck_739" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(14.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_740" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(14.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_741" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(14.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_742" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(14.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="MainValve_743" parent="Plenum673" instance=ExtResource("r87")]
+position = Vector3(14.0, 0.767, -12.19)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.76, 0.76, 0.76)
+[node name="DrainDeck_744" parent="Plenum673" instance=ExtResource("r85")]
+position = Vector3(16.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="CeilingCoffer_745" parent="Plenum673" instance=ExtResource("r1")]
+position = Vector3(16.0, 2.48, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 1.0, 0.866667)
+[node name="FloodPanel_746" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(16.0, 0.0, -12.6)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.666667, 0.736667, 1.0)
+[node name="SteamHeader_747" parent="Plenum673" instance=ExtResource("r9")]
+position = Vector3(16.0, 1.37, -12.212)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 1.0, 1.0)
+[node name="FloodPanel_748" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(-17.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(0.866667, 0.736667, 1.0)
+[node name="ExtractionFan_749" parent="Plenum673" instance=ExtResource("r88")]
+position = Vector3(-16.83, 1.138, -11.3)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="FloodPanel_750" parent="Plenum673" instance=ExtResource("r86")]
+position = Vector3(17.0, 0.0, -11.3)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(0.866667, 0.736667, 1.0)
+[node name="ExtractionFan_751" parent="Plenum673" instance=ExtResource("r88")]
+position = Vector3(16.83, 1.138, -11.3)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="LiftWell752" type="Node3D" parent="."]
+position = Vector3(0.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+[node name="FloodPanel_753" parent="LiftWell752" instance=ExtResource("r86")]
+position = Vector3(-31.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.2, 1.0)
+[node name="FloodPanel_754" parent="LiftWell752" instance=ExtResource("r86")]
+position = Vector3(-31.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.2, 1.0)
+[node name="FloodPanel_755" parent="LiftWell752" instance=ExtResource("r86")]
+position = Vector3(-33.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.2, 1.0)
+[node name="LiftGuide_756" parent="LiftWell752" instance=ExtResource("r89")]
+position = Vector3(-32.781, -0.6, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="GuardRail_757" parent="LiftWell752" instance=ExtResource("r72")]
+position = Vector3(-30.083, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.236, 1.0, 1.0)
+[node name="CeilingCoffer_758" parent="LiftWell752" instance=ExtResource("r1")]
+position = Vector3(-31.5, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.333333)
+[node name="Stairs759" type="Node3D" parent="."]
+position = Vector3(0.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+[node name="CastPanel_760" parent="Stairs759" instance=ExtResource("r49")]
+position = Vector3(32.55, -0.6, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.7, 1.2, 1.0)
+[node name="CastPanel_761" parent="Stairs759" instance=ExtResource("r49")]
+position = Vector3(32.55, -0.6, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.7, 1.2, 1.0)
+[node name="CastPanel_762" parent="Stairs759" instance=ExtResource("r49")]
+position = Vector3(35.1, -0.6, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.333333, 1.2, 1.0)
+[node name="SectorOne_763" parent="Stairs759" instance=ExtResource("r71")]
+position = Vector3(34.926, 0.904, 0.0)
+rotation_degrees = Vector3(0.0, -90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CeilingCoffer_764" parent="Stairs759" instance=ExtResource("r1")]
+position = Vector3(32.55, 3.27, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.7, 1.0, 1.333333)
+[node name="GuardRail_765" parent="Stairs759" instance=ExtResource("r72")]
+position = Vector3(30.0, 0.0, -1.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(0.65, 1.0, 1.0)
+[node name="BakedContact766" type="MeshInstance3D" parent="."]
+position = Vector3(3.0, 0.003, -1.0)
+mesh = SubResource("deck")
+cast_shadow = 0
+[node name="Lighting767" type="Node3D" parent="."]
+position = Vector3(0.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+[node name="StripLight_768" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(-27.15, 2.878, -7.262)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light769" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(-27.15, 2.631, -7.262)
+light_color = Color(0.698039,0.847059,0.921569,1)
+light_energy = 2.82
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="SodiumCage_770" parent="Lighting767" instance=ExtResource("r92")]
+position = Vector3(-22.85, 2.878, -4.738)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light771" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(-22.85, 2.631, -4.738)
+light_color = Color(1.0,0.819608,0.592157,1)
+light_energy = 1.53
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="Flicker_772" parent="Lighting767" instance=ExtResource("r93")]
+position = Vector3(-25.0, 2.48, -6.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Motes_773" parent="Lighting767" instance=ExtResource("r94")]
+position = Vector3(-25.0, 1.51, -6.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StripLight_774" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(-17.15, 2.878, -7.262)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light775" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(-17.15, 2.631, -7.262)
+light_color = Color(0.733333,0.956863,0.933333,1)
+light_energy = 3.15
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="StripLight_776" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(-12.85, 2.878, -4.738)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light777" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(-12.85, 2.631, -4.738)
+light_color = Color(0.733333,0.956863,0.933333,1)
+light_energy = 3.15
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="Light778" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(-15.0, 2.217, -6.0)
+light_color = Color(0.745098,0.937255,1.0,1)
+light_energy = 0.45
+omni_range = 4.1
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+[node name="StripLight_779" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(-7.15, 2.878, -7.262)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light780" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(-7.15, 2.631, -7.262)
+light_color = Color(0.733333,0.956863,0.933333,1)
+light_energy = 3.15
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="StripLight_781" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(-2.85, 2.878, -4.738)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light782" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(-2.85, 2.631, -4.738)
+light_color = Color(0.733333,0.956863,0.933333,1)
+light_energy = 3.15
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="Light783" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(-5.0, 2.217, -6.0)
+light_color = Color(0.745098,0.937255,1.0,1)
+light_energy = 0.45
+omni_range = 4.1
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+[node name="Motes_784" parent="Lighting767" instance=ExtResource("r94")]
+position = Vector3(-5.0, 1.51, -6.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light785" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(-5.311, 1.863, -6.386)
+light_color = Color(0.803922,1.0,0.937255,1)
+light_energy = 1.86
+spot_range = 2.8
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="StripLight_786" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(2.85, 2.878, -7.262)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light787" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(2.85, 2.631, -7.262)
+light_color = Color(0.733333,0.956863,0.933333,1)
+light_energy = 3.15
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="StripLight_788" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(7.15, 2.878, -4.738)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light789" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(7.15, 2.631, -4.738)
+light_color = Color(0.733333,0.956863,0.933333,1)
+light_energy = 3.15
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="Light790" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(5.0, 2.217, -6.0)
+light_color = Color(0.968627,0.898039,0.803922,1)
+light_energy = 0.45
+omni_range = 4.1
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+[node name="StripLight_791" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(12.85, 2.878, -7.262)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light792" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(12.85, 2.631, -7.262)
+light_color = Color(0.698039,0.847059,0.921569,1)
+light_energy = 2.82
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="StripLight_793" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(17.15, 2.878, -4.738)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light794" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(17.15, 2.631, -4.738)
+light_color = Color(0.988235,0.25098,0.141176,1)
+light_energy = 1.53
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="AlarmBeacon_795" parent="Lighting767" instance=ExtResource("r95")]
+position = Vector3(11.383, 2.19, -9.839)
+rotation_degrees = Vector3(90.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light796" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(11.388, 2.146, -9.267)
+light_color = Color(1.0,0.14902,0.094118,1)
+light_energy = 1.4
+omni_range = 3.8
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="StripLight_797" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(22.85, 2.878, -7.262)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light798" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(22.85, 2.631, -7.262)
+light_color = Color(0.733333,0.956863,0.933333,1)
+light_energy = 3.15
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="StripLight_799" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(27.15, 2.878, -4.738)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light800" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(27.15, 2.631, -4.738)
+light_color = Color(0.733333,0.956863,0.933333,1)
+light_energy = 3.15
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="Light801" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(25.0, 2.217, -6.0)
+light_color = Color(0.745098,0.937255,1.0,1)
+light_energy = 0.45
+omni_range = 4.1
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+[node name="StripLight_802" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(-22.85, 2.878, 7.262)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light803" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(-22.85, 2.631, 7.262)
+light_color = Color(0.698039,0.847059,0.921569,1)
+light_energy = 2.82
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="SodiumCage_804" parent="Lighting767" instance=ExtResource("r92")]
+position = Vector3(-27.15, 2.878, 4.738)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light805" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(-27.15, 2.631, 4.738)
+light_color = Color(1.0,0.819608,0.592157,1)
+light_energy = 1.53
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="Light806" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(-25.0, 2.217, 6.0)
+light_color = Color(0.968627,0.898039,0.803922,1)
+light_energy = 0.45
+omni_range = 4.1
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+[node name="StripLight_807" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(-12.85, 2.878, 7.262)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light808" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(-12.85, 2.631, 7.262)
+light_color = Color(0.698039,0.847059,0.921569,1)
+light_energy = 2.82
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="SodiumCage_809" parent="Lighting767" instance=ExtResource("r92")]
+position = Vector3(-17.15, 2.878, 4.738)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light810" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(-17.15, 2.631, 4.738)
+light_color = Color(1.0,0.819608,0.592157,1)
+light_energy = 1.53
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="Light811" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(-15.0, 2.217, 6.0)
+light_color = Color(0.745098,0.937255,1.0,1)
+light_energy = 0.45
+omni_range = 4.1
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+[node name="StripLight_812" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(-2.85, 2.878, 7.262)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light813" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(-2.85, 2.631, 7.262)
+light_color = Color(0.698039,0.847059,0.921569,1)
+light_energy = 2.82
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="StripLight_814" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(-7.15, 2.878, 4.738)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light815" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(-7.15, 2.631, 4.738)
+light_color = Color(0.698039,0.847059,0.921569,1)
+light_energy = 1.53
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="Flicker_816" parent="Lighting767" instance=ExtResource("r93")]
+position = Vector3(-5.0, 2.48, 6.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StripLight_817" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(7.15, 2.878, 7.262)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light818" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(7.15, 2.631, 7.262)
+light_color = Color(0.698039,0.847059,0.921569,1)
+light_energy = 2.82
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="SodiumCage_819" parent="Lighting767" instance=ExtResource("r92")]
+position = Vector3(2.85, 2.878, 4.738)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light820" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(2.85, 2.631, 4.738)
+light_color = Color(1.0,0.819608,0.592157,1)
+light_energy = 1.53
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="Light821" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(5.0, 2.217, 6.0)
+light_color = Color(0.968627,0.898039,0.803922,1)
+light_energy = 0.45
+omni_range = 4.1
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+[node name="StripLight_822" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(17.15, 2.878, 7.262)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light823" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(17.15, 2.631, 7.262)
+light_color = Color(0.698039,0.847059,0.921569,1)
+light_energy = 2.82
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="SodiumCage_824" parent="Lighting767" instance=ExtResource("r92")]
+position = Vector3(12.85, 2.878, 4.738)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light825" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(12.85, 2.631, 4.738)
+light_color = Color(1.0,0.819608,0.592157,1)
+light_energy = 1.53
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="Light826" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(15.0, 2.217, 6.0)
+light_color = Color(0.745098,0.937255,1.0,1)
+light_energy = 0.45
+omni_range = 4.1
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+[node name="StripLight_827" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(27.15, 2.878, 7.262)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light828" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(27.15, 2.631, 7.262)
+light_color = Color(0.698039,0.847059,0.921569,1)
+light_energy = 2.82
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="SodiumCage_829" parent="Lighting767" instance=ExtResource("r92")]
+position = Vector3(22.85, 2.878, 4.738)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light830" type="SpotLight3D" parent="Lighting767"]
+position = Vector3(22.85, 2.631, 4.738)
+light_color = Color(1.0,0.819608,0.592157,1)
+light_energy = 1.53
+spot_range = 6
+spot_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+rotation_degrees = Vector3(-90,0,0)
+spot_angle = 69.0
+spot_angle_attenuation = 0.78
+[node name="Light831" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(25.0, 2.217, 6.0)
+light_color = Color(0.745098,0.937255,1.0,1)
+light_energy = 0.45
+omni_range = 4.1
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+[node name="AlarmBeacon_832" parent="Lighting767" instance=ExtResource("r95")]
+position = Vector3(-27.5, 2.904, 0.0)
+rotation_degrees = Vector3(180.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light833" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(-27.5, 2.481, 0.0)
+light_color = Color(1.0,0.192157,0.105882,1)
+light_energy = 1.58
+omni_range = 4.7
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="StripLight_834" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(-22.5, 2.704, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light835" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(-22.5, 2.468, 0.0)
+light_color = Color(0.835294,0.980392,1.0,1)
+light_energy = 1.15
+omni_range = 5.4
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="StripLight_836" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(-17.5, 2.704, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light837" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(-17.5, 2.468, 0.0)
+light_color = Color(0.631373,0.866667,0.870588,1)
+light_energy = 1.15
+omni_range = 5.4
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="Motes_838" parent="Lighting767" instance=ExtResource("r94")]
+position = Vector3(-17.5, 1.48, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StripLight_839" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(-12.5, 2.704, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light840" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(-12.5, 2.468, 0.0)
+light_color = Color(0.835294,0.980392,1.0,1)
+light_energy = 0.48
+omni_range = 5.4
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="AlarmBeacon_841" parent="Lighting767" instance=ExtResource("r95")]
+position = Vector3(-7.5, 2.904, 0.0)
+rotation_degrees = Vector3(180.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light842" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(-7.5, 2.481, 0.0)
+light_color = Color(1.0,0.192157,0.105882,1)
+light_energy = 1.58
+omni_range = 4.7
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="StripLight_843" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(-2.5, 2.704, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light844" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(-2.5, 2.468, 0.0)
+light_color = Color(0.835294,0.980392,1.0,1)
+light_energy = 1.15
+omni_range = 5.4
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="StripLight_845" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(2.5, 2.704, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Flicker_846" parent="Lighting767" instance=ExtResource("r93")]
+position = Vector3(2.5, 2.473, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Motes_847" parent="Lighting767" instance=ExtResource("r94")]
+position = Vector3(2.5, 1.48, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StripLight_848" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(7.5, 2.704, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light849" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(7.5, 2.468, 0.0)
+light_color = Color(0.835294,0.980392,1.0,1)
+light_energy = 1.15
+omni_range = 5.4
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="AlarmBeacon_850" parent="Lighting767" instance=ExtResource("r95")]
+position = Vector3(12.5, 2.904, 0.0)
+rotation_degrees = Vector3(180.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light851" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(12.5, 2.481, 0.0)
+light_color = Color(1.0,0.192157,0.105882,1)
+light_energy = 1.58
+omni_range = 4.7
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="StripLight_852" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(17.5, 2.704, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light853" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(17.5, 2.468, 0.0)
+light_color = Color(0.835294,0.980392,1.0,1)
+light_energy = 0.48
+omni_range = 5.4
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="StripLight_854" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(22.5, 2.704, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light855" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(22.5, 2.468, 0.0)
+light_color = Color(0.631373,0.866667,0.870588,1)
+light_energy = 1.15
+omni_range = 5.4
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="Motes_856" parent="Lighting767" instance=ExtResource("r94")]
+position = Vector3(22.5, 1.48, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="StripLight_857" parent="Lighting767" instance=ExtResource("r91")]
+position = Vector3(27.5, 2.704, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light858" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(27.5, 2.468, 0.0)
+light_color = Color(0.835294,0.980392,1.0,1)
+light_energy = 1.15
+omni_range = 5.4
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="SodiumCage_859" parent="Lighting767" instance=ExtResource("r92")]
+position = Vector3(-15.0, 2.085, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light860" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(-15.0, 1.819, -11.3)
+light_color = Color(1.0,0.701961,0.462745,1)
+light_energy = 1.53
+omni_range = 4.3
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="SodiumCage_861" parent="Lighting767" instance=ExtResource("r92")]
+position = Vector3(-10.0, 2.085, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light862" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(-10.0, 1.819, -11.3)
+light_color = Color(1.0,0.701961,0.462745,1)
+light_energy = 1.53
+omni_range = 4.3
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="SodiumCage_863" parent="Lighting767" instance=ExtResource("r92")]
+position = Vector3(-5.0, 2.085, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light864" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(-5.0, 1.819, -11.3)
+light_color = Color(1.0,0.701961,0.462745,1)
+light_energy = 1.53
+omni_range = 4.3
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="SodiumCage_865" parent="Lighting767" instance=ExtResource("r92")]
+position = Vector3(0.0, 2.085, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light866" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(0.0, 1.819, -11.3)
+light_color = Color(1.0,0.701961,0.462745,1)
+light_energy = 1.53
+omni_range = 4.3
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="SodiumCage_867" parent="Lighting767" instance=ExtResource("r92")]
+position = Vector3(5.0, 2.085, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light868" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(5.0, 1.819, -11.3)
+light_color = Color(1.0,0.701961,0.462745,1)
+light_energy = 1.53
+omni_range = 4.3
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="SodiumCage_869" parent="Lighting767" instance=ExtResource("r92")]
+position = Vector3(10.0, 2.085, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light870" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(10.0, 1.819, -11.3)
+light_color = Color(1.0,0.701961,0.462745,1)
+light_energy = 1.53
+omni_range = 4.3
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="SodiumCage_871" parent="Lighting767" instance=ExtResource("r92")]
+position = Vector3(15.0, 2.085, -11.3)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light872" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(15.0, 1.819, -11.3)
+light_color = Color(1.0,0.701961,0.462745,1)
+light_energy = 1.53
+omni_range = 4.3
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="Light873" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(34.0, 2.586, 0.0)
+light_color = Color(1.0,0.713725,0.462745,1)
+light_energy = 2.48
+omni_range = 4.9
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="Light874" type="OmniLight3D" parent="Lighting767"]
+position = Vector3(31.0, 2.549, 0.0)
+light_color = Color(0.780392,0.894118,0.964706,1)
+light_energy = 1.81
+omni_range = 4.0
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041

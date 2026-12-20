@@ -1,0 +1,12 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/SpalledPanel.tscn" id="r0"]
+[ext_resource type="PackedScene" path="res://Assets/Anomalies/HeSees.tscn" id="r1"]
+[node name="Displace" type="Node3D"]
+[node name="SpalledPanel_1" parent="." instance=ExtResource("r0")]
+position = Vector3(0.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="HeSees_2" parent="." instance=ExtResource("r1")]
+position = Vector3(0.0, 1.541, 0.15)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)

@@ -1,0 +1,9 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/Catwalk.glb" id="1"]
+[sub_resource type="BoxShape3D" id="box0"]
+size = Vector3(3.0, 0.18, 1.7)
+[node name="Catwalk" instance=ExtResource("1")]
+[node name="Solid0" type="StaticBody3D" parent="."]
+[node name="Box" type="CollisionShape3D" parent="Solid0"]
+position = Vector3(0.0, -0.09, 0.0)
+shape = SubResource("box0")

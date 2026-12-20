@@ -1,0 +1,9 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/LabDoor.glb" id="1"]
+[sub_resource type="BoxShape3D" id="box0"]
+size = Vector3(1.75, 2.24, 0.25592)
+[node name="LabDoor" instance=ExtResource("1")]
+[node name="Solid0" type="AnimatableBody3D" parent="Hinge"]
+[node name="Box" type="CollisionShape3D" parent="Hinge/Solid0"]
+position = Vector3(0.83, 1.12, 0.0)
+shape = SubResource("box0")

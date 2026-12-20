@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/Rubber_BC.png" id="1_8ubhm"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Rubber_ORM.png" id="2_dyeu4"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Rubber_N.png" id="3_q60uv"]
+
+[resource]
+resource_name = "Rubber_tire"
+albedo_color = Color(0.25485548, 0.26332372, 0.25909218, 1)
+albedo_texture = ExtResource("1_8ubhm")
+metallic = 0.94
+metallic_texture = ExtResource("2_dyeu4")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_dyeu4")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_q60uv")
+ao_enabled = true
+ao_texture = ExtResource("2_dyeu4")
+metadata/_gltf_primary_texture_coord = 0

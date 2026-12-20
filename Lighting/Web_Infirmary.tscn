@@ -1,0 +1,11 @@
+[gd_scene format=3]
+[ext_resource type="Environment" path="res://Lighting/Atmosphere.tres" id="r0"]
+[ext_resource type="PackedScene" path="res://Maps/Web_Infirmary.tscn" id="r1"]
+[node name="Web_Infirmary" type="Node3D"]
+[node name="World1" type="WorldEnvironment" parent="."]
+position = Vector3(0.0, 0.0, 0.0)
+environment = ExtResource("r0")
+[node name="Web_Infirmary_2" parent="." instance=ExtResource("r1")]
+position = Vector3(0.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)

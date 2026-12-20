@@ -1,0 +1,36 @@
+﻿WAV,Отсчёты,"Длительность, с",Пик dBFS,Режим
+BehindWall,308700,7.0,-7.33,One shot
+Breathing,308700,7.0,-9.37,One shot
+Door_Creak_1,141120,3.2,-2.97,One shot
+Door_Creak_2,141120,3.2,-2.97,One shot
+Door_Creak_3,141120,3.2,-2.97,One shot
+Drop_1,70119,1.59,-7.96,One shot
+Drop_2,70119,1.59,-7.96,One shot
+Drop_3,70119,1.59,-7.96,One shot
+Impact_1,118188,2.68,-2.97,One shot
+Impact_2,118188,2.68,-2.97,One shot
+Impact_3,118188,2.68,-2.97,One shot
+Loop_Diesel,529200,12.0,-6.75,Loop
+Loop_Electrical,529200,12.0,-11.06,Loop
+Loop_Evacuation,352800,8.0,-7.74,Loop
+Loop_Sublevel,529200,12.0,-12.96,Loop
+Loop_Vents,529200,12.0,-9.37,Loop
+Pulse,308700,7.0,-4.29,One shot
+RadioSquelch,194481,4.41,-5.85,One shot
+Step_Cast_1,38367,0.87,-5.19,One shot
+Step_Cast_2,38367,0.87,-5.19,One shot
+Step_Cast_3,38367,0.87,-5.19,One shot
+Step_Cast_4,38367,0.87,-5.19,One shot
+Step_Gravel_1,38367,0.87,-5.19,One shot
+Step_Gravel_2,38367,0.87,-5.19,One shot
+Step_Gravel_3,38367,0.87,-5.19,One shot
+Step_Gravel_4,38367,0.87,-5.19,One shot
+Step_Steel_1,38367,0.87,-5.19,One shot
+Step_Steel_2,38367,0.87,-5.19,One shot
+Step_Steel_3,38367,0.87,-5.19,One shot
+Step_Steel_4,38367,0.87,-5.19,One shot
+Step_Tile_1,38367,0.87,-5.19,One shot
+Step_Tile_2,38367,0.87,-5.19,One shot
+Step_Tile_3,38367,0.87,-5.19,One shot
+Step_Tile_4,38367,0.87,-5.19,One shot
+Whisper_NoWords,308700,7.0,-10.87,One shot

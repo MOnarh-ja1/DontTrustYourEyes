@@ -1,0 +1,15 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Interactive/WalkieTalkie.glb" id="1"]
+[sub_resource type="BoxShape3D" id="box0"]
+size = Vector3(0.078, 0.305, 0.06558)
+[sub_resource type="BoxShape3D" id="box1"]
+size = Vector3(0.009, 0.048, 0.024)
+[node name="WalkieTalkie" instance=ExtResource("1")]
+[node name="Solid0" type="Area3D" parent="Body"]
+[node name="Box" type="CollisionShape3D" parent="Body/Solid0"]
+position = Vector3(0.0, 0.0755, 0.00829)
+shape = SubResource("box0")
+[node name="Solid1" type="Area3D" parent="Transmit"]
+[node name="Box" type="CollisionShape3D" parent="Transmit/Solid1"]
+position = Vector3(0.0, 0.0, 0.0)
+shape = SubResource("box1")

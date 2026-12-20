@@ -1,0 +1,9 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Props/IntakeForms.glb" id="1"]
+[sub_resource type="BoxShape3D" id="box0"]
+size = Vector3(0.25063, 0.0154, 0.32302)
+[node name="IntakeForms" instance=ExtResource("1")]
+[node name="Solid0" type="StaticBody3D" parent="Body"]
+[node name="Box" type="CollisionShape3D" parent="Body/Solid0"]
+position = Vector3(0.001245, 0.0077, 0.0)
+shape = SubResource("box0")

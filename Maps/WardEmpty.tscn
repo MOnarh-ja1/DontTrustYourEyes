@@ -1,0 +1,112 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/WardFloor.tscn" id="r0"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/CeilingCoffer.glb" id="r1"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/CastPanel.tscn" id="r2"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/InfirmaryPanel.tscn" id="r3"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/StripLight.glb" id="r4"]
+[ext_resource type="PackedScene" path="res://Assets/Architecture/AccessPortal.tscn" id="r5"]
+[ext_resource type="PackedScene" path="res://Assets/Anomalies/DelayedReflection.tscn" id="r6"]
+[ext_resource type="PackedScene" path="res://Assets/Anomalies/SpeakerLies.tscn" id="r7"]
+[node name="WardEmpty" type="Node3D"]
+[node name="WardFloor_1" parent="." instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_2" parent="." instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_3" parent="." instance=ExtResource("r0")]
+position = Vector3(-2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_4" parent="." instance=ExtResource("r1")]
+position = Vector3(-2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CastPanel_5" parent="." instance=ExtResource("r2")]
+position = Vector3(-5.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(2.666667, 1.0, 1.0)
+[node name="InfirmaryPanel_6" parent="." instance=ExtResource("r3")]
+position = Vector3(-2.5, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.0)
+[node name="CastPanel_7" parent="." instance=ExtResource("r2")]
+position = Vector3(-3.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="StripLight_8" parent="." instance=ExtResource("r4")]
+position = Vector3(-2.0, 2.86, -1.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light9" type="OmniLight3D" parent="."]
+position = Vector3(-2.0, 2.581, -1.0)
+light_color = Color(0.823529,0.933333,0.996078,1)
+light_energy = 3
+omni_range = 6
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="WardFloor_10" parent="." instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_11" parent="." instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, -2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="WardFloor_12" parent="." instance=ExtResource("r0")]
+position = Vector3(2.5, 0.0, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CeilingCoffer_13" parent="." instance=ExtResource("r1")]
+position = Vector3(2.5, 3.27, 2.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.333333)
+[node name="CastPanel_14" parent="." instance=ExtResource("r2")]
+position = Vector3(5.0, 0.0, 0.0)
+rotation_degrees = Vector3(0.0, 90.0, 0.0)
+scale = Vector3(2.666667, 1.0, 1.0)
+[node name="InfirmaryPanel_15" parent="." instance=ExtResource("r3")]
+position = Vector3(2.5, 0.0, -4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.666667, 1.0, 1.0)
+[node name="CastPanel_16" parent="." instance=ExtResource("r2")]
+position = Vector3(3.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.333333, 1.0, 1.0)
+[node name="StripLight_17" parent="." instance=ExtResource("r4")]
+position = Vector3(2.0, 2.86, -1.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="Light18" type="OmniLight3D" parent="."]
+position = Vector3(2.0, 2.581, -1.0)
+light_color = Color(1.0,0.4,0.282353,1)
+light_energy = 3
+omni_range = 6
+omni_attenuation = 0.92
+distance_fade_enabled = true
+distance_fade_begin = 20.0
+distance_fade_length = 9.0
+shadow_enabled = true
+shadow_bias = 0.041
+[node name="AccessPortal_19" parent="." instance=ExtResource("r5")]
+position = Vector3(0.0, 0.0, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="CastPanel_20" parent="." instance=ExtResource("r2")]
+position = Vector3(0.0, 2.4, 4.0)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(0.6667, 0.2, 1.0)
+[node name="DelayedReflection_21" parent="." instance=ExtResource("r6")]
+position = Vector3(0.0, 0.0, -3.718)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)
+[node name="SpeakerLies_22" parent="." instance=ExtResource("r7")]
+position = Vector3(-2.813, 1.74, -3.84)
+rotation_degrees = Vector3(0.0, 0.0, 0.0)
+scale = Vector3(1.0, 1.0, 1.0)

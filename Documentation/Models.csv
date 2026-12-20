@@ -1,0 +1,199 @@
+﻿ID,Раздел,Путь,X м,Y м,Z м,Треугольники,Поверхности с LOD,Коллизии,Клипы,Базовая геометрия,Узлы
+CastPanel,Architecture,Assets/Architecture/CastPanel.glb,3.0,3.0,0.27,684,1,1,0,CastPanel,Body
+SpalledPanel,Architecture,Assets/Architecture/SpalledPanel.glb,3.0,3.0,0.27,972,2,1,0,SpalledPanel,Body
+InfirmaryPanel,Architecture,Assets/Architecture/InfirmaryPanel.glb,3.0,3.0,0.27,684,1,1,0,CastPanel,Body
+FloodPanel,Architecture,Assets/Architecture/FloodPanel.glb,3.0,3.0,0.27,684,1,1,0,CastPanel,Body
+TerrazzoSlab,Architecture,Assets/Architecture/TerrazzoSlab.glb,3.0,0.18,3.0,44,0,1,0,TerrazzoSlab,Body
+WardFloor,Architecture,Assets/Architecture/WardFloor.glb,3.0,0.18,3.0,44,0,1,0,TerrazzoSlab,Body
+DrainDeck,Architecture,Assets/Architecture/DrainDeck.glb,3.0,0.2,3.0,1672,0,1,0,DrainDeck,Body
+CeilingCoffer,Architecture,Assets/Architecture/CeilingCoffer.glb,3.0,0.232,3.0,440,0,1,0,CeilingCoffer,Body
+ServicePier,Architecture,Assets/Architecture/ServicePier.glb,0.62,3.0,0.62,396,0,1,0,ServicePier,Body
+LoadBeam,Architecture,Assets/Architecture/LoadBeam.glb,3.0,0.293,0.29,264,1,1,0,LoadBeam,Body
+GuardRail,Architecture,Assets/Architecture/GuardRail.glb,3.0,1.05043,0.122,480,3,1,0,GuardRail,Body
+Catwalk,Architecture,Assets/Architecture/Catwalk.glb,3.0,1.26043,1.742,2368,3,1,0,Catwalk,Body
+ReturnStair,Architecture,Assets/Architecture/ReturnStair.glb,1.91,2.98765,3.11459,1456,3,10,0,ReturnStair,Body
+ServiceLadder,Architecture,Assets/Architecture/ServiceLadder.glb,0.724,3.55,0.06087,504,2,1,0,ServiceLadder,Body
+ReturnGrate,Architecture,Assets/Architecture/ReturnGrate.glb,0.83,0.47,0.05196,652,1,1,0,ReturnGrate,Body
+DuctCorner,Architecture,Assets/Architecture/DuctCorner.glb,1.3275,0.53,1.3275,352,0,1,0,DuctCorner,Body
+SteamHeader,Architecture,Assets/Architecture/SteamHeader.glb,3.0,0.628,0.208,1188,5,1,0,SteamHeader,Body
+AccessPortal,Architecture,Assets/Architecture/AccessPortal.glb,1.999,2.4,0.376,660,1,3,0,AccessPortal,Body
+PressureDoor,Architecture,Assets/Architecture/PressureDoor.glb,1.7465,2.24,0.474,2420,6,1,0,PressureDoor,Hinge Handwheel
+FireDoor,Architecture,Assets/Architecture/FireDoor.glb,1.7465,2.24,0.268,744,2,1,0,FireDoor,Hinge
+LabDoor,Architecture,Assets/Architecture/LabDoor.glb,1.75,2.24,0.25592,828,3,1,0,LabDoor,Hinge
+InspectionPartition,Architecture,Assets/Architecture/InspectionPartition.glb,3.0,3.0,0.142,308,0,1,0,InspectionPartition,Body
+OneWayGlass,Architecture,Assets/Architecture/OneWayGlass.glb,3.0,1.65,0.16,220,0,1,0,OneWayGlass,Body
+LiftCar,Architecture,Assets/Architecture/LiftCar.glb,2.6,2.7,2.4,514,1,4,0,LiftCar,Body Slider1 Slider3
+LiftGuide,Architecture,Assets/Architecture/LiftGuide.glb,1.8,3.6,0.2075,964,2,1,0,LiftGuide,Body
+RoundHatch,Architecture,Assets/Architecture/RoundHatch.glb,1.51,1.51,0.33642,2028,7,3,0,RoundHatch,Body Hinge Hub
+StripLight,Architecture,Assets/Architecture/StripLight.glb,1.35,0.18627,0.36,676,2,1,0,StripLight,Body
+SodiumCage,Architecture,Assets/Architecture/SodiumCage.glb,1.35,0.18627,0.36,1036,2,1,0,SodiumCage,Body
+AlarmBeacon,Architecture,Assets/Architecture/AlarmBeacon.glb,0.264,0.285,0.264,752,3,1,0,AlarmBeacon,Body
+ClerkDesk,Furniture,Assets/Furniture/ClerkDesk.glb,1.55,0.76,0.80696,1200,4,4,0,ClerkDesk,Body Drawer3_0 Drawer3_1 Drawer3_2
+WetBench,Furniture,Assets/Furniture/WetBench.glb,2.2,1.37727,0.92696,2112,8,7,0,WetBench,Body Drawer1_0 Drawer1_1 Drawer1_2 Drawer3_0 Drawer3_1 Drawer3_2
+MessTable,Furniture,Assets/Furniture/MessTable.glb,2.0,0.75,0.86,440,0,1,0,MessTable,Body
+SideTable,Furniture,Assets/Furniture/SideTable.glb,0.62,0.62,0.52,440,0,1,0,SideTable,Body
+RecordsDesk,Furniture,Assets/Furniture/RecordsDesk.glb,1.38,0.76,0.72696,1200,4,4,0,RecordsDesk,Body Drawer1_0 Drawer1_1 Drawer1_2
+FileTower,Furniture,Assets/Furniture/FileTower.glb,0.53,1.42,0.69896,1028,5,5,0,FileTower,Body Tray_0_0 Tray_0_1 Tray_0_2 Tray_0_3
+IndexChest,Furniture,Assets/Furniture/IndexChest.glb,1.21,1.02,0.56896,2172,15,16,0,IndexChest,Body Tray_0_0 Tray_1_0 Tray_2_0 Tray_0_1 Tray_1_1 Tray_2_1 Tray_0_2 Tray_1_2 Tray_2_2 Tray_0_3 Tray_1_3 Tray_2_3 Tray_0_4 Tray_1_4 Tray_2_4
+Bedside,Furniture,Assets/Furniture/Bedside.glb,0.51,0.64,0.48896,580,2,3,0,Bedside,Body Tray_0_0 Tray_0_1
+ToolChest,Furniture,Assets/Furniture/ToolChest.glb,0.87,0.955,0.53896,948,7,7,0,ToolChest,Body Tray_0_0 Tray_0_1 Tray_0_2 Tray_0_3 Tray_0_4 Tray_0_5
+StaffLocker,Furniture,Assets/Furniture/StaffLocker.glb,0.49,1.92,0.57396,802,4,2,0,StaffLocker,Body Door0
+ChangingBank,Furniture,Assets/Furniture/ChangingBank.glb,1.12,1.81,0.54396,2142,10,4,0,ChangingBank,Body Door0 Door1 Door2
+DrugSafe,Furniture,Assets/Furniture/DrugSafe.glb,0.88,1.62,0.50396,1472,7,3,0,DrugSafe,Body Door0 Door1
+DossierCase,Furniture,Assets/Furniture/DossierCase.glb,1.14,1.96,0.55396,1472,7,3,0,DossierCase,Body Door0 Door1
+ArchiveShelf,Furniture,Assets/Furniture/ArchiveShelf.glb,1.348,2.0075,0.49541,864,2,1,0,ArchiveShelf,Body
+PalletRack,Furniture,Assets/Furniture/PalletRack.glb,2.368,2.3875,0.87541,776,1,1,0,PalletRack,Body
+Bookcase,Furniture,Assets/Furniture/Bookcase.glb,0.918,1.8375,0.348,880,0,1,0,Bookcase,Body
+SwivelChair,Furniture,Assets/Furniture/SwivelChair.glb,0.6305,1.02523,0.64234,1620,4,1,0,SwivelChair,Body
+TaskStool,Furniture,Assets/Furniture/TaskStool.glb,0.61091,0.502,0.64234,1580,5,1,0,TaskStool,Body
+VisitorsChair,Furniture,Assets/Furniture/VisitorsChair.glb,0.484,0.90419,0.50262,284,2,1,0,VisitorsChair,Body
+CanteenChair,Furniture,Assets/Furniture/CanteenChair.glb,0.484,0.90419,0.50262,284,2,1,0,VisitorsChair,Body
+WaitingCouch,Furniture,Assets/Furniture/WaitingCouch.glb,2.038,0.9395,0.72997,1108,2,1,0,WaitingCouch,Body
+DormArmchair,Furniture,Assets/Furniture/DormArmchair.glb,0.878,0.9395,0.72997,692,2,1,0,DormArmchair,Body
+HallBench,Furniture,Assets/Furniture/HallBench.glb,1.918,0.4115,0.573,616,1,1,0,HallBench,Body
+RailSeats,Furniture,Assets/Furniture/RailSeats.glb,2.038,0.9395,0.72997,1108,2,1,0,WaitingCouch,Body
+WardBed,Furniture,Assets/Furniture/WardBed.glb,0.974,0.78896,2.112,1340,4,1,0,WardBed,Body
+BunkBed,Furniture,Assets/Furniture/BunkBed.glb,0.992,1.84596,2.058,1516,3,1,0,BunkBed,Body
+Trolley,Furniture,Assets/Furniture/Trolley.glb,0.998,1.14623,2.112,1532,4,1,0,Trolley,Body
+RestraintBed,Furniture,Assets/Furniture/RestraintBed.glb,0.979,0.94796,2.112,1604,4,1,0,RestraintBed,Body
+IVStand,Furniture,Assets/Furniture/IVStand.glb,0.8308,1.90175,0.644,838,4,1,0,IVStand,Body
+InstrumentCart,Furniture,Assets/Furniture/InstrumentCart.glb,0.78,0.9595,0.59249,1336,2,1,0,InstrumentCart,Body
+Handbasin,Furniture,Assets/Furniture/Handbasin.glb,0.695,1.10031,0.51,932,4,1,0,Handbasin,Body
+WC,Furniture,Assets/Furniture/WC.glb,0.43,0.864,0.6665,1200,4,1,0,WC,Body
+ShowerTree,Furniture,Assets/Furniture/ShowerTree.glb,0.414,1.96861,0.555,548,4,1,0,ShowerTree,Body
+FoldingScreen,Furniture,Assets/Furniture/FoldingScreen.glb,1.93197,1.75,0.33366,2916,1,1,0,FoldingScreen,Body
+TerminalCRT,Electronics,Assets/Electronics/TerminalCRT.glb,0.52,0.4955,0.464,2162,6,1,0,TerminalCRT,Body
+SurveillanceCRT,Electronics,Assets/Electronics/SurveillanceCRT.glb,0.52,0.4955,0.464,2162,5,1,0,SurveillanceCRT,Body
+FlatlineCRT,Electronics,Assets/Electronics/FlatlineCRT.glb,0.52,0.4955,0.464,2162,6,1,0,TerminalCRT,Body
+DesktopTower,Electronics,Assets/Electronics/DesktopTower.glb,0.223,0.452,0.5215,1128,4,1,0,DesktopTower,Body
+Keyboard,Electronics,Assets/Electronics/Keyboard.glb,0.48991,0.048,0.33724,4812,2,1,0,Keyboard,Body
+Trackball,Electronics,Assets/Electronics/Trackball.glb,0.14,0.08298,0.161,448,1,1,0,Trackball,Body
+ServerRack,Electronics,Assets/Electronics/ServerRack.glb,0.72758,2.0,0.91294,10890,6,1,0,ServerRack,Body
+TapeArray,Electronics,Assets/Electronics/TapeArray.glb,0.72758,2.0,0.901,6250,3,1,0,TapeArray,Body
+RelayCabinet,Electronics,Assets/Electronics/RelayCabinet.glb,0.75503,2.0,1.03321,9474,9,1,0,RelayCabinet,Body
+CCTV,Electronics,Assets/Electronics/CCTV.glb,0.225,0.49032,0.61818,980,7,2,0,CCTV,Body PanTilt
+DomeCamera,Electronics,Assets/Electronics/DomeCamera.glb,0.31,0.24988,0.31,1072,4,1,0,DomeCamera,Body
+PagingHorn,Electronics,Assets/Electronics/PagingHorn.glb,0.416,0.416,0.447,1120,4,1,0,PagingHorn,Body
+WallIntercom,Electronics,Assets/Electronics/WallIntercom.glb,0.29,0.45,0.102,988,4,1,0,WallIntercom,Body
+DeskPhone,Electronics,Assets/Electronics/DeskPhone.glb,0.31784,0.17764,0.25605,1396,2,2,0,DeskPhone,Body Receiver
+Hotline,Electronics,Assets/Electronics/Hotline.glb,0.31784,0.17764,0.25605,1396,2,2,0,DeskPhone,Body Receiver
+Videodeck,Electronics,Assets/Electronics/Videodeck.glb,0.44,0.103,0.34,848,5,2,0,Videodeck,Body CassetteFlap
+Shortwave,Electronics,Assets/Electronics/Shortwave.glb,0.35494,0.64074,0.239,1388,6,1,0,Shortwave,Body
+Amplifier,Electronics,Assets/Electronics/Amplifier.glb,0.465,0.14,0.326,1002,5,1,0,Amplifier,Body
+Oscilloscope,Electronics,Assets/Electronics/Oscilloscope.glb,0.429,0.278,0.432,1002,5,1,0,Oscilloscope,Body
+ControlDesk,Electronics,Assets/Electronics/ControlDesk.glb,1.52,1.06021,0.89567,3602,6,1,0,ControlDesk,Body
+BadgeScanner,Electronics,Assets/Electronics/BadgeScanner.glb,0.14,0.236,0.0805,178,0,1,0,BadgeScanner,Body
+CodeLock,Electronics,Assets/Electronics/CodeLock.glb,0.14,0.236,0.0785,134,0,1,0,CodeLock,Body
+Microphone,Electronics,Assets/Electronics/Microphone.glb,0.19,0.38946,0.31578,560,4,1,0,Microphone,Body
+Projector,Electronics,Assets/Electronics/Projector.glb,0.317,0.299,0.4225,1592,5,1,0,Projector,Body
+Microscope,Laboratory,Assets/Laboratory/Microscope.glb,0.187,0.4602,0.2685,1956,7,1,0,Microscope,Body
+Erlenmeyer,Laboratory,Assets/Laboratory/Erlenmeyer.glb,0.122,0.18,0.12305,1088,3,1,0,Erlenmeyer,Body
+FlorenceFlask,Laboratory,Assets/Laboratory/FlorenceFlask.glb,0.146,0.204,0.146,1088,3,1,0,FlorenceFlask,Body
+GraduatedTube,Laboratory,Assets/Laboratory/GraduatedTube.glb,0.038,0.206,0.038,904,3,1,0,GraduatedTube,Body
+Beaker,Laboratory,Assets/Laboratory/Beaker.glb,0.1,0.12,0.1,904,3,1,0,Beaker,Body
+BloodRack,Laboratory,Assets/Laboratory/BloodRack.glb,0.304,0.195,0.109,3104,5,1,0,BloodRack,Body
+SpecimenJar,Laboratory,Assets/Laboratory/SpecimenJar.glb,0.18639,0.235,0.18658,930,4,1,0,SpecimenJar,Body
+ReagentBottle,Laboratory,Assets/Laboratory/ReagentBottle.glb,0.11751,0.167,0.11762,614,3,1,0,ReagentBottle,Body
+CryoCan,Laboratory,Assets/Laboratory/CryoCan.glb,0.3586,0.55274,0.35896,706,4,1,0,CryoCan,Body
+VitalSigns,Laboratory,Assets/Laboratory/VitalSigns.glb,0.47557,0.37548,0.41483,610,6,1,0,VitalSigns,Body
+OperatingTable,Laboratory,Assets/Laboratory/OperatingTable.glb,1.295,1.02762,2.07835,1504,3,1,0,OperatingTable,Body
+SurgicalLamp,Laboratory,Assets/Laboratory/SurgicalLamp.glb,0.98321,1.12528,0.74721,4464,8,2,0,SurgicalLamp,Body Head
+OxygenTank,Laboratory,Assets/Laboratory/OxygenTank.glb,0.302,1.39994,0.294,1272,6,1,0,OxygenTank,Body
+ImmersionPod,Laboratory,Assets/Laboratory/ImmersionPod.glb,1.502,2.406,1.51853,3510,6,1,0,ImmersionPod,Body
+Centrifuge,Laboratory,Assets/Laboratory/Centrifuge.glb,0.492,0.344,0.535,1726,6,2,0,Centrifuge,Body Cover
+InductionSeat,Laboratory,Assets/Laboratory/InductionSeat.glb,1.01509,1.92905,1.13154,2444,5,1,0,InductionSeat,Body
+EEGFrame,Laboratory,Assets/Laboratory/EEGFrame.glb,0.435,0.6045,0.237,1896,3,1,0,EEGFrame,Body
+Syringe,Laboratory,Assets/Laboratory/Syringe.glb,0.042,0.1835,0.042,952,5,1,0,Syringe,Body
+XRayBoard,Laboratory,Assets/Laboratory/XRayBoard.glb,1.12,0.752,0.1285,1064,1,1,0,XRayBoard,Body
+DieselSet,Industrial,Assets/Industrial/DieselSet.glb,3.21,1.683,1.4,4394,7,1,0,DieselSet,Body
+StandbyUnit,Industrial,Assets/Industrial/StandbyUnit.glb,3.21,1.683,1.429,4518,8,1,0,StandbyUnit,Body
+Transformer,Industrial,Assets/Industrial/Transformer.glb,1.8,2.2055,1.21,2766,3,1,0,Transformer,Body
+SumpPump,Industrial,Assets/Industrial/SumpPump.glb,1.345,1.055,0.9045,2572,5,1,0,SumpPump,Body
+AirCompressor,Industrial,Assets/Industrial/AirCompressor.glb,1.25212,0.96903,0.472,2834,5,1,0,AirCompressor,Body
+ExtractionFan,Industrial,Assets/Industrial/ExtractionFan.glb,1.49,1.49,0.4055,4228,7,2,0,ExtractionFan,Body Rotor
+Switchboard,Industrial,Assets/Industrial/Switchboard.glb,0.798,1.136,0.32481,2370,1,1,0,Switchboard,Body
+FuseBox,Industrial,Assets/Industrial/FuseBox.glb,0.412,0.62,0.32481,1050,1,1,0,FuseBox,Body
+Cutoff,Industrial,Assets/Industrial/Cutoff.glb,0.342,0.589,0.4285,254,2,2,0,Cutoff,Body Lever
+MainValve,Industrial,Assets/Industrial/MainValve.glb,1.724,0.5341,0.57936,1792,7,1,0,MainValve,Body Handwheel
+FlowMeter,Industrial,Assets/Industrial/FlowMeter.glb,1.724,0.824,0.41165,1070,4,1,0,FlowMeter,Body
+PipeTee,Industrial,Assets/Industrial/PipeTee.glb,1.724,0.875,0.41165,1180,3,1,0,PipeTee,Body
+PipeElbow,Industrial,Assets/Industrial/PipeElbow.glb,1.071,1.071,0.41165,1028,3,1,0,PipeElbow,Body
+ThermalLine,Industrial,Assets/Industrial/ThermalLine.glb,1.724,0.418,0.41165,1376,4,1,0,ThermalLine,Body
+CableRun,Industrial,Assets/Industrial/CableRun.glb,3.00882,0.37116,0.232,1408,4,1,0,CableRun,Body
+HoseReel,Industrial,Assets/Industrial/HoseReel.glb,0.799,0.882,0.882,4164,4,1,0,HoseReel,Body
+AirReservoir,Industrial,Assets/Industrial/AirReservoir.glb,1.246,2.42488,1.42435,2558,5,1,0,AirReservoir,Body
+EmergencyStation,Industrial,Assets/Industrial/EmergencyStation.glb,0.415,0.671,0.2055,380,2,1,0,EmergencyStation,Body
+Sprinkler,Industrial,Assets/Industrial/Sprinkler.glb,0.116,0.132,0.116,412,3,1,0,Sprinkler,Body
+Pallet,Industrial,Assets/Industrial/Pallet.glb,1.24,0.153,1.011,528,0,1,0,Pallet,Body
+WaterBottle,Props,Assets/Props/WaterBottle.glb,0.08501,0.264,0.08513,518,3,1,0,WaterBottle,Body
+Medicine,Props,Assets/Props/Medicine.glb,0.05465,0.102,0.05473,518,3,1,0,Medicine,Body
+Thermos,Props,Assets/Props/Thermos.glb,0.11132,0.287,0.11148,518,3,1,0,Thermos,Body
+CleaningFluid,Props,Assets/Props/CleaningFluid.glb,0.12751,0.306,0.1277,518,3,1,0,CleaningFluid,Body
+CoffeeMug,Props,Assets/Props/CoffeeMug.glb,0.13087,0.104,0.084,836,3,1,0,CoffeeMug,Body
+TinCup,Props,Assets/Props/TinCup.glb,0.13087,0.104,0.084,712,2,1,0,TinCup,Body
+Bowl,Props,Assets/Props/Bowl.glb,0.212,0.075,0.212,620,2,1,0,Bowl,Body
+MealTray,Props,Assets/Props/MealTray.glb,0.446,0.029,0.313,176,1,1,0,MealTray,Body
+Parcel,Props,Assets/Props/Parcel.glb,0.396,0.277,0.304,134,0,1,0,Parcel,Body
+MovingBox,Props,Assets/Props/MovingBox.glb,0.607,0.485,0.453,134,0,1,0,MovingBox,Body
+FieldCrate,Props,Assets/Props/FieldCrate.glb,1.03149,0.61,0.684,362,1,1,0,FieldCrate,Body
+SampleCase,Props,Assets/Props/SampleCase.glb,0.56665,0.26,0.341,362,1,1,0,SampleCase,Body
+LeverBinder,Props,Assets/Props/LeverBinder.glb,0.2695,0.063,0.312,178,0,1,0,LeverBinder,Body
+ArchiveRow,Props,Assets/Props/ArchiveRow.glb,0.756,0.33131,0.2375,2560,2,1,0,ArchiveRow,Body
+Monograph,Props,Assets/Props/Monograph.glb,0.21,0.057,0.267,226,1,1,0,Monograph,Body
+DailyPress,Props,Assets/Props/DailyPress.glb,0.334,0.011,0.46,46,0,1,0,DailyPress,Body
+IntakeForms,Props,Assets/Props/IntakeForms.glb,0.25063,0.0154,0.32303,230,0,1,0,IntakeForms,Body
+StaffPortrait,Props,Assets/Props/StaffPortrait.glb,0.439,0.33,0.0295,178,0,1,0,StaffPortrait,Body
+WallClock,Props,Assets/Props/WallClock.glb,0.426,0.426,0.10126,1588,4,1,0,WallClock,Body
+Extinguisher,Props,Assets/Props/Extinguisher.glb,0.315,0.64603,0.183,594,4,1,0,Extinguisher,Body
+Dustbin,Props,Assets/Props/Dustbin.glb,0.376,0.49996,0.376,1276,4,1,0,Dustbin,Body
+ShardScatter,Props,Assets/Props/ShardScatter.glb,0.96436,0.00225,0.6228,378,2,1,0,ShardScatter,Body
+PlasterRubble,Props,Assets/Props/PlasterRubble.glb,1.01121,0.15707,0.84932,1344,2,1,0,PlasterRubble,Body
+WireWreck,Props,Assets/Props/WireWreck.glb,0.5729,0.10785,0.51925,416,2,1,0,WireWreck,Body
+HighVoltage,Props,Assets/Props/HighVoltage.glb,0.672,0.333,0.0418,126,1,1,0,HighVoltage,Body
+Restricted,Props,Assets/Props/Restricted.glb,0.672,0.333,0.0418,126,1,1,0,HighVoltage,Body
+EscapeSign,Props,Assets/Props/EscapeSign.glb,0.672,0.333,0.0418,126,1,1,0,HighVoltage,Body
+SectorOne,Props,Assets/Props/SectorOne.glb,0.672,0.333,0.0418,126,1,1,0,HighVoltage,Body
+SectorTwo,Props,Assets/Props/SectorTwo.glb,0.672,0.333,0.0418,126,1,1,0,HighVoltage,Body
+SectorThree,Props,Assets/Props/SectorThree.glb,0.672,0.333,0.0418,126,1,1,0,HighVoltage,Body
+EyeExam,Props,Assets/Props/EyeExam.glb,0.672,0.333,0.0418,126,1,1,0,HighVoltage,Body
+Wrench,Props,Assets/Props/Wrench.glb,0.09019,0.026,0.32107,548,1,1,0,Wrench,Body
+ClawHammer,Props,Assets/Props/ClawHammer.glb,0.1545,0.066,0.351,260,3,1,0,ClawHammer,Body
+Driver,Props,Assets/Props/Driver.glb,0.042,0.042,0.31,212,2,1,0,Driver,Body
+PryBar,Props,Assets/Props/PryBar.glb,0.038,0.19612,0.76618,168,2,1,0,PryBar,Body
+Scalpel,Props,Assets/Props/Scalpel.glb,0.01827,0.01,0.20354,360,1,1,0,Scalpel,Body
+GreaseSpill,Props,Assets/Props/GreaseSpill.glb,1.36,0.0,1.36,2,0,1,0,GreaseSpill,Body
+PlasterDust,Props,Assets/Props/PlasterDust.glb,1.36,0.0,1.36,2,0,1,0,GreaseSpill,Body
+PipeStain,Props,Assets/Props/PipeStain.glb,1.36,1.36,0.0,2,0,1,0,PipeStain,Body
+Flashlight,Interactive,Assets/Interactive/Flashlight.glb,0.0986,0.0986,0.258,4912,4,2,0,Flashlight,Body Switch
+WalkieTalkie,Interactive,Assets/Interactive/WalkieTalkie.glb,0.0845,0.305,0.06558,810,3,2,0,WalkieTalkie,Body Transmit
+MasterKey,Interactive,Assets/Interactive/MasterKey.glb,0.122,0.008,0.042,648,1,1,0,MasterKey,Body
+LockerKey,Interactive,Assets/Interactive/LockerKey.glb,0.085,0.008,0.042,648,1,1,0,LockerKey,Body
+Clearance09,Interactive,Assets/Interactive/Clearance09.glb,0.086,0.055,0.0024,134,0,1,0,Clearance09,Body
+OrderlyPass,Interactive,Assets/Interactive/OrderlyPass.glb,0.086,0.055,0.0024,134,0,1,0,Clearance09,Body
+BatteryAA,Interactive,Assets/Interactive/BatteryAA.glb,0.0146,0.0505,0.01459,406,3,1,0,BatteryAA,Body
+Dictaphone,Interactive,Assets/Interactive/Dictaphone.glb,0.068,0.134,0.04236,920,3,1,0,Dictaphone,Body
+InterviewVHS,Interactive,Assets/Interactive/InterviewVHS.glb,0.187,0.1045,0.03,610,2,2,0,InterviewVHS,Body DustFlap
+Protocol09,Interactive,Assets/Interactive/Protocol09.glb,0.21,0.297,0.0025,90,0,1,0,Protocol09,Body
+RetinalTest,Interactive,Assets/Interactive/RetinalTest.glb,0.21,0.297,0.0025,90,0,1,0,Protocol09,Body
+IncidentReport,Interactive,Assets/Interactive/IncidentReport.glb,0.21,0.297,0.0025,90,0,1,0,Protocol09,Body
+GroupPrint,Interactive,Assets/Interactive/GroupPrint.glb,0.15,0.103,0.00112,46,0,1,0,GroupPrint,Body
+Handycam,Interactive,Assets/Interactive/Handycam.glb,0.259,0.17486,0.3295,2798,5,2,0,Handycam,Body Viewfinder
+Protagonist,Characters,Assets/Characters/Protagonist.glb,0.77622,1.81709,0.33616,10904,13,1,12,Protagonist,Body
+FirstPersonArms,Characters,Assets/Characters/FirstPersonArms.glb,0.77622,0.77877,0.19839,2476,6,0,12,FirstPersonArms,Body
+Scientist,Characters,Assets/Characters/Scientist.glb,0.74725,1.74927,0.34125,11628,15,1,12,Scientist,Body
+Guard,Characters,Assets/Characters/Guard.glb,0.793,1.85636,0.34342,11466,13,1,12,Guard,Body
+Patient,Characters,Assets/Characters/Patient.glb,0.73048,1.69565,0.31635,9844,13,1,12,Patient,Body
+Observer,Characters,Assets/Characters/Observer.glb,0.81283,1.90277,0.3712,12452,14,1,12,Observer,Body
+Entity,Characters,Assets/Characters/Entity.glb,0.89461,2.11691,0.41646,8316,8,1,12,Entity,Body
+Double,Characters,Assets/Characters/Double.glb,0.77622,1.81709,0.33616,10904,13,1,12,Protagonist,Body
+MannequinStill,Anomalies,Assets/Anomalies/MannequinStill.glb,0.744,1.767,0.32674,5692,1,1,0,MannequinStill,Body
+MannequinAppeal,Anomalies,Assets/Anomalies/MannequinAppeal.glb,0.79136,1.75501,0.75677,5692,1,1,0,MannequinAppeal,Body
+MannequinTilt,Anomalies,Assets/Anomalies/MannequinTilt.glb,0.916,1.6529,0.80159,5692,1,1,0,MannequinTilt,Body
+MissingColleague,Anomalies,Assets/Anomalies/MissingColleague.glb,0.439,0.33,0.0295,178,0,1,0,StaffPortrait,Body
+FalseExit,Anomalies,Assets/Anomalies/FalseExit.glb,0.672,0.333,0.0418,126,1,1,0,HighVoltage,Body
+HeSees,Anomalies,Assets/Anomalies/HeSees.glb,0.672,0.333,0.0418,126,1,1,0,HighVoltage,Body
+SpeakerLies,Anomalies,Assets/Anomalies/SpeakerLies.glb,0.672,0.333,0.0418,126,1,1,0,HighVoltage,Body
+DelayedReflection,Anomalies,Assets/Anomalies/DelayedReflection.glb,1.284,2.139,0.2325,1484,3,1,0,DelayedReflection,Body
+ListeningChair,Anomalies,Assets/Anomalies/ListeningChair.glb,0.59193,2.31617,0.63748,604,2,1,0,ListeningChair,Body
+LongReceiver,Anomalies,Assets/Anomalies/LongReceiver.glb,1.197,0.3859,0.218,386,1,1,0,LongReceiver,Body
+BurnedConsole,Anomalies,Assets/Anomalies/BurnedConsole.glb,1.444,1.12822,0.96828,698,3,1,0,BurnedConsole,Body

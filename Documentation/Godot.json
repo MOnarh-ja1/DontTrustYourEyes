@@ -1,0 +1,1549 @@
+{
+ "fail": [],
+ "files": [
+  "Complex.tscn",
+  "Containment.tscn",
+  "HallOfChairs.tscn",
+  "Infirmary.tscn",
+  "Loop_09m.tscn",
+  "Loop_21m.tscn",
+  "Loop_51m.tscn",
+  "Research.tscn",
+  "WakeReversed.tscn",
+  "Wall_Door.tscn",
+  "Wall_Plain.tscn",
+  "WardAfter.tscn",
+  "WardEmpty.tscn",
+  "Web_Containment.tscn",
+  "Web_Infirmary.tscn",
+  "Web_Research.tscn",
+  "Atmosphere.tres",
+  "Containment.tscn",
+  "Flicker.tscn",
+  "Infirmary.tscn",
+  "Motes.tscn",
+  "Occlusion0.png",
+  "Occlusion1.png",
+  "Occlusion2.png",
+  "Research.tscn",
+  "Web_Containment.tscn",
+  "Web_Infirmary.tscn",
+  "Web_Research.tscn",
+  "Atlas_display.tres",
+  "Atlas_label.tres",
+  "Brushed_brass.tres",
+  "Brushed_cu.tres",
+  "Brushed_dark.tres",
+  "Brushed_iron.tres",
+  "Brushed_s.tres",
+  "Canvas_cloth.tres",
+  "Canvas_f.tres",
+  "Canvas_khaki.tres",
+  "Canvas_linen.tres",
+  "Canvas_scrub.tres",
+  "Canvas_suit.tres",
+  "Canvas_uniform.tres",
+  "Canvas_wine.tres",
+  "Concrete_basalt.tres",
+  "Concrete_c.tres",
+  "Concrete_stone.tres",
+  "Diode_alarm.tres",
+  "Diode_led.tres",
+  "Diode_lit.tres",
+  "Diode_warm.tres",
+  "Dirt_dust.tres",
+  "Enamel_b.tres",
+  "Enamel_grey.tres",
+  "Enamel_mint.tres",
+  "Enamel_olive.tres",
+  "Enamel_r.tres",
+  "Enamel_t.tres",
+  "Enamel_w.tres",
+  "Enamel_y.tres",
+  "Flaking_chip.tres",
+  "Flaking_peel.tres",
+  "Fracture_crack.tres",
+  "Glass_amber.tres",
+  "Glass_g.tres",
+  "Glass_mirror.tres",
+  "Leak_leak.tres",
+  "Oak_oak.tres",
+  "Oak_wood.tres",
+  "Observation.tres",
+  "Oil_oil.tres",
+  "Oxide_rust.tres",
+  "Polymer_black.tres",
+  "Polymer_blue.tres",
+  "Polymer_ivory.tres",
+  "Polymer_k.tres",
+  "Polymer_key.tres",
+  "Polymer_p.tres",
+  "Polymer_pale.tres",
+  "Polymer_peach.tres",
+  "Polymer_red.tres",
+  "Polymer_tan.tres",
+  "Pulp_card.tres",
+  "Pulp_paper.tres",
+  "Pulp_tape.tres",
+  "Rubber_h.tres",
+  "Rubber_leather.tres",
+  "Rubber_tire.tres",
+  "Seepage_wet.tres",
+  "Tile_slate.tres",
+  "Tile_tile.tres",
+  "BehindWall.wav",
+  "Breathing.wav",
+  "Door_Creak_1.wav",
+  "Door_Creak_2.wav",
+  "Door_Creak_3.wav",
+  "Drop_1.wav",
+  "Drop_2.wav",
+  "Drop_3.wav",
+  "Impact_1.wav",
+  "Impact_2.wav",
+  "Impact_3.wav",
+  "Loop_Diesel.wav",
+  "Loop_Electrical.wav",
+  "Loop_Evacuation.wav",
+  "Loop_Sublevel.wav",
+  "Loop_Vents.wav",
+  "Pulse.wav",
+  "RadioSquelch.wav",
+  "Step_Cast_1.wav",
+  "Step_Cast_2.wav",
+  "Step_Cast_3.wav",
+  "Step_Cast_4.wav",
+  "Step_Gravel_1.wav",
+  "Step_Gravel_2.wav",
+  "Step_Gravel_3.wav",
+  "Step_Gravel_4.wav",
+  "Step_Steel_1.wav",
+  "Step_Steel_2.wav",
+  "Step_Steel_3.wav",
+  "Step_Steel_4.wav",
+  "Step_Tile_1.wav",
+  "Step_Tile_2.wav",
+  "Step_Tile_3.wav",
+  "Step_Tile_4.wav",
+  "Whisper_NoWords.wav",
+  "FirstPersonArms.tres",
+  "Protagonist.tres",
+  "Atlas_BC.png",
+  "Atlas_E.png",
+  "Atlas_N.png",
+  "Atlas_ORM.png",
+  "Brushed_BC.png",
+  "Brushed_N.png",
+  "Brushed_ORM.png",
+  "Canvas_BC.png",
+  "Canvas_N.png",
+  "Canvas_ORM.png",
+  "Concrete_BC.png",
+  "Concrete_N.png",
+  "Concrete_ORM.png",
+  "Diode_BC.png",
+  "Diode_E.png",
+  "Diode_N.png",
+  "Diode_ORM.png",
+  "Dirt_BC.png",
+  "Dirt_N.png",
+  "Dirt_ORM.png",
+  "Enamel_BC.png",
+  "Enamel_N.png",
+  "Enamel_ORM.png",
+  "Flaking_BC.png",
+  "Flaking_N.png",
+  "Flaking_ORM.png",
+  "Fracture_BC.png",
+  "Fracture_N.png",
+  "Fracture_ORM.png",
+  "Glass_BC.png",
+  "Glass_N.png",
+  "Glass_ORM.png",
+  "Leak_BC.png",
+  "Leak_N.png",
+  "Leak_ORM.png",
+  "Oak_BC.png",
+  "Oak_N.png",
+  "Oak_ORM.png",
+  "Oil_BC.png",
+  "Oil_N.png",
+  "Oil_ORM.png",
+  "Oxide_BC.png",
+  "Oxide_N.png",
+  "Oxide_ORM.png",
+  "Polymer_BC.png",
+  "Polymer_N.png",
+  "Polymer_ORM.png",
+  "Pulp_BC.png",
+  "Pulp_N.png",
+  "Pulp_ORM.png",
+  "Rubber_BC.png",
+  "Rubber_N.png",
+  "Rubber_ORM.png",
+  "Seepage_BC.png",
+  "Seepage_N.png",
+  "Seepage_ORM.png",
+  "Tile_BC.png",
+  "Tile_N.png",
+  "Tile_ORM.png"
+ ],
+ "lod": 168,
+ "materials": {
+  "Atlas_display": "res://Assets/Materials/Atlas_display.tres",
+  "Atlas_label": "res://Assets/Materials/Atlas_label.tres",
+  "Brushed_brass": "res://Assets/Materials/Brushed_brass.tres",
+  "Brushed_cu": "res://Assets/Materials/Brushed_cu.tres",
+  "Brushed_dark": "res://Assets/Materials/Brushed_dark.tres",
+  "Brushed_iron": "res://Assets/Materials/Brushed_iron.tres",
+  "Brushed_s": "res://Assets/Materials/Brushed_s.tres",
+  "Canvas_cloth": "res://Assets/Materials/Canvas_cloth.tres",
+  "Canvas_f": "res://Assets/Materials/Canvas_f.tres",
+  "Canvas_khaki": "res://Assets/Materials/Canvas_khaki.tres",
+  "Canvas_linen": "res://Assets/Materials/Canvas_linen.tres",
+  "Canvas_scrub": "res://Assets/Materials/Canvas_scrub.tres",
+  "Canvas_suit": "res://Assets/Materials/Canvas_suit.tres",
+  "Canvas_uniform": "res://Assets/Materials/Canvas_uniform.tres",
+  "Canvas_wine": "res://Assets/Materials/Canvas_wine.tres",
+  "Concrete_basalt": "res://Assets/Materials/Concrete_basalt.tres",
+  "Concrete_c": "res://Assets/Materials/Concrete_c.tres",
+  "Concrete_stone": "res://Assets/Materials/Concrete_stone.tres",
+  "Diode_alarm": "res://Assets/Materials/Diode_alarm.tres",
+  "Diode_led": "res://Assets/Materials/Diode_led.tres",
+  "Diode_lit": "res://Assets/Materials/Diode_lit.tres",
+  "Diode_warm": "res://Assets/Materials/Diode_warm.tres",
+  "Dirt_dust": "res://Assets/Materials/Dirt_dust.tres",
+  "Enamel_b": "res://Assets/Materials/Enamel_b.tres",
+  "Enamel_grey": "res://Assets/Materials/Enamel_grey.tres",
+  "Enamel_mint": "res://Assets/Materials/Enamel_mint.tres",
+  "Enamel_olive": "res://Assets/Materials/Enamel_olive.tres",
+  "Enamel_r": "res://Assets/Materials/Enamel_r.tres",
+  "Enamel_t": "res://Assets/Materials/Enamel_t.tres",
+  "Enamel_w": "res://Assets/Materials/Enamel_w.tres",
+  "Enamel_y": "res://Assets/Materials/Enamel_y.tres",
+  "Flaking_chip": "res://Assets/Materials/Flaking_chip.tres",
+  "Flaking_peel": "res://Assets/Materials/Flaking_peel.tres",
+  "Fracture_crack": "res://Assets/Materials/Fracture_crack.tres",
+  "Glass_amber": "res://Assets/Materials/Glass_amber.tres",
+  "Glass_g": "res://Assets/Materials/Glass_g.tres",
+  "Glass_mirror": "res://Assets/Materials/Glass_mirror.tres",
+  "Leak_leak": "res://Assets/Materials/Leak_leak.tres",
+  "Oak_oak": "res://Assets/Materials/Oak_oak.tres",
+  "Oak_wood": "res://Assets/Materials/Oak_wood.tres",
+  "Oil_oil": "res://Assets/Materials/Oil_oil.tres",
+  "Oxide_rust": "res://Assets/Materials/Oxide_rust.tres",
+  "Polymer_black": "res://Assets/Materials/Polymer_black.tres",
+  "Polymer_blue": "res://Assets/Materials/Polymer_blue.tres",
+  "Polymer_ivory": "res://Assets/Materials/Polymer_ivory.tres",
+  "Polymer_k": "res://Assets/Materials/Polymer_k.tres",
+  "Polymer_key": "res://Assets/Materials/Polymer_key.tres",
+  "Polymer_p": "res://Assets/Materials/Polymer_p.tres",
+  "Polymer_pale": "res://Assets/Materials/Polymer_pale.tres",
+  "Polymer_peach": "res://Assets/Materials/Polymer_peach.tres",
+  "Polymer_red": "res://Assets/Materials/Polymer_red.tres",
+  "Polymer_tan": "res://Assets/Materials/Polymer_tan.tres",
+  "Pulp_card": "res://Assets/Materials/Pulp_card.tres",
+  "Pulp_paper": "res://Assets/Materials/Pulp_paper.tres",
+  "Pulp_tape": "res://Assets/Materials/Pulp_tape.tres",
+  "Rubber_h": "res://Assets/Materials/Rubber_h.tres",
+  "Rubber_leather": "res://Assets/Materials/Rubber_leather.tres",
+  "Rubber_tire": "res://Assets/Materials/Rubber_tire.tres",
+  "Seepage_wet": "res://Assets/Materials/Seepage_wet.tres",
+  "Tile_slate": "res://Assets/Materials/Tile_slate.tres",
+  "Tile_tile": "res://Assets/Materials/Tile_tile.tres"
+ },
+ "models": {
+  "AccessPortal": [
+   660,
+   1,
+   3,
+   []
+  ],
+  "AirCompressor": [
+   2834,
+   5,
+   1,
+   []
+  ],
+  "AirReservoir": [
+   2558,
+   5,
+   1,
+   []
+  ],
+  "AlarmBeacon": [
+   752,
+   3,
+   1,
+   []
+  ],
+  "Amplifier": [
+   1002,
+   5,
+   1,
+   []
+  ],
+  "ArchiveRow": [
+   2560,
+   2,
+   1,
+   []
+  ],
+  "ArchiveShelf": [
+   864,
+   2,
+   1,
+   []
+  ],
+  "BadgeScanner": [
+   178,
+   0,
+   1,
+   []
+  ],
+  "BatteryAA": [
+   406,
+   3,
+   1,
+   []
+  ],
+  "Beaker": [
+   904,
+   3,
+   1,
+   []
+  ],
+  "Bedside": [
+   580,
+   2,
+   3,
+   []
+  ],
+  "BloodRack": [
+   3104,
+   5,
+   1,
+   []
+  ],
+  "Bookcase": [
+   880,
+   0,
+   1,
+   []
+  ],
+  "Bowl": [
+   620,
+   2,
+   1,
+   []
+  ],
+  "BunkBed": [
+   1516,
+   3,
+   1,
+   []
+  ],
+  "BurnedConsole": [
+   698,
+   3,
+   1,
+   []
+  ],
+  "CCTV": [
+   980,
+   7,
+   2,
+   []
+  ],
+  "CableRun": [
+   1408,
+   4,
+   1,
+   []
+  ],
+  "CanteenChair": [
+   284,
+   2,
+   1,
+   []
+  ],
+  "CastPanel": [
+   684,
+   1,
+   1,
+   []
+  ],
+  "Catwalk": [
+   2368,
+   3,
+   1,
+   []
+  ],
+  "CeilingCoffer": [
+   440,
+   0,
+   1,
+   []
+  ],
+  "Centrifuge": [
+   1726,
+   6,
+   2,
+   []
+  ],
+  "ChangingBank": [
+   2142,
+   10,
+   4,
+   []
+  ],
+  "ClawHammer": [
+   260,
+   3,
+   1,
+   []
+  ],
+  "CleaningFluid": [
+   518,
+   3,
+   1,
+   []
+  ],
+  "Clearance09": [
+   134,
+   0,
+   1,
+   []
+  ],
+  "ClerkDesk": [
+   1200,
+   4,
+   4,
+   []
+  ],
+  "CodeLock": [
+   134,
+   0,
+   1,
+   []
+  ],
+  "CoffeeMug": [
+   836,
+   3,
+   1,
+   []
+  ],
+  "ControlDesk": [
+   3602,
+   6,
+   1,
+   []
+  ],
+  "CryoCan": [
+   706,
+   4,
+   1,
+   []
+  ],
+  "Cutoff": [
+   254,
+   2,
+   2,
+   []
+  ],
+  "DailyPress": [
+   46,
+   0,
+   1,
+   []
+  ],
+  "DelayedReflection": [
+   1484,
+   3,
+   1,
+   []
+  ],
+  "DeskPhone": [
+   1396,
+   2,
+   2,
+   []
+  ],
+  "DesktopTower": [
+   1128,
+   4,
+   1,
+   []
+  ],
+  "Dictaphone": [
+   920,
+   3,
+   1,
+   []
+  ],
+  "DieselSet": [
+   4394,
+   7,
+   1,
+   []
+  ],
+  "DomeCamera": [
+   1072,
+   4,
+   1,
+   []
+  ],
+  "DormArmchair": [
+   692,
+   2,
+   1,
+   []
+  ],
+  "DossierCase": [
+   1472,
+   7,
+   3,
+   []
+  ],
+  "Double": [
+   10904,
+   13,
+   1,
+   [
+    "Crouch",
+    "Door",
+    "Flashlight",
+    "Idle",
+    "Pickup",
+    "Radio",
+    "Run",
+    "TurnLeft",
+    "TurnRight",
+    "Uncanny",
+    "Walk",
+    "Watch"
+   ]
+  ],
+  "DrainDeck": [
+   1672,
+   0,
+   1,
+   []
+  ],
+  "Driver": [
+   212,
+   2,
+   1,
+   []
+  ],
+  "DrugSafe": [
+   1472,
+   7,
+   3,
+   []
+  ],
+  "DuctCorner": [
+   352,
+   0,
+   1,
+   []
+  ],
+  "Dustbin": [
+   1276,
+   4,
+   1,
+   []
+  ],
+  "EEGFrame": [
+   1896,
+   3,
+   1,
+   []
+  ],
+  "EmergencyStation": [
+   380,
+   2,
+   1,
+   []
+  ],
+  "Entity": [
+   8316,
+   8,
+   1,
+   [
+    "Crouch",
+    "Door",
+    "Flashlight",
+    "Idle",
+    "Pickup",
+    "Radio",
+    "Run",
+    "TurnLeft",
+    "TurnRight",
+    "Uncanny",
+    "Walk",
+    "Watch"
+   ]
+  ],
+  "Erlenmeyer": [
+   1088,
+   3,
+   1,
+   []
+  ],
+  "EscapeSign": [
+   126,
+   1,
+   1,
+   []
+  ],
+  "Extinguisher": [
+   594,
+   4,
+   1,
+   []
+  ],
+  "ExtractionFan": [
+   4228,
+   7,
+   2,
+   []
+  ],
+  "EyeExam": [
+   126,
+   1,
+   1,
+   []
+  ],
+  "FalseExit": [
+   126,
+   1,
+   1,
+   []
+  ],
+  "FieldCrate": [
+   362,
+   1,
+   1,
+   []
+  ],
+  "FileTower": [
+   1028,
+   5,
+   5,
+   []
+  ],
+  "FireDoor": [
+   744,
+   2,
+   1,
+   []
+  ],
+  "FirstPersonArms": [
+   2476,
+   6,
+   0,
+   [
+    "Crouch",
+    "Door",
+    "Flashlight",
+    "Idle",
+    "Pickup",
+    "Radio",
+    "Run",
+    "TurnLeft",
+    "TurnRight",
+    "Uncanny",
+    "Walk",
+    "Watch"
+   ]
+  ],
+  "Flashlight": [
+   4912,
+   4,
+   2,
+   []
+  ],
+  "FlatlineCRT": [
+   2162,
+   6,
+   1,
+   []
+  ],
+  "FloodPanel": [
+   684,
+   1,
+   1,
+   []
+  ],
+  "FlorenceFlask": [
+   1088,
+   3,
+   1,
+   []
+  ],
+  "FlowMeter": [
+   1070,
+   4,
+   1,
+   []
+  ],
+  "FoldingScreen": [
+   2916,
+   1,
+   1,
+   []
+  ],
+  "FuseBox": [
+   1050,
+   1,
+   1,
+   []
+  ],
+  "GraduatedTube": [
+   904,
+   3,
+   1,
+   []
+  ],
+  "GreaseSpill": [
+   2,
+   0,
+   1,
+   []
+  ],
+  "GroupPrint": [
+   46,
+   0,
+   1,
+   []
+  ],
+  "Guard": [
+   11466,
+   13,
+   1,
+   [
+    "Crouch",
+    "Door",
+    "Flashlight",
+    "Idle",
+    "Pickup",
+    "Radio",
+    "Run",
+    "TurnLeft",
+    "TurnRight",
+    "Uncanny",
+    "Walk",
+    "Watch"
+   ]
+  ],
+  "GuardRail": [
+   480,
+   3,
+   1,
+   []
+  ],
+  "HallBench": [
+   616,
+   1,
+   1,
+   []
+  ],
+  "Handbasin": [
+   932,
+   4,
+   1,
+   []
+  ],
+  "Handycam": [
+   2798,
+   5,
+   2,
+   []
+  ],
+  "HeSees": [
+   126,
+   1,
+   1,
+   []
+  ],
+  "HighVoltage": [
+   126,
+   1,
+   1,
+   []
+  ],
+  "HoseReel": [
+   4164,
+   4,
+   1,
+   []
+  ],
+  "Hotline": [
+   1396,
+   2,
+   2,
+   []
+  ],
+  "IVStand": [
+   838,
+   4,
+   1,
+   []
+  ],
+  "ImmersionPod": [
+   3510,
+   6,
+   1,
+   []
+  ],
+  "IncidentReport": [
+   90,
+   0,
+   1,
+   []
+  ],
+  "IndexChest": [
+   2172,
+   15,
+   16,
+   []
+  ],
+  "InductionSeat": [
+   2444,
+   5,
+   1,
+   []
+  ],
+  "InfirmaryPanel": [
+   684,
+   1,
+   1,
+   []
+  ],
+  "InspectionPartition": [
+   308,
+   0,
+   1,
+   []
+  ],
+  "InstrumentCart": [
+   1336,
+   2,
+   1,
+   []
+  ],
+  "IntakeForms": [
+   230,
+   0,
+   1,
+   []
+  ],
+  "InterviewVHS": [
+   610,
+   2,
+   2,
+   []
+  ],
+  "Keyboard": [
+   4812,
+   2,
+   1,
+   []
+  ],
+  "LabDoor": [
+   828,
+   3,
+   1,
+   []
+  ],
+  "LeverBinder": [
+   178,
+   0,
+   1,
+   []
+  ],
+  "LiftCar": [
+   514,
+   1,
+   4,
+   []
+  ],
+  "LiftGuide": [
+   964,
+   2,
+   1,
+   []
+  ],
+  "ListeningChair": [
+   604,
+   2,
+   1,
+   []
+  ],
+  "LoadBeam": [
+   264,
+   1,
+   1,
+   []
+  ],
+  "LockerKey": [
+   648,
+   1,
+   1,
+   []
+  ],
+  "LongReceiver": [
+   386,
+   1,
+   1,
+   []
+  ],
+  "MainValve": [
+   1792,
+   7,
+   1,
+   []
+  ],
+  "MannequinAppeal": [
+   5692,
+   1,
+   1,
+   []
+  ],
+  "MannequinStill": [
+   5692,
+   1,
+   1,
+   []
+  ],
+  "MannequinTilt": [
+   5692,
+   1,
+   1,
+   []
+  ],
+  "MasterKey": [
+   648,
+   1,
+   1,
+   []
+  ],
+  "MealTray": [
+   176,
+   1,
+   1,
+   []
+  ],
+  "Medicine": [
+   518,
+   3,
+   1,
+   []
+  ],
+  "MessTable": [
+   440,
+   0,
+   1,
+   []
+  ],
+  "Microphone": [
+   560,
+   4,
+   1,
+   []
+  ],
+  "Microscope": [
+   1956,
+   7,
+   1,
+   []
+  ],
+  "MissingColleague": [
+   178,
+   0,
+   1,
+   []
+  ],
+  "Monograph": [
+   226,
+   1,
+   1,
+   []
+  ],
+  "MovingBox": [
+   134,
+   0,
+   1,
+   []
+  ],
+  "Observer": [
+   12452,
+   14,
+   1,
+   [
+    "Crouch",
+    "Door",
+    "Flashlight",
+    "Idle",
+    "Pickup",
+    "Radio",
+    "Run",
+    "TurnLeft",
+    "TurnRight",
+    "Uncanny",
+    "Walk",
+    "Watch"
+   ]
+  ],
+  "OneWayGlass": [
+   220,
+   0,
+   1,
+   []
+  ],
+  "OperatingTable": [
+   1504,
+   3,
+   1,
+   []
+  ],
+  "OrderlyPass": [
+   134,
+   0,
+   1,
+   []
+  ],
+  "Oscilloscope": [
+   1002,
+   5,
+   1,
+   []
+  ],
+  "OxygenTank": [
+   1272,
+   6,
+   1,
+   []
+  ],
+  "PagingHorn": [
+   1120,
+   4,
+   1,
+   []
+  ],
+  "Pallet": [
+   528,
+   0,
+   1,
+   []
+  ],
+  "PalletRack": [
+   776,
+   1,
+   1,
+   []
+  ],
+  "Parcel": [
+   134,
+   0,
+   1,
+   []
+  ],
+  "Patient": [
+   9844,
+   13,
+   1,
+   [
+    "Crouch",
+    "Door",
+    "Flashlight",
+    "Idle",
+    "Pickup",
+    "Radio",
+    "Run",
+    "TurnLeft",
+    "TurnRight",
+    "Uncanny",
+    "Walk",
+    "Watch"
+   ]
+  ],
+  "PipeElbow": [
+   1028,
+   3,
+   1,
+   []
+  ],
+  "PipeStain": [
+   2,
+   0,
+   1,
+   []
+  ],
+  "PipeTee": [
+   1180,
+   3,
+   1,
+   []
+  ],
+  "PlasterDust": [
+   2,
+   0,
+   1,
+   []
+  ],
+  "PlasterRubble": [
+   1344,
+   2,
+   1,
+   []
+  ],
+  "PressureDoor": [
+   2420,
+   6,
+   1,
+   []
+  ],
+  "Projector": [
+   1592,
+   5,
+   1,
+   []
+  ],
+  "Protagonist": [
+   10904,
+   13,
+   1,
+   [
+    "Crouch",
+    "Door",
+    "Flashlight",
+    "Idle",
+    "Pickup",
+    "Radio",
+    "Run",
+    "TurnLeft",
+    "TurnRight",
+    "Uncanny",
+    "Walk",
+    "Watch"
+   ]
+  ],
+  "Protocol09": [
+   90,
+   0,
+   1,
+   []
+  ],
+  "PryBar": [
+   168,
+   2,
+   1,
+   []
+  ],
+  "RailSeats": [
+   1108,
+   2,
+   1,
+   []
+  ],
+  "ReagentBottle": [
+   614,
+   3,
+   1,
+   []
+  ],
+  "RecordsDesk": [
+   1200,
+   4,
+   4,
+   []
+  ],
+  "RelayCabinet": [
+   9474,
+   9,
+   1,
+   []
+  ],
+  "RestraintBed": [
+   1604,
+   4,
+   1,
+   []
+  ],
+  "Restricted": [
+   126,
+   1,
+   1,
+   []
+  ],
+  "RetinalTest": [
+   90,
+   0,
+   1,
+   []
+  ],
+  "ReturnGrate": [
+   652,
+   1,
+   1,
+   []
+  ],
+  "ReturnStair": [
+   1456,
+   3,
+   10,
+   []
+  ],
+  "RoundHatch": [
+   2028,
+   7,
+   3,
+   []
+  ],
+  "SampleCase": [
+   362,
+   1,
+   1,
+   []
+  ],
+  "Scalpel": [
+   360,
+   1,
+   1,
+   []
+  ],
+  "Scientist": [
+   11628,
+   15,
+   1,
+   [
+    "Crouch",
+    "Door",
+    "Flashlight",
+    "Idle",
+    "Pickup",
+    "Radio",
+    "Run",
+    "TurnLeft",
+    "TurnRight",
+    "Uncanny",
+    "Walk",
+    "Watch"
+   ]
+  ],
+  "SectorOne": [
+   126,
+   1,
+   1,
+   []
+  ],
+  "SectorThree": [
+   126,
+   1,
+   1,
+   []
+  ],
+  "SectorTwo": [
+   126,
+   1,
+   1,
+   []
+  ],
+  "ServerRack": [
+   10890,
+   6,
+   1,
+   []
+  ],
+  "ServiceLadder": [
+   504,
+   2,
+   1,
+   []
+  ],
+  "ServicePier": [
+   396,
+   0,
+   1,
+   []
+  ],
+  "ShardScatter": [
+   378,
+   2,
+   1,
+   []
+  ],
+  "Shortwave": [
+   1388,
+   6,
+   1,
+   []
+  ],
+  "ShowerTree": [
+   548,
+   4,
+   1,
+   []
+  ],
+  "SideTable": [
+   440,
+   0,
+   1,
+   []
+  ],
+  "SodiumCage": [
+   1036,
+   2,
+   1,
+   []
+  ],
+  "SpalledPanel": [
+   972,
+   2,
+   1,
+   []
+  ],
+  "SpeakerLies": [
+   126,
+   1,
+   1,
+   []
+  ],
+  "SpecimenJar": [
+   930,
+   4,
+   1,
+   []
+  ],
+  "Sprinkler": [
+   412,
+   3,
+   1,
+   []
+  ],
+  "StaffLocker": [
+   802,
+   4,
+   2,
+   []
+  ],
+  "StaffPortrait": [
+   178,
+   0,
+   1,
+   []
+  ],
+  "StandbyUnit": [
+   4518,
+   8,
+   1,
+   []
+  ],
+  "SteamHeader": [
+   1188,
+   5,
+   1,
+   []
+  ],
+  "StripLight": [
+   676,
+   2,
+   1,
+   []
+  ],
+  "SumpPump": [
+   2572,
+   5,
+   1,
+   []
+  ],
+  "SurgicalLamp": [
+   4464,
+   8,
+   2,
+   []
+  ],
+  "SurveillanceCRT": [
+   2162,
+   5,
+   1,
+   []
+  ],
+  "Switchboard": [
+   2370,
+   1,
+   1,
+   []
+  ],
+  "SwivelChair": [
+   1620,
+   4,
+   1,
+   []
+  ],
+  "Syringe": [
+   952,
+   5,
+   1,
+   []
+  ],
+  "TapeArray": [
+   6250,
+   3,
+   1,
+   []
+  ],
+  "TaskStool": [
+   1580,
+   5,
+   1,
+   []
+  ],
+  "TerminalCRT": [
+   2162,
+   6,
+   1,
+   []
+  ],
+  "TerrazzoSlab": [
+   44,
+   0,
+   1,
+   []
+  ],
+  "ThermalLine": [
+   1376,
+   4,
+   1,
+   []
+  ],
+  "Thermos": [
+   518,
+   3,
+   1,
+   []
+  ],
+  "TinCup": [
+   712,
+   2,
+   1,
+   []
+  ],
+  "ToolChest": [
+   948,
+   7,
+   7,
+   []
+  ],
+  "Trackball": [
+   448,
+   1,
+   1,
+   []
+  ],
+  "Transformer": [
+   2766,
+   3,
+   1,
+   []
+  ],
+  "Trolley": [
+   1532,
+   4,
+   1,
+   []
+  ],
+  "Videodeck": [
+   848,
+   5,
+   2,
+   []
+  ],
+  "VisitorsChair": [
+   284,
+   2,
+   1,
+   []
+  ],
+  "VitalSigns": [
+   610,
+   6,
+   1,
+   []
+  ],
+  "WC": [
+   1200,
+   4,
+   1,
+   []
+  ],
+  "WaitingCouch": [
+   1108,
+   2,
+   1,
+   []
+  ],
+  "WalkieTalkie": [
+   810,
+   3,
+   2,
+   []
+  ],
+  "WallClock": [
+   1588,
+   4,
+   1,
+   []
+  ],
+  "WallIntercom": [
+   988,
+   4,
+   1,
+   []
+  ],
+  "WardBed": [
+   1340,
+   4,
+   1,
+   []
+  ],
+  "WardFloor": [
+   44,
+   0,
+   1,
+   []
+  ],
+  "WaterBottle": [
+   518,
+   3,
+   1,
+   []
+  ],
+  "WetBench": [
+   2112,
+   8,
+   7,
+   []
+  ],
+  "WireWreck": [
+   416,
+   2,
+   1,
+   []
+  ],
+  "Wrench": [
+   548,
+   1,
+   1,
+   []
+  ],
+  "XRayBoard": [
+   1064,
+   1,
+   1,
+   []
+  ]
+ }
+}

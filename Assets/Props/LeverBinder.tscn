@@ -1,0 +1,9 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Props/LeverBinder.glb" id="1"]
+[sub_resource type="BoxShape3D" id="box0"]
+size = Vector3(0.2695, 0.063, 0.312)
+[node name="LeverBinder" instance=ExtResource("1")]
+[node name="Solid0" type="StaticBody3D" parent="Body"]
+[node name="Box" type="CollisionShape3D" parent="Body/Solid0"]
+position = Vector3(-0.00025, 0.0315, 0.0)
+shape = SubResource("box0")

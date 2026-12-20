@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Textures/Enamel_BC.png" id="1_oxbot"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Enamel_ORM.png" id="2_b6ymi"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Enamel_N.png" id="3_r58f2"]
+
+[resource]
+resource_name = "Enamel_mint"
+albedo_color = Color(0.5139036, 0.676426, 0.641059, 1)
+albedo_texture = ExtResource("1_oxbot")
+metallic = 0.94
+metallic_texture = ExtResource("2_b6ymi")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_b6ymi")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_r58f2")
+ao_enabled = true
+ao_texture = ExtResource("2_b6ymi")
+metadata/_gltf_primary_texture_coord = 0

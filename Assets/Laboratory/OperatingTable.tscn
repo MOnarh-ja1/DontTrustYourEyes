@@ -1,0 +1,9 @@
+[gd_scene format=3]
+[ext_resource type="PackedScene" path="res://Assets/Laboratory/OperatingTable.glb" id="1"]
+[sub_resource type="BoxShape3D" id="box0"]
+size = Vector3(1.295, 1.02762, 2.07835)
+[node name="OperatingTable" instance=ExtResource("1")]
+[node name="Solid0" type="StaticBody3D" parent="Body"]
+[node name="Box" type="CollisionShape3D" parent="Body/Solid0"]
+position = Vector3(0.0, 0.51381, 0.030195)
+shape = SubResource("box0")

@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" format=3]
+[ext_resource type="Texture2D" path="res://Lighting/Reflection.jpg" id="1"]
+[ext_resource type="Texture2D" path="res://Assets/Textures/Glass_BC.png" id="2"]
+[sub_resource type="Shader" id="shader"]
+code = "shader_type spatial;
+render_mode cull_back, unshaded;
+uniform sampler2D capture : source_color;
+uniform sampler2D surface : source_color;
+varying vec2 pane;
+varying float side;
+void vertex(){
+ pane = VERTEX.xy / vec2(2.90,1.54);
+ side = NORMAL.z;
+}
+void fragment(){
+ vec2 uv = clamp(vec2(0.5+pane.x,0.5-pane.y),vec2(0.001),vec2(0.999));
+ vec3 dust = texture(surface, UV).rgb;
+ vec3 reflection = texture(capture,uv).rgb;
+ bool reflective = side < 0.0;
+ ALBEDO = reflective ? reflection*dust*0.68+vec3(0.035,0.062,0.072) : dust*vec3(0.063,0.168,0.182);
+ ALPHA = reflective ? 0.986 : 0.15;
+}"
+[resource]
+shader = SubResource("shader")
+shader_parameter/capture = ExtResource("1")
+shader_parameter/surface = ExtResource("2")
