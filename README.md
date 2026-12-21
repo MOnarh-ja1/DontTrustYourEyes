@@ -4,8 +4,8 @@
 
 ## Как играть без Godot
 
-- **Браузер** — [скачайте index.html](https://github.com/MOnarh-ja1/DontTrustYourEyes/raw/refs/heads/main/index.html) и откройте двойным щелчком в актуальной версии Chrome или Edge на ПК. Если вы уже распаковали свежий архив исходников, этот файл находится рядом с `project.godot`. Всё необходимое встроено в HTML. Нужен WebGL 2 с аппаратным ускорением.
-- **Windows x64** — в [разделе Releases](https://github.com/MOnarh-ja1/DontTrustYourEyes/releases) скачайте `DontTrustYourEyes-Windows.zip`, распакуйте архив и откройте `DontTrustYourEyes.exe`. Установка не нужна. Исполняемый файл без цифровой подписи.
+- **Браузер** — [скачайте ZIP с игрой](https://github.com/MOnarh-ja1/DontTrustYourEyes/archive/refs/tags/v0.1.0-web.zip), распакуйте и откройте `index.html` двойным щелчком в актуальной версии Chrome или Edge на ПК. Если вы уже распаковали свежий архив исходников, этот файл находится рядом с `project.godot`. Всё необходимое встроено в HTML. Нужен WebGL 2 с аппаратным ускорением.
+- **Windows x64** — [скачайте DontTrustYourEyes-Windows.zip](https://github.com/MOnarh-ja1/DontTrustYourEyes/raw/refs/heads/main/DontTrustYourEyes-Windows.zip), распакуйте архив и откройте `DontTrustYourEyes.exe`. Установка не нужна. В этой сборке использованы уменьшенные копии текстур. Исполняемый файл без цифровой подписи.
 
 Нажмите **«Начать сеанс»**. В палате 01 развернитесь, пройдите прямо через коридор в комнату 07 и нажмите **E** у жёлтой метки. Карта **M** показывает следующую цель. Лестница соединяет три этажа у правого края карты. Лифт не работает.
 
@@ -39,6 +39,8 @@ mkdir -p out
 godot --headless --export-release "Windows Desktop" out/DontTrustYourEyes.exe
 python3 Tools/build_web.py ../dtye-web-stage
 ```
+
+Сборка Windows из основного проекта использует полноразмерные текстуры. Для компактной версии из репозитория после сборки Web выполните `godot --headless --path ../dtye-web-stage --export-release "Windows Desktop" "$PWD/out/DontTrustYourEyes-Compact.exe"`. В архив Windows входят EXE, краткая инструкция и `Game/NOTICES.txt`.
 
 Сборка Web создаёт отдельную папку импорта для уменьшенных копий текстур. Выберите пустой каталог вне проекта при первом запуске. Результат — автономный `index.html` в корне. Промежуточный многофайловый экспорт остаётся в `out/Web`. Список ресурсов для обоих вариантов хранится в `export_presets.cfg`. При добавлении новых зависимостей через GDScript включайте их в оба профиля экспорта. Лицензии движка и шрифтов находятся в `Game/NOTICES.txt`.
 
