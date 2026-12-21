@@ -119,7 +119,7 @@ func button_main(t:String):
     line(x+4,500,x+12,492,DARK,2)
 
 func bottom_controls():
-    txt("ДЕМО    /    01",96,651,14,FAINT,mono_big)
+    txt("ДЕМО    /    02",96,651,14,FAINT,mono_big)
     txt("ЗВУК   " + ("ВЫКЛ" if s.muted else "ВКЛ") + "   [N]",1199,651,14,RED if MUTE.has_point(cursor) else WHITE,MONO,2)
 
 func menu():
@@ -158,7 +158,7 @@ func help_page():
     button_main("Назад" if s.mode==GUIDE else "Продолжить")
     if s.mode==PAUSE:
         txt("В главное меню",97,566,19,RED if HELP.has_point(cursor) else WHITE,BOLD)
-    txt("Без захвата мыши зажмите левую кнопку и тяните. Стрелки ← → поворачивают камеру.",97,607,15,FAINT)
+    txt("Без захвата мыши зажмите левую кнопку и тяните. В шкафу зажмите пробел, чтобы не дышать.",97,607,15,FAINT)
     bottom_controls()
 
 func marker(pos:Vector2):
@@ -169,6 +169,7 @@ func marker(pos:Vector2):
     draw_circle(pos,2.4,c)
 
 func objective() -> String:
+    if s.night.active():return s.night.objective()
     return ["Заберите кассету в охране","Включите пульт наблюдения","Осмотрите кресло","Подойдите к аварийному выходу"][s.stage]
 
 func hud():
@@ -180,7 +181,7 @@ func hud():
     txt("Б0%d" % (floor_id+1),47,53,16,WHITE)
     txt(("%02d   "%room if room>0 else "")+place,101,53,17,WHITE,BOLD)
     draw_rect(Rect2(980,26,267,42),Color(DARK,.66))
-    txt("ЦЕЛЬ   %02d    /    M   КАРТА" % TARGET[s.stage],1114,53,14,WHITE,MONO,1)
+    txt("ЦЕЛЬ   %02d    /    M   КАРТА" % s.target(),1114,53,14,WHITE,MONO,1)
     if s.help_time>0:
         draw_rect(Rect2(205,641,870,47),Color(DARK,.84))
         txt("WASD   идти     Shift   бег     E   действие     F   фонарик     M   карта     Esc   пауза",640,670,15,WHITE,MONO,1)
@@ -192,7 +193,8 @@ func hud():
         txt(hint,640,108,20,WHITE,BOLD,1)
     if s.near_goal():
         draw_rect(Rect2(418,560,444,47),Color(DARK,.9))
-        txt("[ E ]   "+["Взять кассету","Включить пульт","Осмотреть кресло","Открыть дверь"][s.stage],640,590,19,WHITE,BOLD,1)
+        var verb=s.night.verb() if s.night.active() else ["Взять кассету","Включить пульт","Осмотреть кресло","Открыть дверь"][s.stage]
+        txt("[ E ]   "+verb,640,590,19,WHITE,BOLD,1)
     elif s.goal_visible():
         var pos:Vector2=s.player.eye.unproject_position(s.goal())
         if Rect2(20,25,1240,670).has_point(pos):
@@ -203,6 +205,7 @@ func hud():
         txt(s.message,640,514,16,WHITE,MONO,1)
     draw_circle(Vector2(640,360),3,Color(0,0,0,.6))
     draw_circle(Vector2(640,360),1.8,WHITE)
+    if s.night.active():night_hud(s.night)
 
 func show_map():
     draw_rect(Rect2(0,0,1280,720),TAB)
@@ -215,7 +218,7 @@ func show_map():
         txt("%d    Б0%d   /   "%[i+1,i+1]+AREA[i],tab.position.x+20,165,16,DARK if i==level else WHITE)
     for i in 12:
         var idx:=level*12+i
-        var goal_room:bool=TARGET[s.stage]==idx+1
+        var goal_room:bool=s.target()==idx+1 or (s.night.phase==s.Night.RUN and idx+1 in [32,34])
         var box:=Rect2(145+(i%6)*165,233 if i<6 else 430,160,119)
         var x:=box.position.x
         var y:=box.position.y
@@ -243,7 +246,7 @@ func show_map():
         draw_circle(point,7,CYAN)
         line(point.x,point.y,point.x+forward.x*20,point.y+forward.y*20,CYAN,3)
     marker(Vector2(91,606))
-    txt("Б0%d   •   %02d   /   "%[int((TARGET[s.stage]-1)/12)+1,TARGET[s.stage]]+objective(),115,613,21,WHITE,BOLD)
+    txt("Б0%d   •   %02d   /   "%[int((s.target()-1)/12)+1,s.target()]+objective(),115,613,21,WHITE,BOLD)
     txt("Ваш этаж   Б0%d    ·    1 / 2 / 3   сменить план    ·    Лестница справа, за комнатами 06, 18 и 30."%(s.floor_index()+1),80,661,15,FAINT)
 
 func record():
@@ -269,3 +272,66 @@ func _draw():
         MAP: show_map()
     if fade>0:
         draw_rect(Rect2(0,0,1280,720),Color(0,0,0,fade))
+
+func banner(t:String,y:float,col=WHITE,sz=20):
+    var w=BOLD.get_string_size(t,HORIZONTAL_ALIGNMENT_LEFT,-1,sz).x+54
+    draw_rect(Rect2(640-w*.5,y-30,w,46),Color(.018,.021,.023,.88))
+    txt(t,640,y,sz,col,BOLD,1)
+
+func night_hud(n):
+    match n.phase:
+        n.TRIP:
+            if n.timer>1.17:draw_rect(Rect2(0,0,1280,720),Color(0,0,0,.98))
+        n.FUSES,n.PANEL,n.START:
+            banner(n.objective(),106,WHITE,17)
+            if n.phase==n.FUSES and n.timer<9:banner("F   Фонарик      M   Карта      Спуск по лестнице в конце коридора",665,FAINT,16)
+        n.SWITCH:
+            draw_rect(Rect2(0,0,1280,720),Color(DARK,.75))
+            draw_rect(Rect2(335,121,610,478),Color("101b1c"))
+            draw_rect(Rect2(335,121,6,478),RED)
+            txt("ПОДСТАНЦИЯ     /     26",391,182,16,RED,mono_big)
+            txt("Резервная линия",388,239,36,WHITE,BOLD)
+            txt("Схема пуска     II   →   III   →   I",391,294,19,CYAN)
+            for i in 3:
+                var on=n.ORDER.find(i+1)<n.step
+                var x=392+170*i
+                draw_rect(Rect2(x,327,145,145),Color("253030"))
+                draw_rect(Rect2(x+56,345,33,83),DARK)
+                draw_rect(Rect2(x+40,348 if on else 396,65,28),CYAN if on else RED)
+                txt("[ %d ]"%(i+1),x+72,456,18,WHITE,MONO,1)
+            txt("Нажмите 1, 2 и 3 в порядке, указанном на схеме.",391,536,17,WHITE)
+        n.WAKE:
+            if n.timer<.54:draw_rect(Rect2(0,0,1280,720),Color.BLACK)
+        n.RUN:
+            if n.timer<1.38:banner("Б Е Г И",199,RED,34)
+            banner("Шкаф 32 или 34   •   Shift — бег    E — спрятаться",106,WHITE,18)
+            if s.room_number()==25 or (n.timer<4.3 and s.room_number()==0):banner("Из генераторной налево, затем направо в 32-ю",648,CYAN,16)
+            elif n.sighted:banner("Он вас видит. Зайдите за угол!",648,RED,17)
+            draw_rect(Rect2(452,689,376,5),DARK)
+            draw_rect(Rect2(452,689,376*s.player.stamina,5),WHITE if s.player.stamina>.28 else RED)
+        n.HIDE,n.SAFE:
+            for i in 6:
+                var y=166+i*76
+                draw_rect(Rect2(0,y,1280,41),Color("050809"))
+                line(0,y,1280,y,Color("263236"),2)
+            draw_rect(Rect2(0,0,1280,166),Color("050809"))
+            draw_rect(Rect2(0,588,1280,132),Color("050809"))
+            for x in [0,1040]:draw_rect(Rect2(x,0,240,720),Color("050809"))
+            if n.phase==n.SAFE:
+                banner("Шаги стихли.   [ E ]   Выйти из шкафа",644,CYAN)
+            else:
+                var danger=n.search>0 and n.search<4.4
+                var held=Input.is_physical_key_pressed(KEY_SPACE)
+                if n.witnessed:banner("Он видел, куда вы спрятались.",106,RED)
+                elif n.search>=4.4:banner("Подождите, пока он уйдёт…",644,FAINT)
+                else:
+                    banner("Не дышите   •   держите ПРОБЕЛ" if not held else "Дыхание задержано",644,RED if danger and not held else CYAN)
+                    if danger:draw_rect(Rect2(486,674,308*(1-n.search/4.4),3),RED)
+        n.CAUGHT:
+            if n.timer>.93:draw_rect(Rect2(0,0,1280,720),Color.BLACK)
+        n.DEAD:
+            draw_rect(Rect2(0,0,1280,720),Color("060909"))
+            txt("СЕАНС   /   09",640,239,17,RED,mono_big,1)
+            txt("Он вас нашёл",640,334,57,WHITE,BOLD,1)
+            txt("Сверните в 32-ю, войдите в шкаф и зажмите пробел.",640,390,19,FAINT,MONO,1)
+            banner("[ Enter ]    Повторить с генератора",495,CYAN)

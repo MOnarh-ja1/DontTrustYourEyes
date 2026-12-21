@@ -4,7 +4,7 @@ const UI = preload("res://Game/Display.gd")
 const Walker = preload("res://Game/Walker.gd")
 const Space = preload("res://Game/Space.gd")
 const DOUBLE = preload("res://Assets/Characters/Double.glb")
-const ENTITY = preload("res://Assets/Characters/Entity.glb")
+const Night = preload("res://Game/Night.gd")
 const STEPS = [
     preload("res://Assets/Audio/Step_Tile_1.wav"),preload("res://Assets/Audio/Step_Tile_2.wav"),
     preload("res://Assets/Audio/Step_Cast_1.wav"),preload("res://Assets/Audio/Step_Cast_3.wav"),
@@ -33,8 +33,7 @@ var channel: AudioStreamPlayer
 var sound_step := 0
 var goal_light: OmniLight3D
 var double_actor: Node3D
-var ghost: Node3D
-var appeared := false
+var night: Night
 var last_room := -1
 var last_map := -1
 var mouse_held := false
@@ -91,17 +90,16 @@ func begin():
         double_actor.position=Vector3(-2.01,-3.6,-6.32)
         double_actor.rotation.y=1.4
         double_actor.find_children("*","AnimationPlayer",true,false)[0].play("Watch")
-        ghost=ENTITY.instantiate()
-        location.add_child(ghost)
-        ghost.position=Vector3(25,-7.2,0.1)
-        ghost.rotation.y=-1.52
+        night=Night.new()
+        location.add_child(night)
+        night.install(self)
     else:
         player.reset()
         location.visible=true
     stage=0
-    appeared=false
+    night.reset()
+    goal_light.show()
     double_actor.hide()
-    ghost.hide()
     last_room=-1
     last_map=-1
     message_time=0
@@ -120,7 +118,11 @@ func footstep(steel: bool):
     foot.pitch_scale=randf_range(0.94,1.08)
     foot.play()
 
+func target() -> int:
+    return night.target() if night.active() else UI.TARGET[stage]
+
 func goal() -> Vector3:
+    if night.active():return night.goal()
     return GOALS[stage]
 
 func floor_index() -> int:
@@ -134,9 +136,12 @@ func room_number() -> int:
     return floor_index()*12+int((p.x+30)/10)+(1 if p.z<0 else 7)
 
 func near_goal() -> bool:
+    if night.active():return night.near()
     return room_number()==UI.TARGET[stage] and player.eye.global_position.distance_to(goal())<2.1
 
 func goal_visible() -> bool:
+    if night.active():
+        return not night.locked() and floor_index()==2 and not player.eye.is_position_behind(goal())
     return room_number()==UI.TARGET[stage] and not player.eye.is_position_behind(goal())
 
 func note(t: String, duration:float=3.0):
@@ -147,10 +152,11 @@ func state(new_mode: int):
     mode=new_mode
     mouse_held=false
     if player:
-        player.active=mode==UI.PLAY
+        player.active=mode==UI.PLAY and not night.locked()
         player.velocity=Vector3.ZERO
     Input.mouse_mode=Input.MOUSE_MODE_CAPTURED if mode==UI.PLAY else Input.MOUSE_MODE_VISIBLE
     if mode==UI.MENU and location:
+        night.reset()
         location.hide()
         player.torch.hide()
         channel.stop()
@@ -158,6 +164,9 @@ func state(new_mode: int):
         level_track.stop()
 
 func interact():
+    if night.active():
+        night.interact()
+        return
     if not near_goal():
         note("Подойдите к метке" if room_number()==UI.TARGET[stage] else "Цель — комната %02d. Нажмите M, чтобы открыть карту."%UI.TARGET[stage])
         return
@@ -175,6 +184,7 @@ func close_record():
     display.flash=.4
     message_time=0
     state(UI.PLAY)
+    if stage==2:night.trip()
 
 func open_map():
     map_level=floor_index()
@@ -212,7 +222,7 @@ func click(p:Vector2):
 func _input(e):
     if e is InputEventMouseMotion:
         display.cursor=e.position
-        if mode==UI.PLAY and (Input.mouse_mode==Input.MOUSE_MODE_CAPTURED or mouse_held):
+        if mode==UI.PLAY and player.active and (Input.mouse_mode==Input.MOUSE_MODE_CAPTURED or mouse_held):
             player.look(e.screen_relative)
     elif e is InputEventMouseButton and e.button_index==MOUSE_BUTTON_LEFT:
         if e.pressed:click(e.position)
@@ -248,12 +258,18 @@ func _input(e):
             UI.RECORD,UI.END:
                 if key in [KEY_E,KEY_ESCAPE] or enter:close_record()
             UI.PLAY:
+                if night.locked() and key not in [KEY_ESCAPE,KEY_P]:
+                    if night.phase==Night.SWITCH and key in [KEY_1,KEY_2,KEY_3]:
+                        night.set_switch(key-KEY_1+1)
+                    elif key==KEY_E or enter:night.interact()
+                    return
                 match key:
                     KEY_ESCAPE,KEY_P:state(UI.PAUSE)
                     KEY_F:player.torch.visible=not player.torch.visible
                     KEY_M,KEY_TAB:open_map()
                     KEY_E:interact()
                     KEY_R:
+                        if night.active():return
                         player.position=Vector3(-25,-3.6*floor_index()+0.05,0)
                         player.rotation.y=-PI/2
                         player.eye.rotation.x=0
@@ -282,11 +298,5 @@ func _process(dt):
         if room==12 and stage<3:
             note("Замок не отвечает. Нужна запись сеанса.",3)
         double_actor.visible=(level==1 and room in [15,16] and stage==1)
-    if level==2 and stage==2 and not appeared and absf(pos.z)<2 and pos.x>27.0:
-        appeared=true
-        ghost.show()
-        play_clip(2)
-        ghost.find_children("*","AnimationPlayer",true,false)[0].play("Uncanny")
-        await get_tree().create_timer(1.34).timeout
-        ghost.hide()
-        if mode==UI.PLAY:display.flash=.47
+    night.tick(dt)
+    if night.active():help_time=0

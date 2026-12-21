@@ -26,7 +26,7 @@ func walk(x, z):
     var limit := roundi(Vector2(player.position.x, player.position.z).distance_to(target) * 21) + 50
     for i in limit:
         var diff := target - Vector2(player.position.x, player.position.z)
-        if diff.length() < 0.11:
+        if diff.length() < (0.41 if Input.is_physical_key_pressed(KEY_SHIFT) else 0.11):
             break
         player.rotation.y = atan2(-diff.x, -diff.y)
         await physics_frame
@@ -72,10 +72,55 @@ func test_session():
     await walk(5, -4.8)
     await walk(3.2, -4.8)
     await clue(1)
-    await walk(5, -4.8)
-    await walk(5, 0)
-    await walk(29, 0)
+    for i in 160:await physics_frame
+    var n=session.night
+    print("night phase ",n.phase)
+    await walk(5,-4.8)
+    await walk(5,0)
+    await walk(29,0)
     await stairs(1)
+    for x in [25,5,-5,-15]:
+        await walk(x,0)
+        await walk(x,-5.64)
+        print("pickup ",n.index()," near ",n.near()," ",n.phase)
+        await press(KEY_E)
+        if x==-15:
+            for k in [KEY_1,KEY_2,KEY_3,KEY_1]:await press(k)
+        await walk(x,0)
+    await walk(-25,0)
+    await walk(-25,-.87)
+    await press(KEY_E)
+    await walk(-25,-5.4)
+    await press(KEY_E)
+    for i in 500:
+        await physics_frame
+        if n.phase==n.DEAD:break
+    print("death phase ",n.phase," beast ",n.beast.position)
+    await press(KEY_ENTER)
+    await walk(-25,-5.4)
+    await press(KEY_E)
+    for i in 180:
+        await physics_frame
+        if n.phase==n.RUN:break
+    key(KEY_SHIFT,true)
+    await walk(-25,0)
+    await walk(-15,0)
+    await walk(-15,6.37)
+    key(KEY_SHIFT,false)
+    print("hide phase ",n.phase," pos ",player.position," beast ",n.beast.position," visible ",n.can_see())
+    await press(KEY_E)
+    key(KEY_SPACE,true)
+    for i in 910:
+        await physics_frame
+        if i%90==0:print("search ",n.search," ",n.beast.position," ",n.phase)
+        if n.phase==n.SAFE or n.phase==n.DEAD:break
+    key(KEY_SPACE,false)
+    if n.phase!=n.SAFE:
+        push_error("failed hunt")
+        quit(2)
+        return
+    await press(KEY_E)
+    await walk(-15,0)
     await walk(25, 0)
     await walk(25, 5.4)
     await clue(2)

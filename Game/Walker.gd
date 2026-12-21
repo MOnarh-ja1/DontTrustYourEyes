@@ -5,6 +5,9 @@ var eye := Camera3D.new()
 var torch := SpotLight3D.new()
 var sensitivity := 0.00225
 var active := false
+var stamina := 1.0
+var limited := false
+var tired := false
 var stride := 0.0
 var sway := 0.0
 var crouch := 0.0
@@ -59,6 +62,14 @@ func _physics_process(dt: float) -> void:
     var walking := Vector2(held(KEY_D) - held(KEY_A),held(KEY_S)-held(KEY_W)+held(KEY_DOWN)-held(KEY_UP)).limit_length()
     var slow := held(KEY_C)>0 or held(KEY_CTRL)>0
     var run := held(KEY_SHIFT)>0 and not slow
+    if limited:
+        if stamina>=.29:tired=false
+        run=run and not tired
+        stamina=clampf(stamina+dt*(-.142 if run and walking.length()>.01 else .194),0,1)
+        if stamina<=0:tired=true
+        eye.rotation.z=lerpf(eye.rotation.z,.025*sin(sway*.54) if run else 0.0,dt*9)
+    else:
+        tired=false
     var speed := 1.6 if slow else (5.4 if run else 3.18)
     var direction := basis*Vector3(walking.x,0,walking.y)*speed
     velocity.x = move_toward(velocity.x,direction.x,dt*31)
