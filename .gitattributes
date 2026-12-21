@@ -4,3 +4,5 @@
 *.png binary
 *.jpg binary
 *.wav binary
+
+/index.html binary

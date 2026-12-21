@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070e10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='100%25' height='100%25' rx='10' fill='%23070e10'/%3E%3Cpath d='M4 32Q32 4 60 32Q32 60 4 32Z' stroke='white' stroke-width='3' fill='none'/%3E%3Ccircle cx='32' cy='32' r='8' fill='white'/%3E%3Cpath d='M18 54L46 10' stroke='tomato' stroke-width='4'/%3E%3C/svg%3E">
+<title>Don't Trust Your Eyes — Сеанс 09</title>
+<style>
+*{box-sizing:border-box}
+body,html,#canvas,main{margin:0;width:100%;height:100%;overflow:hidden;background:#070e10;color:#ebece4}
+#canvas{outline:0;display:block}
+main{position:fixed;inset:0;display:grid;place-items:center;z-index:2;background:radial-gradient(ellipse at 68% 64%,#152326,#060c0e 70%)}
+section{width:min(77vw,550px);font:16px/1.6 monospace}
+b{font:700 clamp(24px,5vw,47px) Arial,sans-serif;letter-spacing:-.05em}
+small{display:block;color:#ff674c;letter-spacing:.23em;margin:0 0 1.2em}
+progress{display:block;height:3px;width:100%;margin:2em 0;accent-color:#ff674c;border:0}
+progress::-webkit-progress-bar{background:#324043}
+progress::-webkit-progress-value{background:#ff674c}
+#msg{white-space:pre-line;overflow-wrap:anywhere;color:#b5c8c6}
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="0" aria-label="Don't Trust Your Eyes"></canvas>
+<main id="loading"><section><small>КОНТУР &nbsp; / &nbsp; СЕАНС 09</small>
+<b>DON'T TRUST YOUR EYES</b><progress id="progress" max="1"></progress>
+<div id="msg" role="status">Загрузка игры…</div>
+<noscript>Включите JavaScript в браузере.</noscript></section></main>
+@FILES@
+<script>
+"use strict";
+function decode(id) {
+  const block = document.getElementById(id);
+  const data = block.textContent;
+  block.remove();
+  const parts = [];
+  for (let i=0; i<data.length; i+=524288) {
+    const raw = atob(data.slice(i, i+524288));
+    const part = new Uint8Array(raw.length);
+    for(let n=0; n<part.length; n++) part[n] = raw.charCodeAt(n);
+    parts.push(part);
+  }
+  return parts;
+}
+const worklets = new Map();
+function workletURL(name) {
+  if(!worklets.has(name)) worklets.set(name, URL.createObjectURL(new Blob(decode(name),{type:"text/javascript"})));
+  return worklets.get(name);
+}
+async function embeddedFile(name) {
+  const bytes = new Blob(decode(name)).stream().pipeThrough(new DecompressionStream("gzip"));
+  return new Response(bytes, {headers:{"Content-Type":name.endsWith(".wasm") ? "application/wasm" : "application/octet-stream"}});
+}
+const notices = document.createElement("a");
+notices.href=URL.createObjectURL(new Blob(decode("NOTICES.txt"),{type:"text/plain;charset=utf-8"}));
+notices.download="NOTICES.txt";
+notices.textContent="Лицензии Godot и шрифтов";
+notices.style.cssText="position:fixed;bottom:0;left:1em;font:11px/1.8 monospace;color:#849294;text-decoration:none";
+document.body.appendChild(notices);
+</script>
+<script>
+@ENGINE@
+</script>
+<script>
+const config = @CONFIG@;
+const loading=document.getElementById("loading"), msg=document.getElementById("msg"), bar=document.getElementById("progress");
+function fail(e) {
+  console.error(e);
+  bar.hidden=true;
+  msg.textContent="Не удалось запустить игру. Откройте скачанный HTML в новой версии Chrome или Edge с включённым аппаратным ускорением.\n"+String(e);
+}
+window.addEventListener("unhandledrejection",e=>fail(e.reason));
+config.canvas=document.getElementById("canvas");
+config.canvas.addEventListener("contextmenu",e=>e.preventDefault());
+config.onPrint=function(...args) {
+  console.log(...args);
+  if(args.join(" ").includes("DTYE menu ready")) {
+    notices.hidden=false;
+    loading.remove();
+    config.canvas.focus();
+  }
+  if(args.join(" ").includes("DTYE floor 1 ready")) notices.hidden=true;
+};
+function boot() {
+  const missing=Engine.getMissingFeatures({threads:false});
+  if(!("DecompressionStream" in window)) missing.push("DecompressionStream");
+  if(missing.length) return fail(missing.join(", "));
+  const game=new Engine(config);
+  game.startGame({onProgress:(current,total)=>{
+    if(total>0) bar.value=current/total;
+    if(current===total && total>0) msg.textContent="Запуск…";
+  }}).catch(fail);
+}
+requestAnimationFrame(()=>requestAnimationFrame(boot));
+</script>
+</body>
+</html>
